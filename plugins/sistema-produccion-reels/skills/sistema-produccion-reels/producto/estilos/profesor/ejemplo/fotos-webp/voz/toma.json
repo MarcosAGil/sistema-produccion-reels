@@ -1,0 +1,255 @@
+{
+  "firma": "24491db362c4",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "f5c1a243-bef8-4ddb-af98-94688c6cd19b",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Tu",
+      "inicio": 0.06,
+      "fin": 0.22
+    },
+    {
+      "texto": "tienda",
+      "inicio": 0.22,
+      "fin": 0.55
+    },
+    {
+      "texto": "online",
+      "inicio": 0.55,
+      "fin": 0.83
+    },
+    {
+      "texto": "tarda",
+      "inicio": 0.9,
+      "fin": 1.16
+    },
+    {
+      "texto": "más",
+      "inicio": 1.16,
+      "fin": 1.39
+    },
+    {
+      "texto": "de",
+      "inicio": 1.39,
+      "fin": 1.49
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.5,
+      "fin": 1.59
+    },
+    {
+      "texto": "segundos",
+      "inicio": 1.71,
+      "fin": 2.13
+    },
+    {
+      "texto": "en",
+      "inicio": 2.13,
+      "fin": 2.24
+    },
+    {
+      "texto": "cargar?",
+      "inicio": 2.24,
+      "fin": 2.81
+    },
+    {
+      "texto": "En",
+      "inicio": 2.88,
+      "fin": 3.01
+    },
+    {
+      "texto": "el",
+      "inicio": 3.03,
+      "fin": 3.22
+    },
+    {
+      "texto": "móvil,",
+      "inicio": 3.22,
+      "fin": 3.82
+    },
+    {
+      "texto": "se",
+      "inicio": 3.82,
+      "fin": 4.02
+    },
+    {
+      "texto": "va",
+      "inicio": 4.02,
+      "fin": 4.22
+    },
+    {
+      "texto": "el",
+      "inicio": 4.22,
+      "fin": 4.41
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 4.53,
+      "fin": 4.744
+    },
+    {
+      "texto": "y",
+      "inicio": 4.744,
+      "fin": 4.787
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.787,
+      "fin": 4.894
+    },
+    {
+      "texto": "por",
+      "inicio": 4.894,
+      "fin": 4.98
+    },
+    {
+      "texto": "ciento",
+      "inicio": 4.98,
+      "fin": 5.13
+    },
+    {
+      "texto": "de",
+      "inicio": 5.13,
+      "fin": 5.32
+    },
+    {
+      "texto": "las",
+      "inicio": 5.33,
+      "fin": 5.63
+    },
+    {
+      "texto": "visitas.",
+      "inicio": 5.63,
+      "fin": 6.73
+    },
+    {
+      "texto": "Paso",
+      "inicio": 6.82,
+      "fin": 7.16
+    },
+    {
+      "texto": "uno:",
+      "inicio": 7.16,
+      "fin": 7.82
+    },
+    {
+      "texto": "pasa",
+      "inicio": 7.82,
+      "fin": 8.18
+    },
+    {
+      "texto": "tus",
+      "inicio": 8.18,
+      "fin": 8.33
+    },
+    {
+      "texto": "fotos",
+      "inicio": 8.45,
+      "fin": 8.9
+    },
+    {
+      "texto": "a",
+      "inicio": 8.9,
+      "fin": 8.99
+    },
+    {
+      "texto": "web",
+      "inicio": 8.99,
+      "fin": 9.29
+    },
+    {
+      "texto": "pe.",
+      "inicio": 9.29,
+      "fin": 9.59
+    },
+    {
+      "texto": "Pesan",
+      "inicio": 9.72,
+      "fin": 10.18
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.18,
+      "fin": 10.7
+    },
+    {
+      "texto": "un",
+      "inicio": 10.71,
+      "fin": 10.92
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 10.92,
+      "fin": 11.56
+    },
+    {
+      "texto": "y",
+      "inicio": 11.56,
+      "fin": 11.66
+    },
+    {
+      "texto": "un",
+      "inicio": 11.66,
+      "fin": 11.87
+    },
+    {
+      "texto": "treinta",
+      "inicio": 11.87,
+      "fin": 12.056
+    },
+    {
+      "texto": "y",
+      "inicio": 12.056,
+      "fin": 12.102
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 12.102,
+      "fin": 12.265
+    },
+    {
+      "texto": "por",
+      "inicio": 12.265,
+      "fin": 12.357
+    },
+    {
+      "texto": "ciento",
+      "inicio": 12.357,
+      "fin": 12.52
+    },
+    {
+      "texto": "menos,",
+      "inicio": 13.05,
+      "fin": 13.44
+    },
+    {
+      "texto": "con",
+      "inicio": 13.44,
+      "fin": 13.6
+    },
+    {
+      "texto": "la",
+      "inicio": 13.6,
+      "fin": 13.64
+    },
+    {
+      "texto": "misma",
+      "inicio": 13.78,
+      "fin": 14.07
+    },
+    {
+      "texto": "calidad.",
+      "inicio": 14.07,
+      "fin": 14.72
+    }
+  ]
+}

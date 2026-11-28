@@ -1,0 +1,640 @@
+{
+  "firma": "5a7f01477db9",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:cbf27ab2d5748dfedc9215e44439c87d",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.05,
+      "fin": 0.25
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.25,
+      "fin": 0.39
+    },
+    {
+      "texto": "meter",
+      "inicio": 0.47,
+      "fin": 0.72
+    },
+    {
+      "texto": "más",
+      "inicio": 0.72,
+      "fin": 0.93
+    },
+    {
+      "texto": "gente",
+      "inicio": 0.93,
+      "fin": 1.19
+    },
+    {
+      "texto": "en",
+      "inicio": 1.19,
+      "fin": 1.29
+    },
+    {
+      "texto": "un",
+      "inicio": 1.29,
+      "fin": 1.39
+    },
+    {
+      "texto": "proyecto",
+      "inicio": 1.39,
+      "fin": 1.79
+    },
+    {
+      "texto": "que",
+      "inicio": 1.82,
+      "fin": 1.96
+    },
+    {
+      "texto": "va",
+      "inicio": 1.96,
+      "fin": 2
+    },
+    {
+      "texto": "tarde",
+      "inicio": 2.1,
+      "fin": 2.38
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.38,
+      "fin": 2.5
+    },
+    {
+      "texto": "retrasa",
+      "inicio": 2.5,
+      "fin": 2.93
+    },
+    {
+      "texto": "todavía",
+      "inicio": 2.93,
+      "fin": 3.43
+    },
+    {
+      "texto": "más?",
+      "inicio": 3.43,
+      "fin": 3.9
+    },
+    {
+      "texto": "Porque",
+      "inicio": 3.95,
+      "fin": 4.3
+    },
+    {
+      "texto": "cada",
+      "inicio": 4.37,
+      "fin": 4.67
+    },
+    {
+      "texto": "persona",
+      "inicio": 4.77,
+      "fin": 5.2
+    },
+    {
+      "texto": "nueva",
+      "inicio": 5.24,
+      "fin": 5.64
+    },
+    {
+      "texto": "no",
+      "inicio": 5.64,
+      "fin": 5.8
+    },
+    {
+      "texto": "suma",
+      "inicio": 5.8,
+      "fin": 6.11
+    },
+    {
+      "texto": "trabajo:",
+      "inicio": 6.11,
+      "fin": 6.86
+    },
+    {
+      "texto": "suma",
+      "inicio": 6.86,
+      "fin": 7.2
+    },
+    {
+      "texto": "conversaciones.",
+      "inicio": 7.2,
+      "fin": 8.7
+    },
+    {
+      "texto": "Entre",
+      "inicio": 8.75,
+      "fin": 9.05
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.05,
+      "fin": 9.26
+    },
+    {
+      "texto": "personas",
+      "inicio": 9.26,
+      "fin": 9.82
+    },
+    {
+      "texto": "hay",
+      "inicio": 9.82,
+      "fin": 10
+    },
+    {
+      "texto": "una",
+      "inicio": 10.04,
+      "fin": 10.24
+    },
+    {
+      "texto": "conversación.",
+      "inicio": 10.24,
+      "fin": 11.3
+    },
+    {
+      "texto": "Entre",
+      "inicio": 11.3,
+      "fin": 11.75
+    },
+    {
+      "texto": "tres,",
+      "inicio": 11.78,
+      "fin": 12.3
+    },
+    {
+      "texto": "tres.",
+      "inicio": 12.3,
+      "fin": 12.69
+    },
+    {
+      "texto": "Entre",
+      "inicio": 13.11,
+      "fin": 13.32
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 13.32,
+      "fin": 13.96
+    },
+    {
+      "texto": "diez.",
+      "inicio": 13.96,
+      "fin": 14.68
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.74,
+      "fin": 14.9
+    },
+    {
+      "texto": "diez",
+      "inicio": 14.92,
+      "fin": 15.2
+    },
+    {
+      "texto": "personas,",
+      "inicio": 15.21,
+      "fin": 15.84
+    },
+    {
+      "texto": "ya",
+      "inicio": 15.84,
+      "fin": 15.98
+    },
+    {
+      "texto": "son",
+      "inicio": 16.02,
+      "fin": 16.22
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 16.22,
+      "fin": 16.83
+    },
+    {
+      "texto": "y",
+      "inicio": 16.83,
+      "fin": 16.9
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 16.9,
+      "fin": 17.58
+    },
+    {
+      "texto": "El",
+      "inicio": 17.63,
+      "fin": 17.72
+    },
+    {
+      "texto": "equipo",
+      "inicio": 17.72,
+      "fin": 18.15
+    },
+    {
+      "texto": "crece",
+      "inicio": 18.15,
+      "fin": 18.5
+    },
+    {
+      "texto": "de",
+      "inicio": 18.5,
+      "fin": 18.59
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.64,
+      "fin": 18.85
+    },
+    {
+      "texto": "en",
+      "inicio": 18.85,
+      "fin": 18.99
+    },
+    {
+      "texto": "uno,",
+      "inicio": 18.99,
+      "fin": 19.33
+    },
+    {
+      "texto": "pero",
+      "inicio": 19.37,
+      "fin": 19.58
+    },
+    {
+      "texto": "las",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "conversaciones",
+      "inicio": 19.84,
+      "fin": 20.84
+    },
+    {
+      "texto": "se",
+      "inicio": 20.84,
+      "fin": 20.98
+    },
+    {
+      "texto": "disparan.",
+      "inicio": 20.98,
+      "fin": 21.57
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.93,
+      "fin": 21.978
+    },
+    {
+      "texto": "el",
+      "inicio": 21.978,
+      "fin": 22.05
+    },
+    {
+      "texto": "que",
+      "inicio": 22.09,
+      "fin": 22.24
+    },
+    {
+      "texto": "llega",
+      "inicio": 22.24,
+      "fin": 22.53
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.53,
+      "fin": 22.82
+    },
+    {
+      "texto": "que",
+      "inicio": 22.82,
+      "fin": 23
+    },
+    {
+      "texto": "aprender:",
+      "inicio": 23,
+      "fin": 23.67
+    },
+    {
+      "texto": "alguien",
+      "inicio": 23.73,
+      "fin": 24.17
+    },
+    {
+      "texto": "deja",
+      "inicio": 24.17,
+      "fin": 24.45
+    },
+    {
+      "texto": "de",
+      "inicio": 24.55,
+      "fin": 24.6
+    },
+    {
+      "texto": "avanzar",
+      "inicio": 24.6,
+      "fin": 25.1
+    },
+    {
+      "texto": "para",
+      "inicio": 25.1,
+      "fin": 25.39
+    },
+    {
+      "texto": "enseñarle.",
+      "inicio": 25.39,
+      "fin": 26.38
+    },
+    {
+      "texto": "Es",
+      "inicio": 26.43,
+      "fin": 26.53
+    },
+    {
+      "texto": "la",
+      "inicio": 26.53,
+      "fin": 26.68
+    },
+    {
+      "texto": "ley",
+      "inicio": 26.68,
+      "fin": 26.9
+    },
+    {
+      "texto": "de",
+      "inicio": 26.9,
+      "fin": 27.06
+    },
+    {
+      "texto": "Brooks:",
+      "inicio": 27.06,
+      "fin": 27.76
+    },
+    {
+      "texto": "la",
+      "inicio": 27.76,
+      "fin": 27.93
+    },
+    {
+      "texto": "escribió",
+      "inicio": 27.93,
+      "fin": 28.69
+    },
+    {
+      "texto": "en",
+      "inicio": 28.7,
+      "fin": 28.87
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.87,
+      "fin": 29
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 29,
+      "fin": 29.39
+    },
+    {
+      "texto": "setenta",
+      "inicio": 29.39,
+      "fin": 29.65
+    },
+    {
+      "texto": "y",
+      "inicio": 29.65,
+      "fin": 29.715
+    },
+    {
+      "texto": "cinco",
+      "inicio": 29.715,
+      "fin": 29.91
+    },
+    {
+      "texto": "un",
+      "inicio": 29.91,
+      "fin": 30.07
+    },
+    {
+      "texto": "jefe",
+      "inicio": 30.07,
+      "fin": 30.36
+    },
+    {
+      "texto": "de",
+      "inicio": 30.36,
+      "fin": 30.79
+    },
+    {
+      "texto": "proyecto",
+      "inicio": 30.79,
+      "fin": 31.28
+    },
+    {
+      "texto": "de",
+      "inicio": 31.28,
+      "fin": 31.44
+    },
+    {
+      "texto": "i",
+      "inicio": 31.45,
+      "fin": 31.564
+    },
+    {
+      "texto": "be",
+      "inicio": 31.564,
+      "fin": 31.735
+    },
+    {
+      "texto": "eme.",
+      "inicio": 31.735,
+      "fin": 32.02
+    },
+    {
+      "texto": "Por",
+      "inicio": 32.07,
+      "fin": 32.19
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.23,
+      "fin": 32.41
+    },
+    {
+      "texto": "en",
+      "inicio": 32.49,
+      "fin": 32.54
+    },
+    {
+      "texto": "Amazon",
+      "inicio": 32.54,
+      "fin": 32.96
+    },
+    {
+      "texto": "un",
+      "inicio": 32.96,
+      "fin": 33.09
+    },
+    {
+      "texto": "equipo",
+      "inicio": 33.09,
+      "fin": 33.5
+    },
+    {
+      "texto": "tiene",
+      "inicio": 33.5,
+      "fin": 33.81
+    },
+    {
+      "texto": "que",
+      "inicio": 33.84,
+      "fin": 34.02
+    },
+    {
+      "texto": "poder",
+      "inicio": 34.12,
+      "fin": 34.38
+    },
+    {
+      "texto": "comer",
+      "inicio": 34.38,
+      "fin": 34.72
+    },
+    {
+      "texto": "con",
+      "inicio": 34.72,
+      "fin": 34.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 34.92,
+      "fin": 35.12
+    },
+    {
+      "texto": "pizzas.",
+      "inicio": 35.12,
+      "fin": 35.78
+    },
+    {
+      "texto": "Más",
+      "inicio": 35.85,
+      "fin": 36.09
+    },
+    {
+      "texto": "manos",
+      "inicio": 36.09,
+      "fin": 36.46
+    },
+    {
+      "texto": "no",
+      "inicio": 36.46,
+      "fin": 36.57
+    },
+    {
+      "texto": "acaban",
+      "inicio": 36.67,
+      "fin": 37.03
+    },
+    {
+      "texto": "antes",
+      "inicio": 37.03,
+      "fin": 37.37
+    },
+    {
+      "texto": "el",
+      "inicio": 37.47,
+      "fin": 37.54
+    },
+    {
+      "texto": "proyecto:",
+      "inicio": 37.54,
+      "fin": 38.368
+    },
+    {
+      "texto": "equipos",
+      "inicio": 38.368,
+      "fin": 39.03
+    },
+    {
+      "texto": "pequeños,",
+      "inicio": 39.03,
+      "fin": 39.87
+    },
+    {
+      "texto": "sí.",
+      "inicio": 39.87,
+      "fin": 40.3
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 40.35,
+      "fin": 40.9
+    },
+    {
+      "texto": "a",
+      "inicio": 40.9,
+      "fin": 40.96
+    },
+    {
+      "texto": "ese",
+      "inicio": 40.96,
+      "fin": 41.07
+    },
+    {
+      "texto": "amigo",
+      "inicio": 41.17,
+      "fin": 41.44
+    },
+    {
+      "texto": "que",
+      "inicio": 41.44,
+      "fin": 41.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 41.64,
+      "fin": 41.74
+    },
+    {
+      "texto": "arregla",
+      "inicio": 41.74,
+      "fin": 42.16
+    },
+    {
+      "texto": "todo",
+      "inicio": 42.16,
+      "fin": 42.3
+    },
+    {
+      "texto": "contratando",
+      "inicio": 42.4,
+      "fin": 43.06
+    },
+    {
+      "texto": "a",
+      "inicio": 43.06,
+      "fin": 43.11
+    },
+    {
+      "texto": "más",
+      "inicio": 43.11,
+      "fin": 43.36
+    },
+    {
+      "texto": "gente.",
+      "inicio": 43.37,
+      "fin": 43.88
+    }
+  ]
+}

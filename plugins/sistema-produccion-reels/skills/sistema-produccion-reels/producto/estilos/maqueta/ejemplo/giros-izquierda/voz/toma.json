@@ -1,0 +1,715 @@
+{
+  "firma": "cc0bf3451fa3",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:fe8d64b4cee1dd1f66ae546c06a19fba",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.05,
+      "fin": 0.35
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.35,
+      "fin": 0.63
+    },
+    {
+      "texto": "los",
+      "inicio": 0.63,
+      "fin": 0.84
+    },
+    {
+      "texto": "camiones",
+      "inicio": 0.84,
+      "fin": 1.37
+    },
+    {
+      "texto": "de",
+      "inicio": 1.48,
+      "fin": 1.54
+    },
+    {
+      "texto": "u",
+      "inicio": 1.54,
+      "fin": 1.587
+    },
+    {
+      "texto": "pe",
+      "inicio": 1.587,
+      "fin": 1.657
+    },
+    {
+      "texto": "ese",
+      "inicio": 1.657,
+      "fin": 1.75
+    },
+    {
+      "texto": "evitan",
+      "inicio": 1.75,
+      "fin": 2.05
+    },
+    {
+      "texto": "girar",
+      "inicio": 2.18,
+      "fin": 2.52
+    },
+    {
+      "texto": "a",
+      "inicio": 2.52,
+      "fin": 2.59
+    },
+    {
+      "texto": "la",
+      "inicio": 2.62,
+      "fin": 2.73
+    },
+    {
+      "texto": "izquierda?",
+      "inicio": 2.73,
+      "fin": 3.57
+    },
+    {
+      "texto": "Aunque",
+      "inicio": 3.63,
+      "fin": 3.99
+    },
+    {
+      "texto": "así",
+      "inicio": 4.08,
+      "fin": 4.28
+    },
+    {
+      "texto": "su",
+      "inicio": 4.28,
+      "fin": 4.42
+    },
+    {
+      "texto": "ruta",
+      "inicio": 4.42,
+      "fin": 4.66
+    },
+    {
+      "texto": "les",
+      "inicio": 4.77,
+      "fin": 4.91
+    },
+    {
+      "texto": "salga",
+      "inicio": 4.91,
+      "fin": 5.26
+    },
+    {
+      "texto": "más",
+      "inicio": 5.26,
+      "fin": 5.54
+    },
+    {
+      "texto": "larga.",
+      "inicio": 5.54,
+      "fin": 6.15
+    },
+    {
+      "texto": "Cada",
+      "inicio": 6.21,
+      "fin": 6.51
+    },
+    {
+      "texto": "conductor",
+      "inicio": 6.51,
+      "fin": 7.24
+    },
+    {
+      "texto": "reparte",
+      "inicio": 7.35,
+      "fin": 7.92
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.92,
+      "fin": 8.35
+    },
+    {
+      "texto": "ciento",
+      "inicio": 8.36,
+      "fin": 8.514
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 8.514,
+      "fin": 8.777
+    },
+    {
+      "texto": "y",
+      "inicio": 8.777,
+      "fin": 8.821
+    },
+    {
+      "texto": "ciento",
+      "inicio": 8.821,
+      "fin": 8.974
+    },
+    {
+      "texto": "setenta",
+      "inicio": 8.974,
+      "fin": 9.15
+    },
+    {
+      "texto": "y",
+      "inicio": 9.15,
+      "fin": 9.25
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.25,
+      "fin": 9.76
+    },
+    {
+      "texto": "paquetes",
+      "inicio": 10.21,
+      "fin": 10.74
+    },
+    {
+      "texto": "al",
+      "inicio": 10.74,
+      "fin": 10.91
+    },
+    {
+      "texto": "día.",
+      "inicio": 10.91,
+      "fin": 11.62
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.67,
+      "fin": 11.764
+    },
+    {
+      "texto": "esas",
+      "inicio": 11.764,
+      "fin": 12
+    },
+    {
+      "texto": "paradas",
+      "inicio": 12,
+      "fin": 12.54
+    },
+    {
+      "texto": "se",
+      "inicio": 12.54,
+      "fin": 12.69
+    },
+    {
+      "texto": "pueden",
+      "inicio": 12.69,
+      "fin": 13.16
+    },
+    {
+      "texto": "ordenar",
+      "inicio": 13.16,
+      "fin": 13.67
+    },
+    {
+      "texto": "de",
+      "inicio": 13.8,
+      "fin": 13.87
+    },
+    {
+      "texto": "más",
+      "inicio": 13.87,
+      "fin": 14.13
+    },
+    {
+      "texto": "formas",
+      "inicio": 14.13,
+      "fin": 14.54
+    },
+    {
+      "texto": "que",
+      "inicio": 14.54,
+      "fin": 14.71
+    },
+    {
+      "texto": "nanosegundos",
+      "inicio": 14.71,
+      "fin": 15.26
+    },
+    {
+      "texto": "lleva",
+      "inicio": 15.26,
+      "fin": 15.67
+    },
+    {
+      "texto": "existiendo",
+      "inicio": 15.67,
+      "fin": 16.22
+    },
+    {
+      "texto": "la",
+      "inicio": 16.22,
+      "fin": 16.31
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 16.33,
+      "fin": 16.87
+    },
+    {
+      "texto": "Por",
+      "inicio": 16.93,
+      "fin": 17.05
+    },
+    {
+      "texto": "eso",
+      "inicio": 17.09,
+      "fin": 17.38
+    },
+    {
+      "texto": "sus",
+      "inicio": 17.41,
+      "fin": 17.61
+    },
+    {
+      "texto": "rutas",
+      "inicio": 17.61,
+      "fin": 17.94
+    },
+    {
+      "texto": "las",
+      "inicio": 17.94,
+      "fin": 18.14
+    },
+    {
+      "texto": "traza",
+      "inicio": 18.14,
+      "fin": 18.47
+    },
+    {
+      "texto": "un",
+      "inicio": 18.47,
+      "fin": 18.6
+    },
+    {
+      "texto": "programa",
+      "inicio": 18.6,
+      "fin": 19.15
+    },
+    {
+      "texto": "que",
+      "inicio": 19.15,
+      "fin": 19.35
+    },
+    {
+      "texto": "evita",
+      "inicio": 19.35,
+      "fin": 19.68
+    },
+    {
+      "texto": "girar",
+      "inicio": 19.68,
+      "fin": 20
+    },
+    {
+      "texto": "a",
+      "inicio": 20,
+      "fin": 20.11
+    },
+    {
+      "texto": "la",
+      "inicio": 20.11,
+      "fin": 20.21
+    },
+    {
+      "texto": "izquierda.",
+      "inicio": 20.21,
+      "fin": 21.2
+    },
+    {
+      "texto": "Girar",
+      "inicio": 21.25,
+      "fin": 21.51
+    },
+    {
+      "texto": "a",
+      "inicio": 21.51,
+      "fin": 21.57
+    },
+    {
+      "texto": "la",
+      "inicio": 21.57,
+      "fin": 21.61
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 21.7,
+      "fin": 22.26
+    },
+    {
+      "texto": "es",
+      "inicio": 22.26,
+      "fin": 22.3
+    },
+    {
+      "texto": "esperar",
+      "inicio": 22.39,
+      "fin": 22.83
+    },
+    {
+      "texto": "parado,",
+      "inicio": 22.83,
+      "fin": 23.25
+    },
+    {
+      "texto": "con",
+      "inicio": 23.38,
+      "fin": 23.52
+    },
+    {
+      "texto": "el",
+      "inicio": 23.52,
+      "fin": 23.6
+    },
+    {
+      "texto": "motor",
+      "inicio": 23.66,
+      "fin": 23.96
+    },
+    {
+      "texto": "en",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "marcha,",
+      "inicio": 24.08,
+      "fin": 24.57
+    },
+    {
+      "texto": "a",
+      "inicio": 24.58,
+      "fin": 24.64
+    },
+    {
+      "texto": "que",
+      "inicio": 24.64,
+      "fin": 24.82
+    },
+    {
+      "texto": "pase",
+      "inicio": 24.82,
+      "fin": 24.9
+    },
+    {
+      "texto": "el",
+      "inicio": 24.9,
+      "fin": 25.25
+    },
+    {
+      "texto": "tráfico.",
+      "inicio": 25.25,
+      "fin": 26.06
+    },
+    {
+      "texto": "A",
+      "inicio": 26.11,
+      "fin": 26.15
+    },
+    {
+      "texto": "la",
+      "inicio": 26.13,
+      "fin": 26.28
+    },
+    {
+      "texto": "derecha",
+      "inicio": 26.28,
+      "fin": 26.82
+    },
+    {
+      "texto": "no",
+      "inicio": 26.82,
+      "fin": 26.97
+    },
+    {
+      "texto": "cruzas",
+      "inicio": 26.97,
+      "fin": 27.43
+    },
+    {
+      "texto": "el",
+      "inicio": 27.43,
+      "fin": 27.58
+    },
+    {
+      "texto": "tráfico:",
+      "inicio": 27.58,
+      "fin": 28.34
+    },
+    {
+      "texto": "sigues.",
+      "inicio": 28.34,
+      "fin": 29.12
+    },
+    {
+      "texto": "Según",
+      "inicio": 29.57,
+      "fin": 29.94
+    },
+    {
+      "texto": "u",
+      "inicio": 30.01,
+      "fin": 30.088
+    },
+    {
+      "texto": "pe",
+      "inicio": 30.088,
+      "fin": 30.205
+    },
+    {
+      "texto": "ese,",
+      "inicio": 30.205,
+      "fin": 30.4
+    },
+    {
+      "texto": "ese",
+      "inicio": 30.4,
+      "fin": 30.6
+    },
+    {
+      "texto": "programa",
+      "inicio": 30.71,
+      "fin": 31.29
+    },
+    {
+      "texto": "les",
+      "inicio": 31.29,
+      "fin": 31.53
+    },
+    {
+      "texto": "ahorró",
+      "inicio": 31.53,
+      "fin": 32.09
+    },
+    {
+      "texto": "en",
+      "inicio": 32.09,
+      "fin": 32.25
+    },
+    {
+      "texto": "un",
+      "inicio": 32.25,
+      "fin": 32.4
+    },
+    {
+      "texto": "año",
+      "inicio": 32.4,
+      "fin": 32.64
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 32.75,
+      "fin": 32.958
+    },
+    {
+      "texto": "y",
+      "inicio": 32.958,
+      "fin": 33.004
+    },
+    {
+      "texto": "seis",
+      "inicio": 33.004,
+      "fin": 33.12
+    },
+    {
+      "texto": "millones",
+      "inicio": 33.57,
+      "fin": 33.87
+    },
+    {
+      "texto": "de",
+      "inicio": 33.87,
+      "fin": 34.01
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 34.03,
+      "fin": 35.04
+    },
+    {
+      "texto": "y",
+      "inicio": 35.04,
+      "fin": 35.12
+    },
+    {
+      "texto": "unos",
+      "inicio": 35.13,
+      "fin": 35.49
+    },
+    {
+      "texto": "once",
+      "inicio": 35.49,
+      "fin": 35.68
+    },
+    {
+      "texto": "millones",
+      "inicio": 36.27,
+      "fin": 36.47
+    },
+    {
+      "texto": "de",
+      "inicio": 36.51,
+      "fin": 36.57
+    },
+    {
+      "texto": "litros",
+      "inicio": 36.57,
+      "fin": 36.86
+    },
+    {
+      "texto": "de",
+      "inicio": 36.86,
+      "fin": 36.96
+    },
+    {
+      "texto": "combustible.",
+      "inicio": 36.96,
+      "fin": 37.68
+    },
+    {
+      "texto": "Más",
+      "inicio": 37.73,
+      "fin": 37.97
+    },
+    {
+      "texto": "de",
+      "inicio": 37.97,
+      "fin": 38.1
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 38.18,
+      "fin": 38.57
+    },
+    {
+      "texto": "piscinas",
+      "inicio": 38.57,
+      "fin": 39.05
+    },
+    {
+      "texto": "olímpicas.",
+      "inicio": 39.16,
+      "fin": 40.16
+    },
+    {
+      "texto": "Así",
+      "inicio": 40.21,
+      "fin": 40.46
+    },
+    {
+      "texto": "que",
+      "inicio": 40.46,
+      "fin": 40.66
+    },
+    {
+      "texto": "el",
+      "inicio": 40.69,
+      "fin": 40.83
+    },
+    {
+      "texto": "camino",
+      "inicio": 40.83,
+      "fin": 41.24
+    },
+    {
+      "texto": "más",
+      "inicio": 41.35,
+      "fin": 41.53
+    },
+    {
+      "texto": "corto",
+      "inicio": 41.64,
+      "fin": 41.94
+    },
+    {
+      "texto": "no",
+      "inicio": 41.94,
+      "fin": 42.1
+    },
+    {
+      "texto": "siempre",
+      "inicio": 42.1,
+      "fin": 42.61
+    },
+    {
+      "texto": "es",
+      "inicio": 42.62,
+      "fin": 42.77
+    },
+    {
+      "texto": "el",
+      "inicio": 42.78,
+      "fin": 42.92
+    },
+    {
+      "texto": "más",
+      "inicio": 42.92,
+      "fin": 43.22
+    },
+    {
+      "texto": "barato.",
+      "inicio": 43.22,
+      "fin": 43.8
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 43.97,
+      "fin": 44.58
+    },
+    {
+      "texto": "a",
+      "inicio": 44.58,
+      "fin": 44.64
+    },
+    {
+      "texto": "ese",
+      "inicio": 44.64,
+      "fin": 44.84
+    },
+    {
+      "texto": "amigo",
+      "inicio": 44.84,
+      "fin": 45.18
+    },
+    {
+      "texto": "que",
+      "inicio": 45.18,
+      "fin": 45.29
+    },
+    {
+      "texto": "siempre",
+      "inicio": 45.39,
+      "fin": 45.86
+    },
+    {
+      "texto": "coge",
+      "inicio": 45.86,
+      "fin": 46.11
+    },
+    {
+      "texto": "el",
+      "inicio": 46.12,
+      "fin": 46.25
+    },
+    {
+      "texto": "atajo.",
+      "inicio": 46.25,
+      "fin": 46.88
+    }
+  ]
+}

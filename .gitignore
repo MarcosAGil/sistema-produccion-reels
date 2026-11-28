@@ -1,4 +1,4 @@
-# Lo de cada sistema (lo instala instalar.mjs en cada máquina)
+# Lo de cada sistema (lo instala instalar.mjs en cada máquina, o npm install y preparar.sh al desarrollar)
 node_modules/
 
 # Lo de cada creador: nunca va al repositorio
@@ -10,7 +10,16 @@ plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/proyec
 plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/salida/*
 !plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/salida/.gitkeep
 
-# Borradores de los ejemplos (se rehacen con render.mjs --borrador)
-**/ejemplo/*/revisar/*.mp4
+# Lo que se rehace al trabajar: borradores, cachés de escena y lo que deja la puerta de un look
+# (de sus pruebas solo viajan la hoja de contacto y la revisión)
+revisar/
+.escena/
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/*/pruebas/*.mp4
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/*/pruebas/.*
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/*/pruebas/_*
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/*/pruebas/*-revisar.txt
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/*/pruebas/informe.json
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilos/plantillas-neutras.jpg
 
 .DS_Store
+icon.png

@@ -1,0 +1,645 @@
+{
+  "firma": "5167f185d529",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:ef964f8311e82fca67963760412f758c",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.04,
+      "fin": 0.18
+    },
+    {
+      "texto": "si",
+      "inicio": 0.18,
+      "fin": 0.27
+    },
+    {
+      "texto": "tiras",
+      "inicio": 0.34,
+      "fin": 0.56
+    },
+    {
+      "texto": "una",
+      "inicio": 0.61,
+      "fin": 0.78
+    },
+    {
+      "texto": "moneda",
+      "inicio": 0.78,
+      "fin": 1.13
+    },
+    {
+      "texto": "desde",
+      "inicio": 1.13,
+      "fin": 1.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.45,
+      "fin": 1.57
+    },
+    {
+      "texto": "alto",
+      "inicio": 1.57,
+      "fin": 1.82
+    },
+    {
+      "texto": "del",
+      "inicio": 1.82,
+      "fin": 2
+    },
+    {
+      "texto": "Empire",
+      "inicio": 2,
+      "fin": 2.37
+    },
+    {
+      "texto": "State",
+      "inicio": 2.37,
+      "fin": 2.72
+    },
+    {
+      "texto": "y",
+      "inicio": 2.72,
+      "fin": 2.8
+    },
+    {
+      "texto": "le",
+      "inicio": 2.8,
+      "fin": 2.84
+    },
+    {
+      "texto": "da",
+      "inicio": 3,
+      "fin": 3.04
+    },
+    {
+      "texto": "a",
+      "inicio": 3.03,
+      "fin": 3.08
+    },
+    {
+      "texto": "alguien",
+      "inicio": 3.08,
+      "fin": 3.48
+    },
+    {
+      "texto": "en",
+      "inicio": 3.48,
+      "fin": 3.59
+    },
+    {
+      "texto": "la",
+      "inicio": 3.59,
+      "fin": 3.7
+    },
+    {
+      "texto": "cabeza?",
+      "inicio": 3.7,
+      "fin": 4.2
+    },
+    {
+      "texto": "Mucha",
+      "inicio": 4.32,
+      "fin": 4.55
+    },
+    {
+      "texto": "gente",
+      "inicio": 4.62,
+      "fin": 4.95
+    },
+    {
+      "texto": "cree",
+      "inicio": 4.95,
+      "fin": 5.22
+    },
+    {
+      "texto": "que",
+      "inicio": 5.22,
+      "fin": 5.41
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.41,
+      "fin": 5.55
+    },
+    {
+      "texto": "mataría:",
+      "inicio": 5.55,
+      "fin": 6.34
+    },
+    {
+      "texto": "son",
+      "inicio": 6.38,
+      "fin": 6.61
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 6.68,
+      "fin": 7.148
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 7.148,
+      "fin": 7.46
+    },
+    {
+      "texto": "metros",
+      "inicio": 7.46,
+      "fin": 8.02
+    },
+    {
+      "texto": "de",
+      "inicio": 8.02,
+      "fin": 8.2
+    },
+    {
+      "texto": "caída.",
+      "inicio": 8.2,
+      "fin": 9.06
+    },
+    {
+      "texto": "Sin",
+      "inicio": 9.12,
+      "fin": 9.27
+    },
+    {
+      "texto": "aire,",
+      "inicio": 9.29,
+      "fin": 9.64
+    },
+    {
+      "texto": "llegaría",
+      "inicio": 9.69,
+      "fin": 10.29
+    },
+    {
+      "texto": "abajo",
+      "inicio": 10.29,
+      "fin": 10.63
+    },
+    {
+      "texto": "a",
+      "inicio": 10.63,
+      "fin": 10.7
+    },
+    {
+      "texto": "más",
+      "inicio": 10.7,
+      "fin": 10.97
+    },
+    {
+      "texto": "de",
+      "inicio": 10.97,
+      "fin": 11.1
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 11.1,
+      "fin": 11.72
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 11.72,
+      "fin": 12.46
+    },
+    {
+      "texto": "por",
+      "inicio": 12.46,
+      "fin": 12.66
+    },
+    {
+      "texto": "hora.",
+      "inicio": 12.66,
+      "fin": 13.26
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.3,
+      "fin": 13.65
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.65,
+      "fin": 13.94
+    },
+    {
+      "texto": "aire.",
+      "inicio": 13.94,
+      "fin": 14.64
+    },
+    {
+      "texto": "Una",
+      "inicio": 14.68,
+      "fin": 14.83
+    },
+    {
+      "texto": "moneda",
+      "inicio": 14.85,
+      "fin": 15.27
+    },
+    {
+      "texto": "es",
+      "inicio": 15.27,
+      "fin": 15.41
+    },
+    {
+      "texto": "plana",
+      "inicio": 15.41,
+      "fin": 15.76
+    },
+    {
+      "texto": "y",
+      "inicio": 15.76,
+      "fin": 15.83
+    },
+    {
+      "texto": "ligera,",
+      "inicio": 15.83,
+      "fin": 16.34
+    },
+    {
+      "texto": "y",
+      "inicio": 16.39,
+      "fin": 16.46
+    },
+    {
+      "texto": "el",
+      "inicio": 16.46,
+      "fin": 16.6
+    },
+    {
+      "texto": "aire",
+      "inicio": 16.6,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 16.88,
+      "fin": 17.02
+    },
+    {
+      "texto": "frena",
+      "inicio": 17.02,
+      "fin": 17.36
+    },
+    {
+      "texto": "enseguida.",
+      "inicio": 17.37,
+      "fin": 18.24
+    },
+    {
+      "texto": "A",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "texto": "los",
+      "inicio": 18.3,
+      "fin": 18.49
+    },
+    {
+      "texto": "quince",
+      "inicio": 18.49,
+      "fin": 18.88
+    },
+    {
+      "texto": "metros",
+      "inicio": 18.88,
+      "fin": 19.27
+    },
+    {
+      "texto": "ya",
+      "inicio": 19.27,
+      "fin": 19.39
+    },
+    {
+      "texto": "no",
+      "inicio": 19.4,
+      "fin": 19.53
+    },
+    {
+      "texto": "acelera",
+      "inicio": 19.53,
+      "fin": 19.94
+    },
+    {
+      "texto": "más:",
+      "inicio": 19.99,
+      "fin": 20.5
+    },
+    {
+      "texto": "baja",
+      "inicio": 20.54,
+      "fin": 20.76
+    },
+    {
+      "texto": "dando",
+      "inicio": 20.76,
+      "fin": 21.06
+    },
+    {
+      "texto": "vueltas,",
+      "inicio": 21.11,
+      "fin": 21.68
+    },
+    {
+      "texto": "como",
+      "inicio": 21.68,
+      "fin": 21.94
+    },
+    {
+      "texto": "una",
+      "inicio": 21.95,
+      "fin": 22.15
+    },
+    {
+      "texto": "hoja,",
+      "inicio": 22.15,
+      "fin": 22.54
+    },
+    {
+      "texto": "a",
+      "inicio": 22.54,
+      "fin": 22.58
+    },
+    {
+      "texto": "unos",
+      "inicio": 22.62,
+      "fin": 22.87
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 22.87,
+      "fin": 23.22
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 23.47,
+      "fin": 24
+    },
+    {
+      "texto": "por",
+      "inicio": 24,
+      "fin": 24.2
+    },
+    {
+      "texto": "hora.",
+      "inicio": 24.2,
+      "fin": 24.7
+    },
+    {
+      "texto": "Si",
+      "inicio": 24.8,
+      "fin": 24.9
+    },
+    {
+      "texto": "te",
+      "inicio": 24.9,
+      "fin": 25.03
+    },
+    {
+      "texto": "da,",
+      "inicio": 25.1,
+      "fin": 25.31
+    },
+    {
+      "texto": "es",
+      "inicio": 25.32,
+      "fin": 25.46
+    },
+    {
+      "texto": "como",
+      "inicio": 25.46,
+      "fin": 25.75
+    },
+    {
+      "texto": "un",
+      "inicio": 25.75,
+      "fin": 25.89
+    },
+    {
+      "texto": "capirotazo",
+      "inicio": 25.89,
+      "fin": 26.6
+    },
+    {
+      "texto": "en",
+      "inicio": 26.6,
+      "fin": 26.75
+    },
+    {
+      "texto": "la",
+      "inicio": 26.75,
+      "fin": 26.89
+    },
+    {
+      "texto": "frente.",
+      "inicio": 26.89,
+      "fin": 27.49
+    },
+    {
+      "texto": "Lo",
+      "inicio": 27.68,
+      "fin": 27.78
+    },
+    {
+      "texto": "peligroso",
+      "inicio": 27.78,
+      "fin": 28.41
+    },
+    {
+      "texto": "sería",
+      "inicio": 28.41,
+      "fin": 28.83
+    },
+    {
+      "texto": "un",
+      "inicio": 28.83,
+      "fin": 28.93
+    },
+    {
+      "texto": "boli:",
+      "inicio": 28.99,
+      "fin": 29.5
+    },
+    {
+      "texto": "puede",
+      "inicio": 29.82,
+      "fin": 30.05
+    },
+    {
+      "texto": "caer",
+      "inicio": 30.12,
+      "fin": 30.28
+    },
+    {
+      "texto": "de",
+      "inicio": 30.28,
+      "fin": 30.34
+    },
+    {
+      "texto": "punta,",
+      "inicio": 30.39,
+      "fin": 30.78
+    },
+    {
+      "texto": "como",
+      "inicio": 30.78,
+      "fin": 31.01
+    },
+    {
+      "texto": "una",
+      "inicio": 31.01,
+      "fin": 31.18
+    },
+    {
+      "texto": "flecha,",
+      "inicio": 31.18,
+      "fin": 31.62
+    },
+    {
+      "texto": "a",
+      "inicio": 31.62,
+      "fin": 31.68
+    },
+    {
+      "texto": "más",
+      "inicio": 31.68,
+      "fin": 31.91
+    },
+    {
+      "texto": "de",
+      "inicio": 31.91,
+      "fin": 32.02
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 32.02,
+      "fin": 32.5
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 32.71,
+      "fin": 33.17
+    },
+    {
+      "texto": "por",
+      "inicio": 33.17,
+      "fin": 33.34
+    },
+    {
+      "texto": "hora.",
+      "inicio": 33.34,
+      "fin": 33.9
+    },
+    {
+      "texto": "Así",
+      "inicio": 33.94,
+      "fin": 34.17
+    },
+    {
+      "texto": "que",
+      "inicio": 34.24,
+      "fin": 34.4
+    },
+    {
+      "texto": "la",
+      "inicio": 34.4,
+      "fin": 34.54
+    },
+    {
+      "texto": "moneda",
+      "inicio": 34.54,
+      "fin": 34.96
+    },
+    {
+      "texto": "no",
+      "inicio": 34.96,
+      "fin": 35.1
+    },
+    {
+      "texto": "te",
+      "inicio": 35.1,
+      "fin": 35.19
+    },
+    {
+      "texto": "mataría;",
+      "inicio": 35.25,
+      "fin": 36.08
+    },
+    {
+      "texto": "el",
+      "inicio": 36.12,
+      "fin": 36.25
+    },
+    {
+      "texto": "boli,",
+      "inicio": 36.25,
+      "fin": 36.59
+    },
+    {
+      "texto": "sí",
+      "inicio": 36.59,
+      "fin": 36.85
+    },
+    {
+      "texto": "podría.",
+      "inicio": 36.85,
+      "fin": 37.76
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 37.8,
+      "fin": 38.32
+    },
+    {
+      "texto": "a",
+      "inicio": 38.37,
+      "fin": 38.42
+    },
+    {
+      "texto": "ese",
+      "inicio": 38.42,
+      "fin": 38.6
+    },
+    {
+      "texto": "amigo",
+      "inicio": 38.6,
+      "fin": 38.9
+    },
+    {
+      "texto": "que",
+      "inicio": 38.9,
+      "fin": 39.05
+    },
+    {
+      "texto": "todavía",
+      "inicio": 39.11,
+      "fin": 39.56
+    },
+    {
+      "texto": "se",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.68,
+      "fin": 39.8
+    },
+    {
+      "texto": "cree.",
+      "inicio": 39.8,
+      "fin": 40.18
+    }
+  ]
+}

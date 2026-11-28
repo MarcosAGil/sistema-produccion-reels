@@ -1,0 +1,175 @@
+{
+  "firma": "ba146c454fe7",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:b4ee0ba90a7b3a8909ed07e99adadfed",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0.06,
+      "fin": 0.13
+    },
+    {
+      "texto": "cavas",
+      "inicio": 0.13,
+      "fin": 0.46
+    },
+    {
+      "texto": "un",
+      "inicio": 0.46,
+      "fin": 0.59
+    },
+    {
+      "texto": "agujero",
+      "inicio": 0.59,
+      "fin": 1.05
+    },
+    {
+      "texto": "en",
+      "inicio": 1.05,
+      "fin": 1.17
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.18,
+      "fin": 1.31
+    },
+    {
+      "texto": "jardín",
+      "inicio": 1.31,
+      "fin": 1.8
+    },
+    {
+      "texto": "y",
+      "inicio": 1.86,
+      "fin": 1.9
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.93,
+      "fin": 2.04
+    },
+    {
+      "texto": "llenas",
+      "inicio": 2.05,
+      "fin": 2.43
+    },
+    {
+      "texto": "con",
+      "inicio": 2.49,
+      "fin": 2.62
+    },
+    {
+      "texto": "la",
+      "inicio": 2.62,
+      "fin": 2.75
+    },
+    {
+      "texto": "manguera,",
+      "inicio": 2.75,
+      "fin": 3.42
+    },
+    {
+      "texto": "tienes",
+      "inicio": 3.49,
+      "fin": 3.76
+    },
+    {
+      "texto": "una",
+      "inicio": 3.76,
+      "fin": 3.92
+    },
+    {
+      "texto": "piscina.",
+      "inicio": 3.93,
+      "fin": 4.38
+    },
+    {
+      "texto": "Pero",
+      "inicio": 4.59,
+      "fin": 4.84
+    },
+    {
+      "texto": "la",
+      "inicio": 4.84,
+      "fin": 4.99
+    },
+    {
+      "texto": "mitad",
+      "inicio": 5.06,
+      "fin": 5.4
+    },
+    {
+      "texto": "de",
+      "inicio": 5.43,
+      "fin": 5.6
+    },
+    {
+      "texto": "la",
+      "inicio": 5.6,
+      "fin": 5.77
+    },
+    {
+      "texto": "tierra",
+      "inicio": 5.77,
+      "fin": 6.27
+    },
+    {
+      "texto": "son",
+      "inicio": 6.27,
+      "fin": 6.52
+    },
+    {
+      "texto": "huecos,",
+      "inicio": 6.53,
+      "fin": 7.22
+    },
+    {
+      "texto": "y",
+      "inicio": 7.22,
+      "fin": 7.29
+    },
+    {
+      "texto": "se",
+      "inicio": 7.29,
+      "fin": 7.43
+    },
+    {
+      "texto": "bebe",
+      "inicio": 7.43,
+      "fin": 7.63
+    },
+    {
+      "texto": "el",
+      "inicio": 7.63,
+      "fin": 7.71
+    },
+    {
+      "texto": "agua",
+      "inicio": 7.99,
+      "fin": 8.13
+    },
+    {
+      "texto": "como",
+      "inicio": 8.13,
+      "fin": 8.41
+    },
+    {
+      "texto": "una",
+      "inicio": 8.41,
+      "fin": 8.61
+    },
+    {
+      "texto": "esponja.",
+      "inicio": 8.66,
+      "fin": 9.36
+    }
+  ]
+}

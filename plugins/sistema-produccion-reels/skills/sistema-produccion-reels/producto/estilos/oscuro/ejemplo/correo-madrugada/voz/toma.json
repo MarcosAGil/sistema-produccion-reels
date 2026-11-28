@@ -1,0 +1,180 @@
+{
+  "firma": "04b08546a47c",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:0b0f3c0c0d479bd076dc84747ac721d3",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Dejó",
+      "inicio": 0.03,
+      "fin": 0.45
+    },
+    {
+      "texto": "que",
+      "inicio": 0.45,
+      "fin": 0.72
+    },
+    {
+      "texto": "una",
+      "inicio": 0.72,
+      "fin": 1
+    },
+    {
+      "texto": "ía",
+      "inicio": 1,
+      "fin": 1.15
+    },
+    {
+      "texto": "contestara",
+      "inicio": 1.19,
+      "fin": 1.84
+    },
+    {
+      "texto": "sus",
+      "inicio": 1.84,
+      "fin": 2.02
+    },
+    {
+      "texto": "correos",
+      "inicio": 2.02,
+      "fin": 2.38
+    },
+    {
+      "texto": "para",
+      "inicio": 2.48,
+      "fin": 2.76
+    },
+    {
+      "texto": "ganar",
+      "inicio": 2.76,
+      "fin": 3.13
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 3.13,
+      "fin": 3.82
+    },
+    {
+      "texto": "Al",
+      "inicio": 3.85,
+      "fin": 4.02
+    },
+    {
+      "texto": "mes,",
+      "inicio": 4.02,
+      "fin": 4.54
+    },
+    {
+      "texto": "su",
+      "inicio": 4.54,
+      "fin": 4.7
+    },
+    {
+      "texto": "jefe",
+      "inicio": 4.71,
+      "fin": 5.05
+    },
+    {
+      "texto": "le",
+      "inicio": 5.05,
+      "fin": 5.22
+    },
+    {
+      "texto": "dijo",
+      "inicio": 5.22,
+      "fin": 5.54
+    },
+    {
+      "texto": "que",
+      "inicio": 5.61,
+      "fin": 5.81
+    },
+    {
+      "texto": "nunca",
+      "inicio": 5.81,
+      "fin": 6.2
+    },
+    {
+      "texto": "había",
+      "inicio": 6.3,
+      "fin": 6.74
+    },
+    {
+      "texto": "escrito",
+      "inicio": 6.74,
+      "fin": 7.19
+    },
+    {
+      "texto": "tan",
+      "inicio": 7.19,
+      "fin": 7.7
+    },
+    {
+      "texto": "bien.",
+      "inicio": 7.7,
+      "fin": 8
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 8.03,
+      "fin": 8.32
+    },
+    {
+      "texto": "que",
+      "inicio": 8.39,
+      "fin": 8.53
+    },
+    {
+      "texto": "vio",
+      "inicio": 8.53,
+      "fin": 8.72
+    },
+    {
+      "texto": "uno",
+      "inicio": 8.72,
+      "fin": 8.89
+    },
+    {
+      "texto": "enviado",
+      "inicio": 8.95,
+      "fin": 9.32
+    },
+    {
+      "texto": "a",
+      "inicio": 9.38,
+      "fin": 9.44
+    },
+    {
+      "texto": "las",
+      "inicio": 9.44,
+      "fin": 9.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.64,
+      "fin": 9.84
+    },
+    {
+      "texto": "de",
+      "inicio": 9.84,
+      "fin": 9.97
+    },
+    {
+      "texto": "la",
+      "inicio": 9.99,
+      "fin": 10.09
+    },
+    {
+      "texto": "madrugada.",
+      "inicio": 10.1,
+      "fin": 10.93
+    }
+  ]
+}

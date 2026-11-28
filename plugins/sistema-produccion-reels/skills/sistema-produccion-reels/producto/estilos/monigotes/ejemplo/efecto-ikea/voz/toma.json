@@ -1,0 +1,660 @@
+{
+  "firma": "764c2e6290d2",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:e4596f3173594f58893ba427d56ad04f",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.04,
+      "fin": 0.24
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.24,
+      "fin": 0.44
+    },
+    {
+      "texto": "quieres",
+      "inicio": 0.44,
+      "fin": 0.78
+    },
+    {
+      "texto": "más",
+      "inicio": 0.78,
+      "fin": 0.98
+    },
+    {
+      "texto": "el",
+      "inicio": 0.98,
+      "fin": 1.08
+    },
+    {
+      "texto": "mueble",
+      "inicio": 1.08,
+      "fin": 1.3
+    },
+    {
+      "texto": "que",
+      "inicio": 1.38,
+      "fin": 1.51
+    },
+    {
+      "texto": "has",
+      "inicio": 1.51,
+      "fin": 1.67
+    },
+    {
+      "texto": "montado",
+      "inicio": 1.67,
+      "fin": 1.96
+    },
+    {
+      "texto": "tú,",
+      "inicio": 2.05,
+      "fin": 2.22
+    },
+    {
+      "texto": "aunque",
+      "inicio": 2.22,
+      "fin": 2.56
+    },
+    {
+      "texto": "esté",
+      "inicio": 2.56,
+      "fin": 2.83
+    },
+    {
+      "texto": "torcido?",
+      "inicio": 2.89,
+      "fin": 3.44
+    },
+    {
+      "texto": "Se",
+      "inicio": 3.49,
+      "fin": 3.61
+    },
+    {
+      "texto": "llama",
+      "inicio": 3.64,
+      "fin": 4.07
+    },
+    {
+      "texto": "efecto",
+      "inicio": 4.07,
+      "fin": 4.62
+    },
+    {
+      "texto": "ikea,",
+      "inicio": 4.62,
+      "fin": 5.16
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.25
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.25,
+      "fin": 5.4
+    },
+    {
+      "texto": "han",
+      "inicio": 5.49,
+      "fin": 5.69
+    },
+    {
+      "texto": "medido.",
+      "inicio": 5.7,
+      "fin": 6.56
+    },
+    {
+      "texto": "Unos",
+      "inicio": 6.61,
+      "fin": 6.84
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 6.84,
+      "fin": 7.63
+    },
+    {
+      "texto": "montaron",
+      "inicio": 7.63,
+      "fin": 8.21
+    },
+    {
+      "texto": "una",
+      "inicio": 8.21,
+      "fin": 8.42
+    },
+    {
+      "texto": "caja",
+      "inicio": 8.42,
+      "fin": 8.7
+    },
+    {
+      "texto": "de",
+      "inicio": 8.7,
+      "fin": 8.83
+    },
+    {
+      "texto": "ikea,",
+      "inicio": 8.83,
+      "fin": 9.12
+    },
+    {
+      "texto": "y",
+      "inicio": 9.12,
+      "fin": 9.19
+    },
+    {
+      "texto": "a",
+      "inicio": 9.19,
+      "fin": 9.26
+    },
+    {
+      "texto": "otros",
+      "inicio": 9.26,
+      "fin": 9.62
+    },
+    {
+      "texto": "se",
+      "inicio": 9.62,
+      "fin": 9.71
+    },
+    {
+      "texto": "la",
+      "inicio": 9.76,
+      "fin": 9.9
+    },
+    {
+      "texto": "dieron",
+      "inicio": 9.9,
+      "fin": 10.1
+    },
+    {
+      "texto": "montada.",
+      "inicio": 10.62,
+      "fin": 11.07
+    },
+    {
+      "texto": "Al",
+      "inicio": 11.21,
+      "fin": 11.31
+    },
+    {
+      "texto": "pujar",
+      "inicio": 11.31,
+      "fin": 11.69
+    },
+    {
+      "texto": "por",
+      "inicio": 11.69,
+      "fin": 11.92
+    },
+    {
+      "texto": "ella,",
+      "inicio": 11.92,
+      "fin": 12.38
+    },
+    {
+      "texto": "los",
+      "inicio": 12.38,
+      "fin": 12.61
+    },
+    {
+      "texto": "que",
+      "inicio": 12.61,
+      "fin": 12.84
+    },
+    {
+      "texto": "la",
+      "inicio": 12.84,
+      "fin": 12.99
+    },
+    {
+      "texto": "habían",
+      "inicio": 12.99,
+      "fin": 13.43
+    },
+    {
+      "texto": "montado",
+      "inicio": 13.6,
+      "fin": 14.06
+    },
+    {
+      "texto": "ofrecieron",
+      "inicio": 14.07,
+      "fin": 14.7
+    },
+    {
+      "texto": "un",
+      "inicio": 14.7,
+      "fin": 15.25
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 15.25,
+      "fin": 15.359
+    },
+    {
+      "texto": "por",
+      "inicio": 15.359,
+      "fin": 15.414
+    },
+    {
+      "texto": "ciento",
+      "inicio": 15.414,
+      "fin": 15.51
+    },
+    {
+      "texto": "más.",
+      "inicio": 15.51,
+      "fin": 16.15
+    },
+    {
+      "texto": "Con",
+      "inicio": 16.2,
+      "fin": 16.36
+    },
+    {
+      "texto": "grullas",
+      "inicio": 16.38,
+      "fin": 16.86
+    },
+    {
+      "texto": "de",
+      "inicio": 16.86,
+      "fin": 16.97
+    },
+    {
+      "texto": "papel,",
+      "inicio": 17,
+      "fin": 17.46
+    },
+    {
+      "texto": "quien",
+      "inicio": 17.51,
+      "fin": 17.83
+    },
+    {
+      "texto": "dobló",
+      "inicio": 17.83,
+      "fin": 18.26
+    },
+    {
+      "texto": "la",
+      "inicio": 18.26,
+      "fin": 18.39
+    },
+    {
+      "texto": "suya",
+      "inicio": 18.39,
+      "fin": 18.74
+    },
+    {
+      "texto": "pagaba",
+      "inicio": 18.74,
+      "fin": 19.14
+    },
+    {
+      "texto": "casi",
+      "inicio": 19.18,
+      "fin": 19.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.44,
+      "fin": 19.56
+    },
+    {
+      "texto": "mismo",
+      "inicio": 19.56,
+      "fin": 19.7
+    },
+    {
+      "texto": "que",
+      "inicio": 19.7,
+      "fin": 20.26
+    },
+    {
+      "texto": "otros",
+      "inicio": 20.26,
+      "fin": 20.45
+    },
+    {
+      "texto": "por",
+      "inicio": 20.45,
+      "fin": 20.66
+    },
+    {
+      "texto": "la",
+      "inicio": 20.66,
+      "fin": 20.7
+    },
+    {
+      "texto": "de",
+      "inicio": 20.82,
+      "fin": 20.92
+    },
+    {
+      "texto": "un",
+      "inicio": 21.04,
+      "fin": 21.11
+    },
+    {
+      "texto": "experto.",
+      "inicio": 21.12,
+      "fin": 21.58
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.62,
+      "fin": 21.715
+    },
+    {
+      "texto": "quien",
+      "inicio": 21.715,
+      "fin": 22
+    },
+    {
+      "texto": "no",
+      "inicio": 22,
+      "fin": 22.13
+    },
+    {
+      "texto": "la",
+      "inicio": 22.14,
+      "fin": 22.28
+    },
+    {
+      "texto": "había",
+      "inicio": 22.28,
+      "fin": 22.7
+    },
+    {
+      "texto": "doblado",
+      "inicio": 22.7,
+      "fin": 23.31
+    },
+    {
+      "texto": "ofrecía",
+      "inicio": 23.36,
+      "fin": 23.86
+    },
+    {
+      "texto": "por",
+      "inicio": 24.02,
+      "fin": 24.1
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.1,
+      "fin": 24.31
+    },
+    {
+      "texto": "grulla",
+      "inicio": 24.31,
+      "fin": 24.73
+    },
+    {
+      "texto": "casi",
+      "inicio": 24.73,
+      "fin": 25
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25,
+      "fin": 25.12
+    },
+    {
+      "texto": "veces",
+      "inicio": 25.12,
+      "fin": 25.72
+    },
+    {
+      "texto": "menos.",
+      "inicio": 25.72,
+      "fin": 26.1
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.45,
+      "fin": 26.69
+    },
+    {
+      "texto": "hay",
+      "inicio": 26.69,
+      "fin": 26.91
+    },
+    {
+      "texto": "truco:",
+      "inicio": 26.91,
+      "fin": 27.5
+    },
+    {
+      "texto": "quien",
+      "inicio": 27.5,
+      "fin": 27.85
+    },
+    {
+      "texto": "paró",
+      "inicio": 27.85,
+      "fin": 28.2
+    },
+    {
+      "texto": "a",
+      "inicio": 28.2,
+      "fin": 28.27
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.27,
+      "fin": 28.48
+    },
+    {
+      "texto": "pasos",
+      "inicio": 28.48,
+      "fin": 28.83
+    },
+    {
+      "texto": "de",
+      "inicio": 28.84,
+      "fin": 28.97
+    },
+    {
+      "texto": "acabar",
+      "inicio": 28.97,
+      "fin": 29.38
+    },
+    {
+      "texto": "la",
+      "inicio": 29.42,
+      "fin": 29.53
+    },
+    {
+      "texto": "caja",
+      "inicio": 29.53,
+      "fin": 29.87
+    },
+    {
+      "texto": "pujó",
+      "inicio": 29.87,
+      "fin": 30.3
+    },
+    {
+      "texto": "menos",
+      "inicio": 30.5,
+      "fin": 30.65
+    },
+    {
+      "texto": "de",
+      "inicio": 30.65,
+      "fin": 30.79
+    },
+    {
+      "texto": "la",
+      "inicio": 30.79,
+      "fin": 30.92
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 31.06,
+      "fin": 31.54
+    },
+    {
+      "texto": "Así",
+      "inicio": 31.59,
+      "fin": 31.83
+    },
+    {
+      "texto": "que",
+      "inicio": 31.83,
+      "fin": 32.05
+    },
+    {
+      "texto": "ese",
+      "inicio": 32.06,
+      "fin": 32.28
+    },
+    {
+      "texto": "mueble",
+      "inicio": 32.28,
+      "fin": 32.72
+    },
+    {
+      "texto": "no",
+      "inicio": 32.72,
+      "fin": 32.84
+    },
+    {
+      "texto": "vale",
+      "inicio": 32.89,
+      "fin": 33.16
+    },
+    {
+      "texto": "más",
+      "inicio": 33.16,
+      "fin": 33.47
+    },
+    {
+      "texto": "por",
+      "inicio": 33.47,
+      "fin": 33.69
+    },
+    {
+      "texto": "bueno:",
+      "inicio": 33.69,
+      "fin": 34.36
+    },
+    {
+      "texto": "vale",
+      "inicio": 34.36,
+      "fin": 34.64
+    },
+    {
+      "texto": "más",
+      "inicio": 34.64,
+      "fin": 34.92
+    },
+    {
+      "texto": "porque",
+      "inicio": 34.92,
+      "fin": 35.09
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.09,
+      "fin": 35.61
+    },
+    {
+      "texto": "has",
+      "inicio": 35.61,
+      "fin": 35.69
+    },
+    {
+      "texto": "acabado",
+      "inicio": 35.69,
+      "fin": 36.06
+    },
+    {
+      "texto": "tú.",
+      "inicio": 36.2,
+      "fin": 36.63
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 36.68,
+      "fin": 37.24
+    },
+    {
+      "texto": "a",
+      "inicio": 37.24,
+      "fin": 37.3
+    },
+    {
+      "texto": "ese",
+      "inicio": 37.3,
+      "fin": 37.45
+    },
+    {
+      "texto": "amigo",
+      "inicio": 37.48,
+      "fin": 37.78
+    },
+    {
+      "texto": "que",
+      "inicio": 37.78,
+      "fin": 37.94
+    },
+    {
+      "texto": "aún",
+      "inicio": 37.96,
+      "fin": 38.2
+    },
+    {
+      "texto": "presume",
+      "inicio": 38.2,
+      "fin": 38.6
+    },
+    {
+      "texto": "de",
+      "inicio": 38.7,
+      "fin": 38.74
+    },
+    {
+      "texto": "la",
+      "inicio": 38.74,
+      "fin": 38.86
+    },
+    {
+      "texto": "estantería",
+      "inicio": 38.86,
+      "fin": 39.47
+    },
+    {
+      "texto": "que",
+      "inicio": 39.53,
+      "fin": 39.7
+    },
+    {
+      "texto": "montó",
+      "inicio": 39.7,
+      "fin": 40.06
+    },
+    {
+      "texto": "él.",
+      "inicio": 40.06,
+      "fin": 40.48
+    }
+  ]
+}

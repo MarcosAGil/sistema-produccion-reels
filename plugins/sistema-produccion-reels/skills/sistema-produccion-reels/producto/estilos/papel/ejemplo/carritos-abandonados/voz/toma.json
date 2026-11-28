@@ -1,0 +1,645 @@
+{
+  "firma": "ac6474f52a4c",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:415d6c1dca0cf58b93b46c7589680749",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿Sabías",
+      "inicio": 0.07,
+      "fin": 0.48
+    },
+    {
+      "texto": "que",
+      "inicio": 0.56,
+      "fin": 0.65
+    },
+    {
+      "texto": "de",
+      "inicio": 0.65,
+      "fin": 0.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 0.76,
+      "fin": 0.98
+    },
+    {
+      "texto": "diez",
+      "inicio": 0.98,
+      "fin": 1.31
+    },
+    {
+      "texto": "carritos",
+      "inicio": 1.31,
+      "fin": 1.73
+    },
+    {
+      "texto": "que",
+      "inicio": 1.75,
+      "fin": 1.91
+    },
+    {
+      "texto": "se",
+      "inicio": 1.91,
+      "fin": 2.02
+    },
+    {
+      "texto": "llenan",
+      "inicio": 2.02,
+      "fin": 2.35
+    },
+    {
+      "texto": "en",
+      "inicio": 2.35,
+      "fin": 2.45
+    },
+    {
+      "texto": "una",
+      "inicio": 2.46,
+      "fin": 2.62
+    },
+    {
+      "texto": "tienda",
+      "inicio": 2.62,
+      "fin": 2.95
+    },
+    {
+      "texto": "online,",
+      "inicio": 2.95,
+      "fin": 3.48
+    },
+    {
+      "texto": "siete",
+      "inicio": 3.48,
+      "fin": 3.58
+    },
+    {
+      "texto": "se",
+      "inicio": 3.77,
+      "fin": 3.85
+    },
+    {
+      "texto": "quedan",
+      "inicio": 3.85,
+      "fin": 4.29
+    },
+    {
+      "texto": "sin",
+      "inicio": 4.29,
+      "fin": 4.52
+    },
+    {
+      "texto": "pagar?",
+      "inicio": 4.52,
+      "fin": 5.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 5.22,
+      "fin": 5.284
+    },
+    {
+      "texto": "no",
+      "inicio": 5.284,
+      "fin": 5.38
+    },
+    {
+      "texto": "es",
+      "inicio": 5.38,
+      "fin": 5.53
+    },
+    {
+      "texto": "mala",
+      "inicio": 5.53,
+      "fin": 5.84
+    },
+    {
+      "texto": "suerte:",
+      "inicio": 5.84,
+      "fin": 6.48
+    },
+    {
+      "texto": "es",
+      "inicio": 6.61,
+      "fin": 6.73
+    },
+    {
+      "texto": "la",
+      "inicio": 6.73,
+      "fin": 6.89
+    },
+    {
+      "texto": "media",
+      "inicio": 6.89,
+      "fin": 7.34
+    },
+    {
+      "texto": "de",
+      "inicio": 7.34,
+      "fin": 7.51
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 7.51,
+      "fin": 7.96
+    },
+    {
+      "texto": "estudios.",
+      "inicio": 8.04,
+      "fin": 9.04
+    },
+    {
+      "texto": "Quitando",
+      "inicio": 9.11,
+      "fin": 9.52
+    },
+    {
+      "texto": "a",
+      "inicio": 9.6,
+      "fin": 9.64
+    },
+    {
+      "texto": "los",
+      "inicio": 9.63,
+      "fin": 9.8
+    },
+    {
+      "texto": "que",
+      "inicio": 9.88,
+      "fin": 10
+    },
+    {
+      "texto": "solo",
+      "inicio": 10,
+      "fin": 10.26
+    },
+    {
+      "texto": "miraban,",
+      "inicio": 10.26,
+      "fin": 10.84
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.84,
+      "fin": 11.02
+    },
+    {
+      "texto": "de",
+      "inicio": 11.03,
+      "fin": 11.15
+    },
+    {
+      "texto": "cada",
+      "inicio": 11.17,
+      "fin": 11.42
+    },
+    {
+      "texto": "diez",
+      "inicio": 11.42,
+      "fin": 11.81
+    },
+    {
+      "texto": "se",
+      "inicio": 11.81,
+      "fin": 11.94
+    },
+    {
+      "texto": "van",
+      "inicio": 11.94,
+      "fin": 12.13
+    },
+    {
+      "texto": "por",
+      "inicio": 12.13,
+      "fin": 12.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.32,
+      "fin": 12.45
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 12.45,
+      "fin": 13.01
+    },
+    {
+      "texto": "el",
+      "inicio": 13.09,
+      "fin": 13.18
+    },
+    {
+      "texto": "envío",
+      "inicio": 13.18,
+      "fin": 13.66
+    },
+    {
+      "texto": "y",
+      "inicio": 13.66,
+      "fin": 13.74
+    },
+    {
+      "texto": "los",
+      "inicio": 13.74,
+      "fin": 13.98
+    },
+    {
+      "texto": "gastos",
+      "inicio": 13.98,
+      "fin": 14.34
+    },
+    {
+      "texto": "extra.",
+      "inicio": 14.47,
+      "fin": 15.16
+    },
+    {
+      "texto": "Detrás:",
+      "inicio": 15.23,
+      "fin": 15.76
+    },
+    {
+      "texto": "que",
+      "inicio": 15.76,
+      "fin": 15.93
+    },
+    {
+      "texto": "tarde",
+      "inicio": 16,
+      "fin": 16.36
+    },
+    {
+      "texto": "en",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "llegar,",
+      "inicio": 16.61,
+      "fin": 17.03
+    },
+    {
+      "texto": "no",
+      "inicio": 17.03,
+      "fin": 17.14
+    },
+    {
+      "texto": "fiarse",
+      "inicio": 17.15,
+      "fin": 17.55
+    },
+    {
+      "texto": "de",
+      "inicio": 17.55,
+      "fin": 17.68
+    },
+    {
+      "texto": "dar",
+      "inicio": 17.68,
+      "fin": 17.88
+    },
+    {
+      "texto": "la",
+      "inicio": 17.88,
+      "fin": 17.96
+    },
+    {
+      "texto": "tarjeta",
+      "inicio": 18.04,
+      "fin": 18.47
+    },
+    {
+      "texto": "y",
+      "inicio": 18.47,
+      "fin": 18.53
+    },
+    {
+      "texto": "tener",
+      "inicio": 18.53,
+      "fin": 18.72
+    },
+    {
+      "texto": "que",
+      "inicio": 18.93,
+      "fin": 19.07
+    },
+    {
+      "texto": "crearse",
+      "inicio": 19.07,
+      "fin": 19.49
+    },
+    {
+      "texto": "una",
+      "inicio": 19.54,
+      "fin": 19.74
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 19.74,
+      "fin": 20.34
+    },
+    {
+      "texto": "Y",
+      "inicio": 20.6,
+      "fin": 20.656
+    },
+    {
+      "texto": "el",
+      "inicio": 20.656,
+      "fin": 20.74
+    },
+    {
+      "texto": "pago",
+      "inicio": 20.74,
+      "fin": 21
+    },
+    {
+      "texto": "medio",
+      "inicio": 21,
+      "fin": 21.31
+    },
+    {
+      "texto": "te",
+      "inicio": 21.38,
+      "fin": 21.48
+    },
+    {
+      "texto": "pone",
+      "inicio": 21.48,
+      "fin": 21.75
+    },
+    {
+      "texto": "delante",
+      "inicio": 21.75,
+      "fin": 22.22
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 22.22,
+      "fin": 22.63
+    },
+    {
+      "texto": "casillas,",
+      "inicio": 22.63,
+      "fin": 23.3
+    },
+    {
+      "texto": "cuando",
+      "inicio": 23.3,
+      "fin": 23.7
+    },
+    {
+      "texto": "puede",
+      "inicio": 23.71,
+      "fin": 24.05
+    },
+    {
+      "texto": "bastar",
+      "inicio": 24.05,
+      "fin": 24.45
+    },
+    {
+      "texto": "con",
+      "inicio": 24.45,
+      "fin": 24.65
+    },
+    {
+      "texto": "doce.",
+      "inicio": 24.65,
+      "fin": 25.42
+    },
+    {
+      "texto": "Arreglando",
+      "inicio": 25.83,
+      "fin": 26.5
+    },
+    {
+      "texto": "solo",
+      "inicio": 26.5,
+      "fin": 26.79
+    },
+    {
+      "texto": "el",
+      "inicio": 26.79,
+      "fin": 26.94
+    },
+    {
+      "texto": "pago,",
+      "inicio": 26.94,
+      "fin": 27.37
+    },
+    {
+      "texto": "una",
+      "inicio": 27.37,
+      "fin": 27.59
+    },
+    {
+      "texto": "tienda",
+      "inicio": 27.59,
+      "fin": 28.03
+    },
+    {
+      "texto": "grande",
+      "inicio": 28.03,
+      "fin": 28.47
+    },
+    {
+      "texto": "puede",
+      "inicio": 28.47,
+      "fin": 28.84
+    },
+    {
+      "texto": "vender",
+      "inicio": 28.84,
+      "fin": 29.28
+    },
+    {
+      "texto": "un",
+      "inicio": 29.28,
+      "fin": 29.34
+    },
+    {
+      "texto": "treinta",
+      "inicio": 29.53,
+      "fin": 29.64
+    },
+    {
+      "texto": "y",
+      "inicio": 29.64,
+      "fin": 29.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 29.667,
+      "fin": 29.749
+    },
+    {
+      "texto": "por",
+      "inicio": 29.749,
+      "fin": 29.804
+    },
+    {
+      "texto": "ciento",
+      "inicio": 29.804,
+      "fin": 29.9
+    },
+    {
+      "texto": "más",
+      "inicio": 29.97,
+      "fin": 30.19
+    },
+    {
+      "texto": "con",
+      "inicio": 30.23,
+      "fin": 30.45
+    },
+    {
+      "texto": "las",
+      "inicio": 30.45,
+      "fin": 30.67
+    },
+    {
+      "texto": "mismas",
+      "inicio": 30.67,
+      "fin": 31.1
+    },
+    {
+      "texto": "visitas.",
+      "inicio": 31.46,
+      "fin": 31.98
+    },
+    {
+      "texto": "Así",
+      "inicio": 32.05,
+      "fin": 32.27
+    },
+    {
+      "texto": "que",
+      "inicio": 32.27,
+      "fin": 32.46
+    },
+    {
+      "texto": "el",
+      "inicio": 32.54,
+      "fin": 32.63
+    },
+    {
+      "texto": "problema",
+      "inicio": 32.63,
+      "fin": 33.22
+    },
+    {
+      "texto": "no",
+      "inicio": 33.22,
+      "fin": 33.3
+    },
+    {
+      "texto": "son",
+      "inicio": 33.43,
+      "fin": 33.58
+    },
+    {
+      "texto": "las",
+      "inicio": 33.58,
+      "fin": 33.8
+    },
+    {
+      "texto": "visitas:",
+      "inicio": 33.8,
+      "fin": 34.53
+    },
+    {
+      "texto": "es",
+      "inicio": 34.53,
+      "fin": 34.67
+    },
+    {
+      "texto": "el",
+      "inicio": 34.67,
+      "fin": 34.78
+    },
+    {
+      "texto": "último",
+      "inicio": 34.86,
+      "fin": 35.33
+    },
+    {
+      "texto": "paso.",
+      "inicio": 35.33,
+      "fin": 35.94
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 36.01,
+      "fin": 36.59
+    },
+    {
+      "texto": "a",
+      "inicio": 36.6,
+      "fin": 36.67
+    },
+    {
+      "texto": "ese",
+      "inicio": 36.67,
+      "fin": 36.87
+    },
+    {
+      "texto": "amigo",
+      "inicio": 36.87,
+      "fin": 37.21
+    },
+    {
+      "texto": "que",
+      "inicio": 37.21,
+      "fin": 37.4
+    },
+    {
+      "texto": "tiene",
+      "inicio": 37.41,
+      "fin": 37.75
+    },
+    {
+      "texto": "tienda",
+      "inicio": 37.75,
+      "fin": 38.16
+    },
+    {
+      "texto": "online",
+      "inicio": 38.16,
+      "fin": 38.57
+    },
+    {
+      "texto": "y",
+      "inicio": 38.57,
+      "fin": 38.64
+    },
+    {
+      "texto": "solo",
+      "inicio": 38.64,
+      "fin": 38.91
+    },
+    {
+      "texto": "mira",
+      "inicio": 38.91,
+      "fin": 39.18
+    },
+    {
+      "texto": "las",
+      "inicio": 39.18,
+      "fin": 39.38
+    },
+    {
+      "texto": "visitas.",
+      "inicio": 39.38,
+      "fin": 40.18
+    }
+  ]
+}

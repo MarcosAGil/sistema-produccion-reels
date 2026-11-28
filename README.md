@@ -53,30 +53,15 @@ plugins/sistema-produccion-reels/
   skills/sistema-produccion-reels/
     SKILL.md                               cuándo se usa y cómo: instalar o actualizar la carpeta, y seguir su AGENTS.md
     instalar.mjs                           copia el producto a la carpeta del creador y prepara la máquina
-    producto/                              la carpeta de Sistema de Producción Reels entera (sin node_modules, proyectos ni salida)
-herramientas/empaquetar.sh                 vuelve a copiar la carpeta original dentro de producto/
+    producto/                              el sistema entero; aquí se desarrolla
+desarrollo/                                lo que hace falta para seguir desarrollándolo (no lo usa quien instala)
+herramientas/comprobar.sh                  lo que se mira antes de subir un cambio
+PUBLICAR.md                                cómo se mantiene y se publica
 ```
 
-## Mantenimiento
+## Qué no va en el repositorio
 
-- **Comprobar el marketplace:** `claude plugin validate .`
-- **Lista de looks:** `estilos/LEEME.md` y `estilos/CATALOGO.md` se generan desde las fichas con
-  `node _lab/herramientas/leeme.mjs` y `node _lab/herramientas/catalogo.mjs`, dentro del producto.
-- **Cuando cambie la carpeta original:** `bash herramientas/empaquetar.sh "/ruta/a/Sistema-Produccion-Reels"` y sube `version` en
-  `plugins/sistema-produccion-reels/.claude-plugin/plugin.json`. Las carpetas de los creadores se ponen al día solas la próxima vez
-  que usen la skill (`instalar.mjs --actualizar`).
-
-## Qué no va dentro
-
-- `node_modules/`, el Chromium de Playwright y Whisper: los instala `instalar.mjs` en cada máquina (son binarios de cada
-  sistema y pesan unos 3,5 GB).
-- `proyectos/`, `salida/`, `preferencias.md`, `.env.local` y `maquina.md`: son de cada creador (`.gitignore`).
-- Los borradores `revisar/` de los ejemplos: se rehacen con `render.mjs --borrador`.
-- Los clips de prueba de cada look (queda su hoja de contacto, `pruebas/hoja.jpg`) y las fuentes externas que se
-  estudiaron para hacer los looks.
-- Los vídeos de los ejemplos van recomprimidos (crf 24, mismo tamaño, mismos fotogramas y mismo audio): pesan menos de
-  la mitad y se ven igual.
-
----
-
-© 2026 Ailendra Labs (Marcos Gil). Todos los derechos reservados (`LICENSE`).
+- `node_modules/`, el Chromium de Playwright y Whisper: los instala `instalar.mjs` en cada máquina.
+- `proyectos/`, `salida/`, `preferencias.md`, `.env.local` y `maquina.md`: son de cada creador.
+- Los borradores `revisar/`, las cachés de escena y los clips de prueba renderizados de cada look (queda su hoja de
+  contacto, `pruebas/hoja.jpg`).
