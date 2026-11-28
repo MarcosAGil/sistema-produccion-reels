@@ -1,0 +1,33 @@
+{
+  "subtitulos": { "modo": "profesor", "x": 90, "y0": 250, "y1": 310, "linea_base": 300, "tam": 58, "tam_clave": 66 },
+  "zona_util": { "x0": 60, "x1": 1020, "y0": 330, "y1": 1440 },
+  "zonas": {
+    "cabecera": { "y": 182 },
+    "titulo": { "y0": 330, "y1": 640 },
+    "contenido": { "y0": 640, "y1": 1330 },
+    "profesor_abajo_der": { "x0": 430, "x1": 1080, "y0": 1320, "y1": 1920 },
+    "profesor_abajo_izq": { "x0": 0, "x1": 600, "y0": 1320, "y1": 1920 },
+    "profesor_grande": { "x0": 40, "x1": 1040, "y0": 980, "y1": 1920 },
+    "profesor_esquina": { "x0": 650, "x1": 1080, "y0": 1600, "y1": 1920 }
+  },
+  "minimos": { "texto_px": 44, "cifra_px": 140, "titulo_px": 150, "cosa_principal_pct": 45, "trazo_px": 5 },
+  "paleta": { "papel": "#EBE7E1", "tinta": "#1E1C1A", "rojo": "#D7372C", "tarjeta": "#F8F6F2", "mostaza": "#D9A13B", "azul": "#7FA6E0", "salvia": "#A9BE8E", "madera": "#C98E5A", "gris": "#8A857E" },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "algo_nuevo_por_frase": 1, "cortina_s": 0.65 },
+  "composicion": { "sitios_del_profesor": ["abajo-der", "abajo-izq", "grande", "esquina", "esquina-izq", "fuera"], "max_planos_seguidos_con_la_misma_composicion": 2 },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "subtítulo que no se lee o algo dibujado en su franja (y 250-310)",
+    "algo importante cortado por el borde",
+    "algo escrito encima del profesor o el profesor tapando lo que hay que leer",
+    "más de dos cosas en rojo en el mismo plano",
+    "un dibujo sin contorno de tinta o sin sombra de puntos",
+    "un plano quieto del todo más de 1,5 s",
+    "dos planos seguidos con la misma composición y el profesor en el mismo sitio"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla (dibujo de 430 px o más de ancho, o cifra de 300 px)",
+    "cada frase trae algo nuevo: un título, una pieza, una cifra, un sello, una flecha",
+    "en un vídeo de varios planos, el profesor cambia de sitio al menos una vez y un plano va sin tarjeta",
+    "el rojo en una o dos cosas por plano: lo que se tiene que mirar"
+  ]
+}

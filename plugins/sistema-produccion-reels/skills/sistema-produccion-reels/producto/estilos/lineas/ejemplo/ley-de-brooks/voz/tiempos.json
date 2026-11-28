@@ -1,0 +1,897 @@
+{
+  "firma": "5a7f01477db9",
+  "duracion": 44.68,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Por qué meter más gente en un proyecto que va tarde lo retrasa todavía más?",
+      "clave": "tarde",
+      "inicio": 0.05,
+      "fin": 3.9
+    },
+    {
+      "n": 2,
+      "texto": "Porque cada persona nueva no suma trabajo: suma conversaciones.",
+      "clave": "conversaciones",
+      "inicio": 3.95,
+      "fin": 8.7
+    },
+    {
+      "n": 3,
+      "texto": "Entre dos personas hay una conversación. Entre tres, tres. Entre cinco, diez.",
+      "clave": "diez",
+      "inicio": 8.75,
+      "fin": 14.68
+    },
+    {
+      "n": 4,
+      "texto": "Con diez personas, ya son 45.",
+      "clave": "45",
+      "inicio": 14.74,
+      "fin": 17.58
+    },
+    {
+      "n": 5,
+      "texto": "El equipo crece de uno en uno, pero las conversaciones se disparan.",
+      "clave": "disparan",
+      "inicio": 17.63,
+      "fin": 21.57
+    },
+    {
+      "n": 6,
+      "texto": "Y el que llega tiene que aprender: alguien deja de avanzar para enseñarle.",
+      "clave": "enseñarle",
+      "inicio": 21.93,
+      "fin": 26.38
+    },
+    {
+      "n": 7,
+      "texto": "Es la ley de Brooks: la escribió en 1975 un jefe de proyecto de IBM.",
+      "clave": "Brooks",
+      "inicio": 26.43,
+      "fin": 32.02
+    },
+    {
+      "n": 8,
+      "texto": "Por eso en Amazon un equipo tiene que poder comer con dos pizzas.",
+      "clave": "pizzas",
+      "inicio": 32.07,
+      "fin": 35.78
+    },
+    {
+      "n": 9,
+      "texto": "Más manos no acaban antes el proyecto: equipos pequeños, sí.",
+      "clave": "pequeños",
+      "inicio": 35.85,
+      "fin": 40.3
+    },
+    {
+      "n": 10,
+      "texto": "Envíaselo a ese amigo que lo arregla todo contratando a más gente.",
+      "clave": "contratando",
+      "inicio": 40.35,
+      "fin": 43.88
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.05,
+      "fin": 0.25,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.25,
+      "fin": 0.39,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "meter",
+      "inicio": 0.47,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 0.72,
+      "fin": 0.93,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "gente",
+      "inicio": 0.93,
+      "fin": 1.19,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 1.19,
+      "fin": 1.29,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 1.29,
+      "fin": 1.39,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "proyecto",
+      "inicio": 1.39,
+      "fin": 1.79,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.82,
+      "fin": 1.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 1.96,
+      "fin": 2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tarde",
+      "inicio": 2.1,
+      "fin": 2.38,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.38,
+      "fin": 2.5,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "retrasa",
+      "inicio": 2.5,
+      "fin": 2.93,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "todavía",
+      "inicio": 2.93,
+      "fin": 3.43,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más?",
+      "inicio": 3.43,
+      "fin": 3.9,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Porque",
+      "inicio": 3.95,
+      "fin": 4.3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cada",
+      "inicio": 4.37,
+      "fin": 4.67,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "persona",
+      "inicio": 4.77,
+      "fin": 5.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "nueva",
+      "inicio": 5.24,
+      "fin": 5.64,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 5.64,
+      "fin": 5.8,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "suma",
+      "inicio": 5.8,
+      "fin": 6.11,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "trabajo:",
+      "inicio": 6.11,
+      "fin": 6.86,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "suma",
+      "inicio": 6.86,
+      "fin": 7.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "conversaciones.",
+      "inicio": 7.2,
+      "fin": 8.7,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Entre",
+      "inicio": 8.75,
+      "fin": 9.05,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.05,
+      "fin": 9.26,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "personas",
+      "inicio": 9.26,
+      "fin": 9.82,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 9.82,
+      "fin": 10,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 10.04,
+      "fin": 10.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "conversación.",
+      "inicio": 10.24,
+      "fin": 11.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Entre",
+      "inicio": 11.3,
+      "fin": 11.75,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tres,",
+      "inicio": 11.78,
+      "fin": 12.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tres.",
+      "inicio": 12.3,
+      "fin": 12.69,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Entre",
+      "inicio": 13.11,
+      "fin": 13.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 13.32,
+      "fin": 13.96,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "diez.",
+      "inicio": 13.96,
+      "fin": 14.68,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.74,
+      "fin": 14.9,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "diez",
+      "inicio": 14.92,
+      "fin": 15.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "personas,",
+      "inicio": 15.21,
+      "fin": 15.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 15.84,
+      "fin": 15.98,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "son",
+      "inicio": 16.02,
+      "fin": 16.22,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "45.",
+      "inicio": 16.22,
+      "fin": 17.58,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 17.63,
+      "fin": 17.72,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "equipo",
+      "inicio": 17.72,
+      "fin": 18.15,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "crece",
+      "inicio": 18.15,
+      "fin": 18.5,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 18.5,
+      "fin": 18.59,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.64,
+      "fin": 18.85,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 18.85,
+      "fin": 18.99,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "uno,",
+      "inicio": 18.99,
+      "fin": 19.33,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pero",
+      "inicio": 19.37,
+      "fin": 19.58,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 19.68,
+      "fin": 19.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "conversaciones",
+      "inicio": 19.84,
+      "fin": 20.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 20.84,
+      "fin": 20.98,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "disparan.",
+      "inicio": 20.98,
+      "fin": 21.57,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.93,
+      "fin": 21.978,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 21.978,
+      "fin": 22.05,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 22.09,
+      "fin": 22.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "llega",
+      "inicio": 22.24,
+      "fin": 22.53,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.53,
+      "fin": 22.82,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 22.82,
+      "fin": 23,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "aprender:",
+      "inicio": 23,
+      "fin": 23.67,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "alguien",
+      "inicio": 23.73,
+      "fin": 24.17,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "deja",
+      "inicio": 24.17,
+      "fin": 24.45,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 24.55,
+      "fin": 24.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "avanzar",
+      "inicio": 24.6,
+      "fin": 25.1,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 25.1,
+      "fin": 25.39,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "enseñarle.",
+      "inicio": 25.39,
+      "fin": 26.38,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Es",
+      "inicio": 26.43,
+      "fin": 26.53,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 26.53,
+      "fin": 26.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ley",
+      "inicio": 26.68,
+      "fin": 26.9,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 26.9,
+      "fin": 27.06,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Brooks:",
+      "inicio": 27.06,
+      "fin": 27.76,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "la",
+      "inicio": 27.76,
+      "fin": 27.93,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "escribió",
+      "inicio": 27.93,
+      "fin": 28.69,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 28.7,
+      "fin": 28.87,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "1975",
+      "inicio": 28.87,
+      "fin": 29.91,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 29.91,
+      "fin": 30.07,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "jefe",
+      "inicio": 30.07,
+      "fin": 30.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.36,
+      "fin": 30.79,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "proyecto",
+      "inicio": 30.79,
+      "fin": 31.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 31.28,
+      "fin": 31.44,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "IBM.",
+      "inicio": 31.45,
+      "fin": 32.02,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Por",
+      "inicio": 32.07,
+      "fin": 32.19,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.23,
+      "fin": 32.41,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 32.49,
+      "fin": 32.54,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Amazon",
+      "inicio": 32.54,
+      "fin": 32.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 32.96,
+      "fin": 33.09,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "equipo",
+      "inicio": 33.09,
+      "fin": 33.5,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 33.5,
+      "fin": 33.81,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 33.84,
+      "fin": 34.02,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "poder",
+      "inicio": 34.12,
+      "fin": 34.38,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "comer",
+      "inicio": 34.38,
+      "fin": 34.72,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 34.72,
+      "fin": 34.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 34.92,
+      "fin": 35.12,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "pizzas.",
+      "inicio": 35.12,
+      "fin": 35.78,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Más",
+      "inicio": 35.85,
+      "fin": 36.09,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "manos",
+      "inicio": 36.09,
+      "fin": 36.46,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 36.46,
+      "fin": 36.57,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "acaban",
+      "inicio": 36.67,
+      "fin": 37.03,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "antes",
+      "inicio": 37.03,
+      "fin": 37.37,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 37.47,
+      "fin": 37.54,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "proyecto:",
+      "inicio": 37.54,
+      "fin": 38.368,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "equipos",
+      "inicio": 38.368,
+      "fin": 39.03,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "pequeños,",
+      "inicio": 39.03,
+      "fin": 39.87,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "sí.",
+      "inicio": 39.87,
+      "fin": 40.3,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 40.35,
+      "fin": 40.9,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 40.9,
+      "fin": 40.96,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 40.96,
+      "fin": 41.07,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 41.17,
+      "fin": 41.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 41.44,
+      "fin": 41.6,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 41.64,
+      "fin": 41.74,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "arregla",
+      "inicio": 41.74,
+      "fin": 42.16,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 42.16,
+      "fin": 42.3,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "contratando",
+      "inicio": 42.4,
+      "fin": 43.06,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 43.06,
+      "fin": 43.11,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 43.11,
+      "fin": 43.36,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "gente.",
+      "inicio": 43.37,
+      "fin": 43.88,
+      "frase": 10,
+      "clave": false
+    }
+  ]
+}

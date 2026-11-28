@@ -1,0 +1,953 @@
+{
+  "firma": "5167f185d529",
+  "duracion": 40.98,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Y si tiras una moneda desde lo alto del Empire State y le da a alguien en la cabeza?",
+      "clave": "moneda",
+      "inicio": 0.04,
+      "fin": 4.2
+    },
+    {
+      "n": 2,
+      "texto": "Mucha gente cree que lo mataría: son 380 metros de caída.",
+      "clave": "mataría",
+      "inicio": 4.32,
+      "fin": 9.06
+    },
+    {
+      "n": 3,
+      "texto": "Sin aire, llegaría abajo a más de 300 kilómetros por hora.",
+      "clave": "300",
+      "inicio": 9.12,
+      "fin": 13.26
+    },
+    {
+      "n": 4,
+      "texto": "Pero hay aire.",
+      "clave": "aire",
+      "inicio": 13.3,
+      "fin": 14.64
+    },
+    {
+      "n": 5,
+      "texto": "Una moneda es plana y ligera, y el aire la frena enseguida.",
+      "clave": "frena",
+      "inicio": 14.68,
+      "fin": 18.24
+    },
+    {
+      "n": 6,
+      "texto": "A los 15 metros ya no acelera más: baja dando vueltas, como una hoja, a unos 40 kilómetros por hora.",
+      "clave": "hoja",
+      "inicio": 18.28,
+      "fin": 24.7
+    },
+    {
+      "n": 7,
+      "texto": "Si te da, es como un capirotazo en la frente.",
+      "clave": "capirotazo",
+      "inicio": 24.8,
+      "fin": 27.49
+    },
+    {
+      "n": 8,
+      "texto": "Lo peligroso sería un boli: puede caer de punta, como una flecha, a más de 300 kilómetros por hora.",
+      "clave": "boli",
+      "inicio": 27.68,
+      "fin": 33.9
+    },
+    {
+      "n": 9,
+      "texto": "Así que la moneda no te mataría; el boli, sí podría.",
+      "clave": "podría",
+      "inicio": 33.94,
+      "fin": 37.76
+    },
+    {
+      "n": 10,
+      "texto": "Envíaselo a ese amigo que todavía se lo cree.",
+      "clave": "cree",
+      "inicio": 37.8,
+      "fin": 40.18
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.04,
+      "fin": 0.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 0.18,
+      "fin": 0.27,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tiras",
+      "inicio": 0.34,
+      "fin": 0.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 0.61,
+      "fin": 0.78,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "moneda",
+      "inicio": 0.78,
+      "fin": 1.13,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "desde",
+      "inicio": 1.13,
+      "fin": 1.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.45,
+      "fin": 1.57,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "alto",
+      "inicio": 1.57,
+      "fin": 1.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "del",
+      "inicio": 1.82,
+      "fin": 2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Empire",
+      "inicio": 2,
+      "fin": 2.37,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "State",
+      "inicio": 2.37,
+      "fin": 2.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 2.72,
+      "fin": 2.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 2.8,
+      "fin": 2.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "da",
+      "inicio": 3,
+      "fin": 3.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 3.03,
+      "fin": 3.08,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "alguien",
+      "inicio": 3.08,
+      "fin": 3.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 3.48,
+      "fin": 3.59,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 3.59,
+      "fin": 3.7,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cabeza?",
+      "inicio": 3.7,
+      "fin": 4.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Mucha",
+      "inicio": 4.32,
+      "fin": 4.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "gente",
+      "inicio": 4.62,
+      "fin": 4.95,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cree",
+      "inicio": 4.95,
+      "fin": 5.22,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 5.22,
+      "fin": 5.41,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.41,
+      "fin": 5.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mataría:",
+      "inicio": 5.55,
+      "fin": 6.34,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "son",
+      "inicio": 6.38,
+      "fin": 6.61,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "380",
+      "inicio": 6.68,
+      "fin": 7.46,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "metros",
+      "inicio": 7.46,
+      "fin": 8.02,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 8.02,
+      "fin": 8.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "caída.",
+      "inicio": 8.2,
+      "fin": 9.06,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Sin",
+      "inicio": 9.12,
+      "fin": 9.27,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "aire,",
+      "inicio": 9.29,
+      "fin": 9.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "llegaría",
+      "inicio": 9.69,
+      "fin": 10.29,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "abajo",
+      "inicio": 10.29,
+      "fin": 10.63,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 10.63,
+      "fin": 10.7,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 10.7,
+      "fin": 10.97,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 10.97,
+      "fin": 11.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "300",
+      "inicio": 11.1,
+      "fin": 11.72,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 11.72,
+      "fin": 12.46,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 12.46,
+      "fin": 12.66,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hora.",
+      "inicio": 12.66,
+      "fin": 13.26,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.3,
+      "fin": 13.65,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.65,
+      "fin": 13.94,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "aire.",
+      "inicio": 13.94,
+      "fin": 14.64,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Una",
+      "inicio": 14.68,
+      "fin": 14.83,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "moneda",
+      "inicio": 14.85,
+      "fin": 15.27,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 15.27,
+      "fin": 15.41,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "plana",
+      "inicio": 15.41,
+      "fin": 15.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 15.76,
+      "fin": 15.83,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ligera,",
+      "inicio": 15.83,
+      "fin": 16.34,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 16.39,
+      "fin": 16.46,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 16.46,
+      "fin": 16.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "aire",
+      "inicio": 16.6,
+      "fin": 16.88,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 16.88,
+      "fin": 17.02,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "frena",
+      "inicio": 17.02,
+      "fin": 17.36,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "enseguida.",
+      "inicio": 17.37,
+      "fin": 18.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "A",
+      "inicio": 18.28,
+      "fin": 18.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 18.3,
+      "fin": 18.49,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "15",
+      "inicio": 18.49,
+      "fin": 18.88,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "metros",
+      "inicio": 18.88,
+      "fin": 19.27,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 19.27,
+      "fin": 19.39,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 19.4,
+      "fin": 19.53,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "acelera",
+      "inicio": 19.53,
+      "fin": 19.94,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "más:",
+      "inicio": 19.99,
+      "fin": 20.5,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "baja",
+      "inicio": 20.54,
+      "fin": 20.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "dando",
+      "inicio": 20.76,
+      "fin": 21.06,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "vueltas,",
+      "inicio": 21.11,
+      "fin": 21.68,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 21.68,
+      "fin": 21.94,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 21.95,
+      "fin": 22.15,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hoja,",
+      "inicio": 22.15,
+      "fin": 22.54,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 22.54,
+      "fin": 22.58,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "unos",
+      "inicio": 22.62,
+      "fin": 22.87,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "40",
+      "inicio": 22.87,
+      "fin": 23.22,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 23.47,
+      "fin": 24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 24,
+      "fin": 24.2,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "hora.",
+      "inicio": 24.2,
+      "fin": 24.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Si",
+      "inicio": 24.8,
+      "fin": 24.9,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 24.9,
+      "fin": 25.03,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "da,",
+      "inicio": 25.1,
+      "fin": 25.31,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 25.32,
+      "fin": 25.46,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 25.46,
+      "fin": 25.75,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 25.75,
+      "fin": 25.89,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "capirotazo",
+      "inicio": 25.89,
+      "fin": 26.6,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 26.6,
+      "fin": 26.75,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 26.75,
+      "fin": 26.89,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "frente.",
+      "inicio": 26.89,
+      "fin": 27.49,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Lo",
+      "inicio": 27.68,
+      "fin": 27.78,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "peligroso",
+      "inicio": 27.78,
+      "fin": 28.41,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "sería",
+      "inicio": 28.41,
+      "fin": 28.83,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 28.83,
+      "fin": 28.93,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "boli:",
+      "inicio": 28.99,
+      "fin": 29.5,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "puede",
+      "inicio": 29.82,
+      "fin": 30.05,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "caer",
+      "inicio": 30.12,
+      "fin": 30.28,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.28,
+      "fin": 30.34,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "punta,",
+      "inicio": 30.39,
+      "fin": 30.78,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 30.78,
+      "fin": 31.01,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 31.01,
+      "fin": 31.18,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "flecha,",
+      "inicio": 31.18,
+      "fin": 31.62,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 31.62,
+      "fin": 31.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 31.68,
+      "fin": 31.91,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 31.91,
+      "fin": 32.02,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "300",
+      "inicio": 32.02,
+      "fin": 32.5,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 32.71,
+      "fin": 33.17,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 33.17,
+      "fin": 33.34,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "hora.",
+      "inicio": 33.34,
+      "fin": 33.9,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 33.94,
+      "fin": 34.17,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 34.24,
+      "fin": 34.4,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 34.4,
+      "fin": 34.54,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "moneda",
+      "inicio": 34.54,
+      "fin": 34.96,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 34.96,
+      "fin": 35.1,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 35.1,
+      "fin": 35.19,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mataría;",
+      "inicio": 35.25,
+      "fin": 36.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 36.12,
+      "fin": 36.25,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "boli,",
+      "inicio": 36.25,
+      "fin": 36.59,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "sí",
+      "inicio": 36.59,
+      "fin": 36.85,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "podría.",
+      "inicio": 36.85,
+      "fin": 37.76,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 37.8,
+      "fin": 38.32,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 38.37,
+      "fin": 38.42,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 38.42,
+      "fin": 38.6,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 38.6,
+      "fin": 38.9,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 38.9,
+      "fin": 39.05,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "todavía",
+      "inicio": 39.11,
+      "fin": 39.56,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 39.56,
+      "fin": 39.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.68,
+      "fin": 39.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "cree.",
+      "inicio": 39.8,
+      "fin": 40.18,
+      "frase": 10,
+      "clave": true
+    }
+  ]
+}

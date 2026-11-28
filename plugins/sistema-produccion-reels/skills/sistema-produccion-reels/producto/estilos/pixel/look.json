@@ -1,0 +1,35 @@
+{
+  "id": "pixel",
+  "nombre": "Pixel",
+  "frase": "Pixel art de baja resolución (180 x 320 a x6) con luz que se suma: mundos oscuros, núcleos blancos, efectos de videojuego e interfaz de consola.",
+  "para": [
+    "cualquier explicación con personas y objetos de todos los días",
+    "procesos y pasos",
+    "cifras, marcadores y progreso",
+    "tecnología y software",
+    "dinero y ahorro",
+    "mecanismos físicos (fuego, agua, electricidad, clima)",
+    "historias cortas con un personaje"
+  ],
+  "no_para": [
+    "temas que piden realismo o lujo de producto",
+    "duelos, sucesos y temas que no admiten tono de juego",
+    "planos que necesitan mucho texto en pantalla"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "pixel",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa adaptada",
+    "url": "https://github.com/patch-gg/pixelfx",
+    "licencia": "Ailendra Labs (lo propio) + MIT (pixelfx: Patch y Hugo Duprez)",
+    "codigo_de_terceros": "motor/src/pixelfx: pixelfx v0.3.1 (núcleo entero y 16 categorías de efectos), MIT, Copyright (c) 2026 Patch y Hugo Duprez; parte adapta Sprite Fusion (Hugo Duprez) y Hollow Crown (rehan-remade), MIT. Aviso en LICENCIA-pixelfx.txt y motor/src/pixelfx/LICENSE y NOTICE.md. Sin la letra propietaria Patch Pixel.",
+    "inspiracion": "pixelfx (reglas de la casa: pasos duros, núcleo blanco, luz que se suma, bordes de 1 px, impacto con fotograma blanco y congelado); animate/pixel (resolución que divide 1080 x 1920, interfaz tipo consola); mg-styles-15 20-pixel y lemo-opuscar pixel-rpg (caja de diálogo, solo como idea)."
+  }
+}

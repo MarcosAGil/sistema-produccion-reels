@@ -1,0 +1,62 @@
+{
+  "titulo": "Por qué los camiones de UPS evitan girar a la izquierda",
+  "idioma": "es",
+  "estilo": "maqueta",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    {
+      "texto": "¿Por qué los camiones de UPS evitan girar a la izquierda?",
+      "dicho": "¿Por qué los camiones de u pe ese evitan girar a la izquierda?",
+      "clave": "izquierda",
+      "hook": true
+    },
+    {
+      "texto": "Aunque así su ruta les salga más larga.",
+      "clave": "larga",
+      "hook": true
+    },
+    {
+      "texto": "Cada conductor reparte entre 125 y 175 paquetes al día.",
+      "dicho": "Cada conductor reparte entre ciento veinticinco y ciento setenta y cinco paquetes al día.",
+      "clave": "paquetes"
+    },
+    {
+      "texto": "Y esas paradas se pueden ordenar de más formas que nanosegundos lleva existiendo la Tierra.",
+      "clave": "Tierra"
+    },
+    {
+      "texto": "Por eso sus rutas las traza un programa que evita girar a la izquierda.",
+      "clave": "programa"
+    },
+    {
+      "texto": "Girar a la izquierda es esperar parado, con el motor en marcha, a que pase el tráfico.",
+      "clave": "parado"
+    },
+    {
+      "texto": "A la derecha no cruzas el tráfico: sigues.",
+      "clave": "sigues"
+    },
+    {
+      "texto": "Según UPS, ese programa les ahorró en un año 46 millones de kilómetros y unos 11 millones de litros de combustible.",
+      "dicho": "Según u pe ese, ese programa les ahorró en un año cuarenta y seis millones de kilómetros y unos once millones de litros de combustible.",
+      "clave": "litros"
+    },
+    {
+      "texto": "Más de cuatro piscinas olímpicas.",
+      "clave": "piscinas"
+    },
+    {
+      "texto": "Así que el camino más corto no siempre es el más barato.",
+      "clave": "barato"
+    },
+    {
+      "texto": "Envíaselo a ese amigo que siempre coge el atajo.",
+      "clave": "atajo"
+    }
+  ]
+}

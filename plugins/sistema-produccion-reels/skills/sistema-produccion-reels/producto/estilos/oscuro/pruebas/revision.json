@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por los pelos. Los cuatro clips se reconocen como la misma estética: gris a lápiz, trazo negro tembloroso, un solo rojo para el acento y subtítulo blanco con sombra. Cada tema tiene su propio decorado (hucha y monedas, vaso y cubitera, personaje con estantería, monitor y engranajes), y entre fotogramas pasan cosas: la cifra sube, la cámara corta, el mueble se tuerce y la barra avanza. Mueble es el mejor clip y terminal se entiende bien en la primera mitad. Hay tres puntos flojos: el subtítulo de terminal, blanco sobre la ventana blanca hacia 3,5 s, apenas se lee; los cubos de hielo de la cubitera no parecen hielo, así que la segunda mitad de hielo no se entiende sin leer; y ahorro deja media pantalla en negro con monedas pequeñas. El acabado general es correcto pero más simple y de plantilla que la portada de referencia. Conviene corregir los defectos medios antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. Funciona también como explicativo. Pendiente: mitad inferior vacía en algún plano y subtítulo sobre zonas claras.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "3,3 a 3,7",
+      "que": "El subtítulo blanco («El») cae dentro de la ventana de la app, que es casi blanca: apenas se lee. Además la cámara está tan cerca que la barra de progreso se sale por los dos bordes y los engranajes quedan cortados. Hay que bajar el subtítulo por debajo de la ventana (o darle una placa oscura detrás) y empezar el plano más abierto, como a 4,3 s, para que la barra y la ventana entren enteras.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2,5 a 6",
+      "que": "Los cubos de la cubitera se ven redondeados por arriba y altos: parecen lápidas, tubos de ensayo o dedos, no hielo. Sin el subtítulo no se entiende que el agua se expande al congelarse. Hay que dibujar cubos cuadrados con aristas, brillo y algo de escarcha, y marcar la subida con una flecha o cota roja que salga de la línea discontinua en vez de solo rodear el cubo central.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2,2 a 5,8",
+      "que": "Tras la hucha, la mitad inferior del encuadre (de y 1300 a 1920) es un bloque negro vacío y en 2,4 s las monedas son una fila de discos diminutos pegados al borde: composición vacía, por debajo del acabado de la portada de referencia. Hay que subir y agrandar las pilas de monedas para ocupar el centro y llenar el suelo con algo (sombras, la hucha al fondo, un calendario) o recortar el negro.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4 a 5,8",
+      "que": "El subtítulo («sesenta y cinco.») queda montado sobre las cabezas de las pilas de monedas, que son blancas: se lee gracias a la sombra, pero ensucia. Hay que colocarlo en el hueco gris entre la cifra y las monedas.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "1 a 2,5",
+      "que": "El subtítulo («te», «Cuando montas tú un») cae justo sobre la entrepierna y el cinturón del personaje, y en 1,5 s se pisa con el tachón rojo de la estantería. Queda feo y distrae. Hay que subirlo a la zona de la pared, por encima del hombro, o bajarlo al suelo, sin pisar al personaje.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 2,5",
+      "que": "El teclado ocupa aproximadamente y 1250 a 1500, así que su fila inferior entra en la franja que tapa Instagram, y a 4,3 s la barra de progreso se queda en torno a y 1400 a 1450, rozando el límite. Hay que subir todo el bloque unos 100 px.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "en todo el clip",
+      "que": "Comparados con la portada de referencia (primer plano dramático, goteo, contraste fuerte, rojo usado con intención), los clips usan objetos sueltos centrados sobre un fondo gris liso: se ve correcto, pero más de plantilla. Falta encuadre con intención (primeros planos, picados) y textura de lápiz en los fondos. Hay que meter al menos un plano cerrado o angulado por clip y sombreado a lápiz en paredes y suelo.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

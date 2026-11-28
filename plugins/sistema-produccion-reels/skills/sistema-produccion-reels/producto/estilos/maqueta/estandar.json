@@ -1,0 +1,151 @@
+{
+  "subtitulos": {
+    "modo": "maqueta",
+    "y0": 318,
+    "y1": 482,
+    "caja": "opaca (#121b2b) con filo claro; hasta y 510 con dos líneas"
+  },
+  "zona_util": {
+    "x0": 80,
+    "x1": 940,
+    "y0": 500,
+    "y1": 1420
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 92,
+    "cosa_principal_pct": 45
+  },
+  "escala": {
+    "unidad": "metro",
+    "persona": 1.75,
+    "mesa": 0.75,
+    "ciudad_del_ejemplo": "1 unidad = 10 m"
+  },
+  "camara": {
+    "fov": [
+      30,
+      42
+    ],
+    "fov_normal": 32,
+    "elev_normal": [
+      18,
+      40
+    ],
+    "orbita_grados_por_s": [
+      3,
+      8
+    ],
+    "elev_para_llenar": [
+      10,
+      16
+    ],
+    "retrato_radio_pct": [
+      60,
+      75
+    ],
+    "varias_cosas": "retratoVarios; con cosas en horizontal, girar el az para verlas en profundidad",
+    "acercarse": "tramos (vuelo se pasa de largo)"
+  },
+  "luz": {
+    "sol_dir": [
+      -0.55,
+      1,
+      0.42
+    ],
+    "sol_estudio": 2.45,
+    "foco_radio": {
+      "mesa": [
+        1.5,
+        3
+      ],
+      "habitacion": [
+        3,
+        5
+      ],
+      "barrio": [
+        20,
+        30
+      ]
+    },
+    "bloom": [
+      0.2,
+      0.5
+    ],
+    "ao_radio": [
+      0.2,
+      0.6
+    ]
+  },
+  "tilt": {
+    "normal": 4,
+    "desde_arriba": [
+      5,
+      9
+    ],
+    "a_ras_de_suelo": [
+      0,
+      2
+    ],
+    "pantalla_en_primer_plano": 0
+  },
+  "paleta": {
+    "blanco": "#ffffff",
+    "hueso": "#f1ece3",
+    "gris": "#d5d9de",
+    "balsa": "#e2c79c",
+    "cristal": "#cfe3f6",
+    "acento": "#2f7cf6",
+    "acentoClaro": "#a8c7fa",
+    "contra": "#ef3b33",
+    "bien": "#1fa35a",
+    "tinta": "#16181b"
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "algo_nuevo_por_frase": 1
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "algo importante debajo del subtítulo (y 318 a 482)",
+    "algo importante cortado por el borde",
+    "más de dos cosas en acento a la vez, o colores vivos sueltos que no son el acento",
+    "cosas que flotan o se hunden en lo que las sostiene",
+    "texturas de foto, logos o marcas reales",
+    "un plano quieto del todo más de 1,5 s",
+    "un «sigue» que salta (tarjeta o rótulo que el otro plano no tiene)",
+    "texto de una pantalla o cartel en 3D en la franja del subtítulo o cortado por un borde",
+    "una figurita de espaldas o pegada a la pared en la sombra",
+    "un plano que se va a azul marino apagado (el mundo deja de ser blanco)",
+    "un cambio de fondo de golpe dentro de la misma idea"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla cuando se nombra",
+    "todo blanco o neutro y lo que importa en acento",
+    "sombra de contacto visible: las cosas se apoyan",
+    "la cámara se mueve siempre un poco (órbita, acercamiento)",
+    "cada cifra hecha objeto (barras, cubos, pila, quesito) y su número en la capa 2D, pegado a la pieza",
+    "el último fotograma se parece al primero",
+    "lo que se acumula, en volumen (torres, pilas) y con la cámara baja, no una rejilla plana"
+  ],
+  "texto": {
+    "y_min_2d_y_3d": 500,
+    "pantallas_y_carteles_3d": "tampoco por encima de y 500",
+    "evitar_solapes": "rotulo({ evita }) y cajaDe()"
+  },
+  "personas": {
+    "vista": "de perfil o de tres cuartos, nunca de espaldas",
+    "distancia_pared_min_m": 0.5,
+    "lo_que_lleva": "en p.entreManos()"
+  },
+  "fondos": {
+    "por_video": [
+      1,
+      2
+    ],
+    "pantalla": "estudio con pantalla oscura (terminal), no noche",
+    "translucido_en_azul": "no: el agua y el cristal, en el estudio",
+    "corte_mismo_fondo": "parece salto: sigue en el mismo mundo, cambio de fondo o fundido"
+  }
+}

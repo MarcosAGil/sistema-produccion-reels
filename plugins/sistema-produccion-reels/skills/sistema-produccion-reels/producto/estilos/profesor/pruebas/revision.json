@@ -1,0 +1,72 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. Los cuatro clips tienen el mismo look que las muestras y cada tema tiene su escena y su movimiento (contador, pilas, cubo que se hincha, estantería que se tuerce, engranajes). Bajan nota el acabado frente a la portada de referencia (más vacío, profesor casi siempre cortado, sin cabecera) y varios elementos que se van a la columna derecha de Instagram en mueble y hielo, además del rótulo fantasma en mueble a los 3 s. Nada es grave, pero conviene arreglar los defectos medios antes de darlo por cerrado.",
+  "revision_del_orquestador": "Aprobado. Composiciones nuevas sin perder el papel, el mono y el rojo. Pendiente: cuidar la columna derecha.",
+  "defectos_pendientes": [
+    {
+      "clip": "mueble",
+      "segundo": "4,5 a 5,7",
+      "que": "La estantería torcida se va a la derecha hasta x≈1035 y en el último fotograma toca el borde: invade la columna de botones de Instagram. Centrarla o reducirla para que no pase de x≈900 aunque se incline.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3 a 3,5",
+      "que": "El rótulo TU MUEBLE queda a medio desvanecer (fantasma rojo y gris casi transparente) mientras ya sale la frase siguiente: se ve como un error. Hacer la salida en menos de 0,3 s o con corte limpio.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 1",
+      "que": "Al principio el mueble es un marco vacío con cristal gris: parece una puerta o un espejo, no un mueble. Que entre ya con baldas o con piezas sueltas para que se lea como mueble a montar.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "5,5 a 6",
+      "que": "El sello PESA MENOS y el cubo se van a la derecha, pegados al borde, dentro de la columna que tapa Instagram. Bajar el sello debajo del cubo o a la izquierda.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1",
+      "que": "La etiqueta «hielo» junto al vaso es diminuta (mono minúscula) y no se lee en el móvil; el cubo dentro del vaso es un cuadrado blanco que no se reconoce como hielo. Agrandar la etiqueta a 36 px o más y dar al cubo el mismo azul y grietas que el cubo grande.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0,3 a 2,5",
+      "que": "La línea del terminal «ordena las fotos de esta carpeta» llega hasta x≈945, rozando la columna derecha; y en el primer fotograma la caja negra está vacía (solo «$»). Reducir el cuerpo del texto o partirlo en dos líneas y arrancar con algo ya escrito.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El profesor cambia mucho de tamaño entre clips: en terminal es grande y protagonista, en ahorro, hielo y mueble solo asoma la cabeza cortada abajo (y en hielo salta de derecha a izquierda). Fijar una o dos posiciones fijas y un tamaño mínimo en el que se le vea la cara entera, siempre por encima de y 1440 si se quiere que se vea.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro / hielo / terminal",
+      "segundo": "tramo final",
+      "que": "Comparado con la portada de referencia faltan la cabecera mono (// 01 · tema) y el rótulo grande se pierde en la segunda mitad: quedan escenas con solo subtítulo pequeño y mucho papel vacío abajo (ahorro 4 s, terminal 5 s). Mantener un rótulo grande o una cifra en la segunda frase y subir el dibujo para ocupar el centro.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El subtítulo superior está en y≈285, justo en el límite de la zona tapada, y es de cuerpo pequeño frente al resto. Bajarlo a y≈320 y subir un punto el tamaño.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

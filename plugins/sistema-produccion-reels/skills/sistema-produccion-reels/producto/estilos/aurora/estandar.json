@@ -1,0 +1,101 @@
+{
+  "subtitulos": {
+    "modo": "aurora",
+    "y0": 350,
+    "y1": 460
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 510,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 160,
+    "cosa_principal_pct": 45,
+    "icono_px": 90,
+    "linea_px": 4,
+    "texto_secundario_px": 36
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.4,
+    "entrada_s": [
+      0.6,
+      1.0
+    ],
+    "transicion_s": 0.35,
+    "empuje_camara_min": 0.15,
+    "cambio_minimo_pantalla": "más del 3 % de una décima a la siguiente al menos cada 2 s (detector de revisar.mjs)",
+    "subtitulo_entrada_s": 0.22
+  },
+  "paleta": {
+    "fondo": "#040312",
+    "manchas": [
+      "#7050ff",
+      "#2f46f2",
+      "#34cff0",
+      "#b653f0",
+      "#3320a8",
+      "#8c8cff"
+    ],
+    "acento": "#43d3f2",
+    "degradado": [
+      "#7a5cff",
+      "#43d3f2"
+    ],
+    "calido": [
+      "#e07bd8",
+      "#ffb3c7",
+      "#ffd9a8"
+    ]
+  },
+  "cristal": {
+    "desenfoque_px": 30,
+    "blanco": 0.085,
+    "filo_px": 2,
+    "radio_px": 44,
+    "sombra": {
+      "caida_px": 30,
+      "blur_px": 70,
+      "alfa": 0.34
+    }
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "un fondo plano o negro sin aurora",
+    "colores que chocan (verde, amarillo, rojo puro) sin motivo",
+    "un movimiento rápido, un rebote o un golpe de cámara",
+    "una cosa plana sin cristal ni línea de luz (relleno opaco de plantilla)",
+    "una persona sin brazos o algo sujeto que flota sin manos",
+    "un brazo que atraviesa un objeto",
+    "un salto de pose o de valor de un fotograma al siguiente",
+    "una cifra que va por detrás de lo que se dice",
+    "una cifra clara sobre un foco claro sin velo",
+    "una silueta con agujeros que no son a propósito",
+    "texto de interfaz por debajo de 44 px (secundario, de 36)"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada plano con su semilla de aurora (dos planos no tienen la misma luz)",
+    "un foco de luz detrás de lo importante",
+    "al menos una capa de cristal y una línea de luz en cada plano",
+    "una cifra o un titular ligero en el plano que nombra la idea",
+    "el tercio de abajo (y 1300-1440) con un suelo de luz o un apoyo",
+    "el tema se entiende sin subtítulo (sus piezas propias a la vista)",
+    "dos vídeos con composiciones distintas: la variedad está en la escena, no en el color"
+  ],
+  "composicion": {
+    "cosa_principal_y": [
+      720,
+      1380
+    ],
+    "apoyo_abajo_y": [
+      1300,
+      1440
+    ]
+  }
+}

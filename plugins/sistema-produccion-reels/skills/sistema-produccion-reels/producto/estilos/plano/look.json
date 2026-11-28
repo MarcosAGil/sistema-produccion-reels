@@ -1,0 +1,32 @@
+{
+  "id": "plano",
+  "nombre": "Plano",
+  "frase": "Dibujo técnico de línea blanca sobre azul de Prusia, con cotas y despieces: cualquier cosa se explica como si fuera su plano.",
+  "para": [
+    "cómo funciona algo por dentro (mecanismos, aparatos, objetos de casa)",
+    "procesos y pasos, de un servicio, una fábrica o un programa",
+    "cifras y comparaciones que se miden",
+    "personas y lo que hacen, como maniquí de proporciones",
+    "pantallas, interfaz y software dibujados en alambre",
+    "productos, edificios y proyectos antes de existir"
+  ],
+  "no_para": [
+    "enseñar el aspecto real de un producto (su color, su textura, su marca)",
+    "historias de emoción que necesitan caras con expresión",
+    "temas que piden muchos colores para distinguir cosas"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "plano",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "lemo-opuscar",
+    "url": "",
+    "licencia": "Ailendra Labs (código propio, escrito desde cero; la fuente tiene licencia mixta o no clara y solo se usó como inspiración visual)",
+    "codigo_de_terceros": "no",
+    "inspiracion": "plano de cianotipo: línea técnica blanca sobre azul de Prusia irregular, cotas, globos, rayado de sección, cajetín y un sello de goma como único color (entrada «blueprint» de _lab/inventario.json)"
+  }
+}

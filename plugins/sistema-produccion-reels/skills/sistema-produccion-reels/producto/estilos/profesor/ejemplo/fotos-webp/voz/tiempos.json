@@ -1,0 +1,309 @@
+{
+  "firma": "24491db362c4",
+  "duracion": 15.52,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Tu tienda online tarda más de tres segundos en cargar?",
+      "clave": "segundos",
+      "inicio": 0.06,
+      "fin": 2.81
+    },
+    {
+      "n": 2,
+      "texto": "En el móvil, se va el 53 % de las visitas.",
+      "clave": "visitas",
+      "inicio": 3.38,
+      "fin": 6.73
+    },
+    {
+      "n": 3,
+      "texto": "Paso uno: pasa tus fotos a WebP.",
+      "clave": "WebP",
+      "inicio": 7.3,
+      "fin": 9.59
+    },
+    {
+      "n": 4,
+      "texto": "Pesan entre un 25 y un 34 % menos, con la misma calidad.",
+      "clave": "menos",
+      "inicio": 10.12,
+      "fin": 14.72
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Tu",
+      "inicio": 0.06,
+      "fin": 0.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tienda",
+      "inicio": 0.22,
+      "fin": 0.55,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "online",
+      "inicio": 0.55,
+      "fin": 0.83,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tarda",
+      "inicio": 0.9,
+      "fin": 1.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 1.16,
+      "fin": 1.39,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 1.39,
+      "fin": 1.49,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.5,
+      "fin": 1.59,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "segundos",
+      "inicio": 1.71,
+      "fin": 2.13,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 2.13,
+      "fin": 2.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cargar?",
+      "inicio": 2.24,
+      "fin": 2.81,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "En",
+      "inicio": 3.38,
+      "fin": 3.461,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 3.482,
+      "fin": 3.563,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "móvil,",
+      "inicio": 3.583,
+      "fin": 3.82,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 3.82,
+      "fin": 4.02,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "va",
+      "inicio": 4.02,
+      "fin": 4.22,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 4.22,
+      "fin": 4.41,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "53 %",
+      "inicio": 4.53,
+      "fin": 5.13,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 5.13,
+      "fin": 5.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 5.33,
+      "fin": 5.63,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "visitas.",
+      "inicio": 5.63,
+      "fin": 6.73,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Paso",
+      "inicio": 7.3,
+      "fin": 7.508,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "uno:",
+      "inicio": 7.56,
+      "fin": 7.82,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pasa",
+      "inicio": 7.82,
+      "fin": 8.18,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 8.26,
+      "fin": 8.412,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "fotos",
+      "inicio": 8.45,
+      "fin": 8.9,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 8.9,
+      "fin": 8.99,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "WebP.",
+      "inicio": 8.99,
+      "fin": 9.59,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Pesan",
+      "inicio": 10.12,
+      "fin": 10.356,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.415,
+      "fin": 10.7,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 10.71,
+      "fin": 10.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "25",
+      "inicio": 10.92,
+      "fin": 11.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 11.56,
+      "fin": 11.66,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 11.66,
+      "fin": 11.87,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "34 %",
+      "inicio": 11.87,
+      "fin": 12.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "menos,",
+      "inicio": 13.05,
+      "fin": 13.44,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 13.44,
+      "fin": 13.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 13.715,
+      "fin": 13.81,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "misma",
+      "inicio": 13.833,
+      "fin": 14.07,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "calidad.",
+      "inicio": 14.07,
+      "fin": 14.72,
+      "frase": 4,
+      "clave": false
+    }
+  ]
+}

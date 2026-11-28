@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. El acabado es de calidad, la estética es la misma en los cuatro clips y hay movimiento real en cada fila; los subtítulos quedan dentro de la zona segura (alrededor de y 390) y nada importante cae por debajo de y 1440 ni en la columna derecha. Los puntos débiles están en que el tema se entienda sin leer (la segunda mitad de terminal con casillas 1-2-3 abstractas, el hielo como prisma de alambre, una estantería que casi no está torcida) y en algunos solapes de texto (INTRO cruzado con la casilla 2, TORCIDO duplicado). Ningún defecto es grave, pero conviene arreglar los de gravedad media antes de darlo por cerrado.",
+  "revision_del_orquestador": "Aprobado. Neón de los 80 con acabado alto. Pendiente: algún tema queda abstracto sin leer.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "3.2-3.6",
+      "que": "En el cambio de escena el botón INTRO de la ventana sigue en pantalla y se cruza con la casilla 2 (se leen las dos cosas montadas, hoja fila 4 fotograma 4). Hay que sacar del todo la ventana y el botón antes de que entren las casillas 1-2-3, o retrasar la entrada de la casilla 2 unas décimas.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.9",
+      "que": "La segunda mitad (casillas 1, 2, 3 con flechas y una barra de progreso vacía) no se relaciona a la vista con la terminal: parece un diagrama genérico. Convendría que las casillas fueran líneas o comandos de la propia terminal que se ejecutan solos, o mantener la ventana visible y que la barra de progreso se llene de verdad (en el fotograma de 3.6 s está vacía y al final apenas avanza).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.3-5.8",
+      "que": "La palabra TORCIDO sale dos veces casi pegadas: en el subtítulo (quedado torcido, en cromo) y justo debajo como titular grande; además entre 4.3 y 4.6 el titular aparece fantasma encima del subtítulo. Quitar el resaltado en cromo de la palabra en el subtítulo o separar el titular al menos 80 px hacia abajo y que no aparezca hasta que el subtítulo esté asentado.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.0-5.8",
+      "que": "La estantería apenas se ve torcida (solo una ligera inclinación del lateral derecho). Para que se entienda sin subtítulo, exagerar la deformación: baldas inclinadas en distintos ángulos y el mueble ladeado 8-12 grados, con un pequeño balanceo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3.0-4.8",
+      "que": "El contador no va con la voz: muestra 97 € cuando se dice «son trescientos» y 356 € cuando se dice «sesenta y»; el ojo lee una cifra distinta a la que oye. Sincronizar el conteo para que llegue a 300 con «trescientos» y a 365 con «cinco», o no mostrar cifra hasta el final.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3.5-5.8",
+      "que": "La pila de monedas, con el sombreado plano amarillo, se lee más como una torre de tortitas que como euros. Añadir el símbolo € o el canto estriado en la moneda superior y algo de cromo/reflejo como en la moneda inicial.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.5-6.1",
+      "que": "El hielo se representa como un prisma hexagonal de alambre que no se reconoce como cubito a la primera, y la gota de 2.2 s es una silueta negra con mucho cielo vacío encima. Usar un cubo de cristal translúcido con brillo frío (pieza «caja de cromo/cristal» en azul) y hacer que la gota se transforme en ese cubo en pantalla para que el cambio agua a hielo se vea.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "La aberración cromática y el desgarro VHS están algo pasados: en los titulares (356 €, TORCIDO, la casilla 2) se ven bordes rojo/cian dobles que restan nitidez en móvil. Bajar la separación RGB a la mitad sobre los textos y dejar el desgarro solo en fondos o en transiciones.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

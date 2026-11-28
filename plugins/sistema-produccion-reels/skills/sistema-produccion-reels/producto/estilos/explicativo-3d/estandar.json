@@ -1,0 +1,107 @@
+{
+  "subtitulos": {
+    "modo": "explicativo-3d",
+    "archivo": "subtitulos.mjs",
+    "y0": 1280,
+    "y1": 1360,
+    "linea_base": 1320,
+    "tam": 69,
+    "ancho_max": 900
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 300,
+    "y1": 1260
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45,
+    "texto_px_es_del_video_final": true,
+    "margen_borde_px": 60
+  },
+  "camara": {
+    "fov": [
+      30,
+      40
+    ],
+    "fov_normal": 34,
+    "ancho_visible_por_metro": 0.35,
+    "apertura_dof": [
+      0.004,
+      0.008
+    ],
+    "encuadres": {
+      "persona_entera_de_pie_1_8m": "cámara a 4 a 4,5 m (fov 34), a la altura del pecho; la persona en y 300-1260",
+      "persona_medio_cuerpo": "cámara a 2 a 2,4 m",
+      "monitor_60cm": "cámara a 1,6 a 1,75 m para que quepa la pantalla entera",
+      "mesa_con_objetos_30cm": "cámara a 0,9 a 1,2 m",
+      "objeto_de_10cm_media_pantalla": "cámara a 0,55 m",
+      "regla": "ancho visible = 0,35 × la distancia en el plano de lo que se mira; lo que está más cerca de la cámara se sale antes"
+    }
+  },
+  "luz": {
+    "sol": 2.3,
+    "sol_dir": [
+      -3,
+      6,
+      4
+    ],
+    "bloom": [
+      0.35,
+      0.6
+    ]
+  },
+  "paleta": {
+    "rojo": "#D9483B",
+    "azul": "#2F6FD6",
+    "amarillo": "#F2B84B",
+    "verde": "#2F8F6B",
+    "morado": "#7B4FC9",
+    "rosa": "#E56B9A",
+    "crema": "#F4F1EA",
+    "tinta": "#16181D"
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "algo_nuevo_por_frase": 1
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "algo importante dentro de la franja de los subtítulos (y 1280-1360) o debajo de ella",
+    "algo importante cortado por el borde (texto, una mano, una cifra): margen de 60 px",
+    "una cifra o un texto tapado por cosas del mundo que pasan por delante",
+    "texto de interfaz por debajo de 44 px en el vídeo final",
+    "fondo negro liso o blanco liso (sin cielo ni color)",
+    "cosas que flotan o se hunden en lo que las sostiene",
+    "agua o hielo que no se ve (cristal con transmission delante de algo transparente)",
+    "manchas o parpadeo de sombra (sombra de metros en cosas de mesa)",
+    "un «sigue» que salta (temblor, brillo o rótulo que el otro plano no tiene)",
+    "la cámara atraviesa a una persona o un objeto",
+    "un plano quieto del todo más de 1,5 s",
+    "la misma persona con otra cara o sin barba en otro plano",
+    "el tema no se ve sin leer (el objeto del guion no hace lo que dice la frase)",
+    "una marca o un logo real"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla cuando se nombra",
+    "algo conocido al lado para la escala",
+    "cada cifra junto a lo que mide, en la palabra en que la dice la voz",
+    "un solo color vivo para lo importante; el resto neutro",
+    "las personas actúan con la cara y las manos, y hacen un gesto nuevo en cada frase",
+    "desenfoque de fondo visible en los planos cercanos",
+    "el último fotograma se parece al primero"
+  ],
+  "sombra_por_escala": {
+    "metros": {
+      "normalBias": 0.035,
+      "bias": -0.0006
+    },
+    "mesa": {
+      "normalBias": 0.0035,
+      "bias": -0.0006
+    }
+  }
+}

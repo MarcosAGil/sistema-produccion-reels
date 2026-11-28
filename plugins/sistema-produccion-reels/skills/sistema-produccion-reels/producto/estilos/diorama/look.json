@@ -1,0 +1,37 @@
+{
+  "id": "diorama",
+  "nombre": "Diorama",
+  "frase": "Un trozo de mundo realista en 3D, cortado como una tarta y flotando en el cielo: se ve lo de encima y lo de dentro.",
+  "para": [
+    "lo que pasa debajo o dentro de algo (suelo, paredes, máquinas, mar)",
+    "sitios: una casa, una calle, una habitación, una playa, un monte",
+    "procesos con un recorrido sobre un sitio",
+    "cifras puestas en un sitio concreto",
+    "personas haciendo algo en su sitio",
+    "construir o cambiar algo paso a paso",
+    "programas y procesos abstractos llevados a un sitio (una oficina con la sala de máquinas debajo)",
+    "dinero y cifras con un objeto como dato (monedas, una hucha)"
+  ],
+  "no_para": [
+    "temas abstractos sin ningún sitio ni objeto (ideas, emociones)",
+    "una interfaz de software a pantalla completa, sin sitio",
+    "gráficas con muchos datos",
+    "historias íntimas o tristes de primer plano de cara"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "diorama",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "curvas y pasa() de anim.js adaptadas de animation-skills (MIT, LICENCIA-animation-skills.txt); el motor de partida del estilo construir lleva el aviso MIT de whatif-3d-studio (LICENCIA-whatif-3d-studio.txt); letra JetBrains Mono (OFL, motor/fonts/OFL-jetbrainsmono.txt)",
+    "inspiracion": "extraído del estilo construir (estilos/construir): el jardín cortado como una tarta, generalizado a cualquier bloque de mundo"
+  }
+}

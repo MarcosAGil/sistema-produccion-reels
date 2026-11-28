@@ -1,0 +1,32 @@
+{
+  "subtitulos": { "modo": "cel", "y0": 318, "y1": 482, "tam": 76, "nota": "blanco papel con contorno de tinta; se leen sobre cualquier fondo" },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 510, "y1": 1440 },
+  "minimos": { "texto_px": 44, "rotulo_px": 110, "cifra_px": 200, "cosa_principal_pct": 45, "tinta_px": 4, "persona_alto_px": 560 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "dibujos_por_s": 12, "ciclo_hervor": 4, "iris_s": 0.35, "barrido_s": 0.3, "efectos_por_plano_max": 2 },
+  "paleta": {
+    "papel": "#f4e9d0", "blanco": "#fff6e2", "tinta": "#1c1613", "rojo": "#e5402b", "amarillo": "#ffc425",
+    "lapiz": "#d9573f", "acuarela": "#f2cf63", "apoyo": ["#3e86c9", "#55a35f", "#f08a8a", "#bfb3a0"]
+  },
+  "trazo": { "linea_px": 7, "fina_px": 4, "hervor_px": 2.2, "escala_hervor_px": 70, "desfase_color_px": [-8, 6], "diente_papel": 0.13 },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "dibujo o rótulo dentro de la franja de los subtítulos (y 318 a 482)",
+    "formas sin tinta o con la tinta quieta (salvo acuarela, brillos y etiquetas de papel)",
+    "sombras con degradado o grises: la sombra es hachura",
+    "relleno pegado al contorno sin descuadre (parece vector plano)",
+    "movimiento lineal o a 60 por segundo en lugar de en doses",
+    "más de dos cosas grandes en rojo o amarillo en el mismo plano",
+    "una cifra inventada",
+    "la cosa principal quieta más de 1,5 s (solo hervor)"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "una mancha de acuarela detrás de lo importante y papel alrededor (35 a 50 % del encuadre)",
+    "un efecto cel en cada llegada o golpe",
+    "un golpe de zoom o una sacudida en la palabra clave",
+    "las personas y objetos se reconocen sin subtítulo",
+    "dos vídeos de temas distintos con manchas, colores y sitios distintos"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "titulo": "De agujero a piscina",
+  "idioma": "es",
+  "estilo": "diorama",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "Si cavas un agujero en tu jardín y lo llenas con la manguera, tienes una piscina.", "clave": "piscina", "hook": true },
+    { "texto": "Pero la mitad de la tierra son huecos, y se bebe el agua como una esponja.", "clave": "huecos" }
+  ]
+}

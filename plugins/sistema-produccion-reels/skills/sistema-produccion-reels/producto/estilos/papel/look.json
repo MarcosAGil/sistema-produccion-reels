@@ -1,0 +1,32 @@
+{
+  "id": "papel",
+  "nombre": "Papel",
+  "frase": "Recortables de cartón de pie sobre una hoja de papel milimetrado en 3D por la que vuela la cámara, con tinta, cifras grandes y un hilo que une una idea con la siguiente.",
+  "para": [
+    "procesos paso a paso",
+    "personas y lo que hacen",
+    "objetos de casa y cómo funcionan",
+    "pantallas e interfaz",
+    "cifras y gráficas",
+    "antes y después"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "lo que pide realismo o texturas de verdad",
+    "caras reconocibles"
+  ],
+  "motor": "lienzo",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "papel",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "Extraído del estilo grafica de esta carpeta (su animación de datos queda como ejemplo/carritos-abandonados)."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "isometrico",
+  "nombre": "Isométrico",
+  "frase": "Ilustración técnica en isométrico 2:1 sobre blanco, línea casi negra de dos grosores, bases grises y un solo color de acento que marca el foco; se monta, se traza y encaja.",
+  "para": [
+    "cómo funciona un producto o un servicio",
+    "procesos paso a paso",
+    "software, pantallas y apps",
+    "cifras y comparaciones",
+    "personas usando cosas",
+    "objetos por dentro y por fuera"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "emociones intensas o caras",
+    "paisajes y naturaleza abierta",
+    "temas que piden color y textura"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "momento"
+  ],
+  "subtitulos": "isometrico",
+  "version": "1.2.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa",
+    "url": "https://github.com/cth9191/animate",
+    "licencia": "MIT (animate, cth9191) para el código adaptado; el resto, Ailendra Labs",
+    "codigo_de_terceros": "adaptado de styles/isometric/kit.js de animate (MIT): proyección 2:1, línea constante con el zoom, losa redondeada estirada, rejilla en orden de pintor, caras y texto sobre una cara, muelles, taza, planta, portátil, cable y marca. Aviso en LICENCIA-animate.txt",
+    "inspiracion": "lemo-opuscar instruction-manual (solo la idea: flechas tumbadas en un plano, guías punteadas y personas a escala real; nada copiado)"
+  }
+}

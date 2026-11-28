@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado justo. La estética está bien resuelta y es la misma en los cuatro clips, los temas se entienden y no hay nada tapado por la interfaz de Instagram (rótulos hacia y 370, sin nada importante en la columna derecha). Lo flojo es el movimiento en las segundas mitades (mueble y ahorro casi quietos), las manos del revés en terminal y una segunda escena de hielo que explica la densidad de forma confusa. Ningún defecto es grave, pero conviene corregir los de gravedad media antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. Tinta y lápiz de color, cálido. Subtítulos en corrección aparte.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "0-3",
+      "que": "Las manos sobre el teclado enseñan la palma hacia la cámara con los dedos hacia el monitor, como si estuvieran del revés; con el plano cenital se tendría que ver el dorso. Hay que dibujar el dorso (nudillos y uñas) o girar las manos 180 grados sobre su eje.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.5-5",
+      "que": "En la segunda escena el cubo flota en el cielo junto al sol y el agua es una gota suelta. No se ve la comparación de peso o densidad hasta el último fotograma, y el rectángulo rojo discontinuo dentro del cubo no se entiende. Habría que poner la gota y el cubo juntos sobre una balanza o en el agua desde el principio, y cambiar el rectángulo por moléculas más separadas o por una flecha con la palabra «aire».",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2.5-5.7",
+      "que": "Los cuatro últimos fotogramas son casi iguales: el personaje está en la misma postura y solo se inclina un poco la estantería. Hay que meter acción: que el personaje dé un paso atrás, ladee la cabeza, que caiga un libro o que la burbuja del nivel se desplace bien a la vista.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2.5-5.8",
+      "que": "En el segundo plano el tarro, la planta y el reloj no se mueven durante 3 s: solo cambia la cifra y las monedas caen apenas. Para dar más vida, que el tarro se llene de forma visible, que la cámara se acerque despacio o que el 365 rebote al llegar.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro y terminal",
+      "segundo": "2.5 (ahorro) y 3.3 (terminal)",
+      "que": "El subtítulo llega a mostrar una sola letra («E») mientras se escribe la primera palabra de la frase, y queda como una errata. Hay que mostrar el subtítulo palabra a palabra entera y no letra a letra.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro y mueble",
+      "segundo": "todo",
+      "que": "El reloj de pared se repite como relleno en ahorro, mueble y en la habitación y no aporta nada al tema. Se nota a plantilla. Hay que quitarlo o cambiarlo por un objeto propio de cada escena.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2.5-5",
+      "que": "El personaje con la mano en la barbilla tiene el otro brazo cruzado en una forma rara, como un muñón sobre el pecho. Hay que redibujar el brazo cruzado con codo y mano bien legibles.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.9",
+      "que": "En la segunda mitad el monitor se encoge y queda pequeño, con texto diminuto («colocadas 8/9») que en el móvil apenas se lee. Hay que mantener el monitor a un tamaño cercano al de la primera mitad o hacer zoom sobre la línea de progreso.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

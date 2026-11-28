@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 3,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. Los cuatro clips se ven claramente de la misma estética, con acabado profesional y escenas que explican el tema; el texto se lee y no invade las zonas de Instagram. El punto flojo es la variedad: ahorro, hielo y mueble repiten el mismo salón naranja con ventana y maceta. Antes de dar el look por cerrado conviene variar esos fondos, arreglar el espacio entre número y € del contador y hacer que el hielo asome por encima del agua desde el principio.",
+  "revision_del_orquestador": "Aprobado. Acabado alto. Pendiente: variar más los fondos entre temas.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "2,5 a 5,8",
+      "que": "En el contador de la hucha el número y el símbolo € van muy separados («1      €», «22   €»), como si el número estuviera alineado a un ancho fijo. Juntar el € al número (un espacio fino) y centrar el conjunto en la tarjeta.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo / ahorro / mueble",
+      "segundo": "segunda escena de cada uno (desde 2 s aprox.)",
+      "que": "Los tres comparten el mismo decorado: pared naranja con ventana blanca, maceta verde y suelo de madera. Al verlos seguidos parece el mismo set con otro objeto. Cambiar al menos dos: por ejemplo hielo en una mesa de cocina con azulejo azul o fondo frío, ahorro sobre una estantería o mostrador con otro fondo (turquesa, menta), y dejar el salón cálido solo para el mueble.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3 a 4,5",
+      "que": "El cubo está todo sumergido en mitad del vaso mientras se dice que el hielo flota; solo al final asoma. Para que se entienda sin subtítulo, el cubo debería sobresalir por encima de la línea del agua desde que entra en el vaso (una parte fuera, otra dentro). Además el vaso es más grande que la maceta y está en el suelo: ponerlo sobre una mesa o encuadrarlo más cerca para que la escala no chirríe.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2,5 a 5",
+      "que": "El borde superior izquierdo del vaso cruza por encima de la ventana y su línea de cristal la atraviesa; queda sucio. Separar la ventana del vaso o recortar el vaso para que no se monten.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4 a 5,9",
+      "que": "El engranaje central tiene cara de cansado o adormilado justo cuando se dice que el programa hace el resto; transmite lo contrario. Usar expresión contenta o satisfecha al terminar la barra de progreso.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 2",
+      "que": "El personaje tiene cara de preocupado mientras monta el mueble y la pieza a medio montar es un marco marrón poco reconocible. Darle expresión concentrada o contenta y que el mueble a medio montar ya muestre baldas o forma de estantería.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "toda la duración",
+      "que": "El último 40 % del cuadro es solo suelo liso; aunque cae bajo la zona que tapa Instagram, la escena queda algo apelotonada arriba en el visionado sin interfaz. Se podría añadir algo de textura o sombras al suelo para que no se vea vacío.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

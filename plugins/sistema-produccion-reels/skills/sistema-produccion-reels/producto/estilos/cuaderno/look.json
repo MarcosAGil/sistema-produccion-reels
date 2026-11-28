@@ -1,0 +1,33 @@
+{
+  "id": "cuaderno",
+  "nombre": "Cuaderno",
+  "frase": "Página de cuaderno con bocetos a lápiz que se entintan y se colorean delante, notas y letra a mano.",
+  "para": [
+    "explicar cómo funciona algo",
+    "procesos paso a paso",
+    "cifras y comparaciones sencillas",
+    "personas y hábitos",
+    "herramientas y pantallas",
+    "ideas de negocio"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "producto real con su aspecto exacto",
+    "lujo o acabado fotográfico"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "cuaderno",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "externo",
+    "url": "https://github.com/cth9191/animate",
+    "licencia": "Ailendra Labs (con código adaptado de cth9191/animate, MIT)",
+    "codigo_de_terceros": "adaptado del kit «sketchbook» de cth9191/animate (MIT): temblor de la línea, tinta y grafito, color desplazado, trama, garabato, página, resaltador y protagonista; aviso en LICENCIA-animate.txt",
+    "inspiracion": "estilo «sketchbook» (número 4 de docs/styles.png) de cth9191/animate; idea de apuntes visuales de sketchnote (lemo-opuscar), solo como inspiración"
+  }
+}

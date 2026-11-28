@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. Mismo look en los cuatro, temas reconocibles casi siempre, buen movimiento y subtítulos legibles dentro de la zona segura. El acabado se queda justo en el listón: tramas demasiado gruesas en los fondos grandes, poca profundidad, la mano translúcida de ahorro, el inicio abstracto de mueble y el teclado vacío de terminal. Arreglar esos tres puntos medios antes de darlo por cerrado.",
+  "revision_del_orquestador": "Aprobado. Muy reconocible y con mucho movimiento. Pendiente: tramas gruesas en fondos grandes.",
+  "defectos_pendientes": [
+    {
+      "clip": "mueble",
+      "segundo": "0-1,2",
+      "que": "El arranque no se entiende: un marco de listones naranjas sobre una pared azul con una trama muy densa y una mancha marrón abajo a la derecha (la mano, cortada por el borde). No se lee como «montar un mueble». Hay que poner las piezas en el suelo con una perspectiva clara (tablas, tornillos, llave Allen junto a la caja abierta), aclarar la trama de la pared y meter la mano entera en el cuadro.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0-1",
+      "que": "La mano que mete la moneda es translúcida: se ven las líneas de la ventana a través de ella y parece un fantasma. Además el puño verde sale cortado por el borde de arriba y la hucha flota sin superficie debajo (el subtítulo le tapa la base). Hay que darle a la mano un relleno opaco, bajarla un poco para que el puño se vea entero y poner la hucha sobre una balda o mesa visible.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "2,0-2,6",
+      "que": "El primer plano del teclado se queda vacío: la mayoría de teclas no llevan letra, la «l» sale con un glifo raro (parece «ˡ» o «Ꞁ») y el subtítulo tapa media fila. Hay que rotular todas las teclas visibles, corregir la «l» y subir el plano para que el subtítulo caiga sobre la barra espaciadora o sobre una zona lisa.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "en todo el clip",
+      "que": "La caja del subtítulo tiene un ancho fijo, así que con palabras cortas («el», «y», «en», «un») queda un rectángulo crema casi vacío que parece de plantilla. Hay que ajustar el ancho al texto con un margen interior, o centrar la palabra.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4,3-4,6",
+      "que": "Cuando pasa la hoja, el calendario se queda en blanco y no se lee ningún número; además las patas de la hucha son dos bloques rosas rectos que asoman por debajo sin forma. Hay que acortar el paso de hoja o que el número nuevo asome antes, y dibujar unas patas redondeadas.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4-5,9",
+      "que": "La cinta con las fotos sale cortada por el borde izquierdo, el bicho y el engranaje rosa se meten en la columna derecha que tapa Instagram y el título de la ventana no se lee. Hay que meter la cinta y los personajes unos 120 px hacia dentro y quitar el texto ilegible del título o hacerlo legible.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo / ahorro / mueble",
+      "segundo": "fondos",
+      "que": "Tres de los cuatro clips usan la misma pared con ventana de cuadrícula negra, y la ventana repite incluso el sol naranja. Hay que variar el fondo (otra ventana, una cocina con azulejos, una estantería, un exterior) para que no parezca el mismo decorado.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "general",
+      "que": "Comparado con el riso de referencia, la trama de puntos es más gruesa y uniforme en los fondos grandes (la pared de mueble y el suelo de terminal saturan la imagen), y hay poca profundidad: casi no hay planos traseros ni sombras de contacto. Hay que bajar el tamaño o la densidad de la trama en las superficies grandes y añadir sombra bajo los objetos apoyados.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

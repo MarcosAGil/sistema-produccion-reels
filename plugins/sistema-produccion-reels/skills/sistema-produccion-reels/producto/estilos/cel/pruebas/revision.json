@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado justo. Los cuatro clips son claramente la misma estética y tienen buen acabado de ilustración, con escenas distintas por tema y textos legibles dentro de la zona segura (los subtítulos están hacia y 400 y no hay nada importante por debajo de y 1440). Los puntos flojos son el movimiento del clip de mueble, que está casi quieto; el arco negro de la transición en terminal, que parece un fallo; la segunda mitad de terminal, demasiado abstracta (no aparecen fotos), y el hielo, que flota de forma físicamente incorrecta en un vídeo que explica justo eso. Ninguno es grave. Conviene arreglarlos antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. De los mejores de la tanda: línea viva, color y personajes con gracia.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "3.3-3.8",
+      "que": "Un arco negro enorme cruza la parte superior del encuadre (resto de la transición circular) y se queda visible varios fotogramas sobre el papel; parece un error de render. Hay que cerrar la transición antes (que el círculo salga del todo del cuadro en 2 o 3 fotogramas) o quitarle el trazo de tinta al borde.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.9",
+      "que": "La segunda frase (el programa hace el resto) se resuelve con un engranaje con cara y una carpeta amarilla: no se ven fotos en ningún momento, solo papeles. Sin subtítulo no se entiende que ordena fotos. Meter dentro de la carpeta miniaturas de fotos (marquito con montaña y sol) que salgan desordenadas y entren colocadas.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0-1.8",
+      "que": "El cubo flota con casi dos tercios fuera del agua; en un vídeo que explica por qué flota el hielo, eso es físicamente falso (flota con en torno a nueve décimas sumergidas). Hundir el cubo hasta dejar solo una franja superior fuera del agua.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.4-6",
+      "que": "Tras el plano del agua, la explicación pasa a un cubo solo sobre una línea de suelo: se pierde la relación con el agua y la idea de que se expande y pesa menos solo se intuye por el cubo que crece. Comparar gota y cubo lado a lado (misma masa, más volumen) o volver al agua al final con el cubo subiendo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-5.8",
+      "que": "Es el clip más quieto (personaje casi en la misma postura de principio a fin, mueble fijo salvo el martillazo y la inclinación final). Añadir más acción: piezas que caen o se montan, el mueble que va tomando forma, un temblor al torcerse.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.5-5.8",
+      "que": "El brazo izquierdo del personaje en pose en jarras sale por el borde izquierdo del cuadro y queda cortado. Desplazar el grupo hacia el centro unos 60 a 80 px o reducir la escala. Además los corazones quedan pegados a la cabeza como un adorno del pelo; separarlos y hacerlos subir.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "1.5-2.2",
+      "que": "El martillo se ve flotando sobre la esquina del mueble con la mano encima de la cabeza del mango; el golpe no lee bien. Hacer que la cabeza del martillo toque la madera con el estallido en el punto de impacto.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4.3-4.7",
+      "que": "El subtítulo dice «trescientos sesenta y» mientras la cifra todavía marca 358 €: la cuenta va por detrás de la voz. Ajustar la cuenta para que llegue a 365 cuando se dice la cifra, no después.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "varios",
+      "que": "El subtítulo cambia de alineación y posición entre palabras sueltas (a veces una sola palabra a la izquierda como «El», «te», a veces centrado) y en algunos momentos queda una palabra corta y suelta que salta. Fijar el subtítulo centrado en la misma línea base y agrupar al menos 2 o 3 palabras por bloque.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4-5",
+      "que": "Monedas que entran cortadas por el borde izquierdo y una cifra 358 € con la estela pegada a la columna derecha; nada grave, pero conviene dejar margen en la derecha (zona de botones de Instagram).",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

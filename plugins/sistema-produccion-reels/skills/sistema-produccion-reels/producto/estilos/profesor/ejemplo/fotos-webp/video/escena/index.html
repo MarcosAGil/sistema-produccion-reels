@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>profesor</title>
+<!-- El estilo profesor: una clase corta sobre papel. Un profesor de dibujos abajo a la derecha habla con la voz y
+     señala; arriba, la etiqueta en mono y la cifra del apartado; en medio, el título que cae de golpe con su
+     subrayado rojo, la tarjeta que se va llenando, el terminal que escribe, las cifras que corren y los sellos rojos.
+     Cada fotograma sale solo de t (window.renderAt(t)): nada de GSAP, transiciones CSS, Math.random ni Date.
+     Los subtítulos los pone la carpeta (estilos/profesor/subtitulos.mjs), nunca esta página. -->
+<style>
+@font-face{font-family:Anton;src:url(./fonts/Anton-Regular.ttf)}
+@font-face{font-family:ISans;src:url(./fonts/InstrumentSans.ttf);font-weight:400 700}
+@font-face{font-family:ISerif;src:url(./fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:JMono;src:url(./fonts/jetbrains-mono-latin-500-normal.woff2);font-weight:500}
+:root{--papel:#EBE7E1;--tinta:#1E1C1A;--rojo:#D7372C;--gris:#8A857E;--suave:#BDB7AE;--tarjeta:#F8F6F2;--azul:#7FA6E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--papel)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:var(--papel);font-family:ISans;color:var(--tinta)}
+#grano{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:.55;mix-blend-mode:multiply;z-index:1}
+#planos{position:absolute;inset:0;z-index:2}
+.plano{position:absolute;inset:0;transform-origin:540px 900px}
+#cabecera{position:absolute;left:90px;right:90px;top:182px;height:40px;z-index:3;font:500 30px JMono;color:var(--gris);letter-spacing:.5px;white-space:nowrap}
+#etiqueta{position:absolute;left:0;top:0}
+#dato{position:absolute;right:0;top:0;letter-spacing:2px;text-transform:uppercase}
+#dato b{color:var(--rojo);font-weight:500;margin-left:12px}
+#profesor{position:absolute;left:430px;top:1320px;width:640px;height:660px;z-index:4}
+#cortina{position:absolute;inset:0;z-index:6;pointer-events:none}
+#hud{position:fixed;left:1090px;top:10px;color:#aaa;font:13px monospace}
+
+/* el título: dos palabras, la segunda en rojo con su subrayado a mano */
+.titulo{position:absolute;left:60px;width:960px;text-align:center;font-family:Anton;font-size:190px;line-height:1;letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
+.titulo .w{display:inline-block;position:relative;margin:0 .07em}
+.titulo .r{color:var(--rojo)}
+.titulo .mas{font-size:.72em;vertical-align:middle;margin:0 .08em;position:relative;top:-.08em}
+.subrayado{position:absolute;left:-2%;width:104%;bottom:-34px;height:40px;overflow:visible}
+
+/* la tarjeta: blanco roto, borde de tinta y sombra de puntos abajo a la izquierda */
+.caja{position:absolute;left:110px;width:860px}
+.sombra{position:absolute;left:-16px;top:16px;right:16px;bottom:-16px;border-radius:16px;background-image:radial-gradient(circle,var(--tinta) 2.1px,transparent 2.6px);background-size:9px 9px}
+.tarjeta{position:relative;width:100%;background:var(--tarjeta);border:3px solid var(--tinta);border-radius:16px;padding:30px 34px 34px}
+.pestana{font:500 26px JMono;color:var(--gris);margin-bottom:16px;letter-spacing:.5px}
+.fila{display:flex;align-items:center;gap:20px;font:500 46px JMono;color:var(--tinta);padding:8px 14px;border-radius:10px;position:relative;white-space:nowrap;transform-origin:left center}
+.fila.marca{background:rgba(215,55,44,.10);color:var(--rojo)}
+.ico{width:50px;height:44px;flex:none}
+.linea{font:500 42px/1.45 JMono;color:var(--tinta);white-space:pre;position:relative;padding:2px 14px;border-radius:8px;transform-origin:left center}
+.linea .k{color:var(--rojo)} .linea .g{color:var(--suave)} .linea .h{font-weight:500;color:var(--tinta)}
+.msg{max-width:720px;width:max-content;padding:20px 28px;border-radius:22px;font:500 44px/1.25 ISans;margin:12px 0;position:relative}
+.msg.tu{margin-left:auto;background:var(--tinta);color:#fff;border-bottom-right-radius:6px}
+.msg.ia{background:#E6E2DB;color:var(--tinta);border-bottom-left-radius:6px}
+.raya{position:absolute;left:12px;right:12px;top:52%;height:6px;border-radius:3px;background:var(--rojo);transform-origin:left center;transform:scaleX(0)}
+.term{font:500 42px/1.5 JMono;color:#F3F0EA;white-space:pre}
+.term .p{color:var(--rojo)} .term .o{color:#B9B3AA} .term .ok{color:#FF6A5E}
+.num{font-family:Anton;color:var(--tinta)}
+.grande{display:flex;align-items:flex-end;gap:22px}
+.grande .num{font-size:190px;line-height:1}
+.unidad{font:600 54px ISans;color:var(--tinta);padding-bottom:20px}
+.rotulo{font:500 30px JMono;color:var(--gris);letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+.cmp{margin:10px 0 22px;position:relative}
+.cmp .arriba{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px}
+.cmp .nombre{font:600 44px ISans;white-space:nowrap}
+.cmp .val{display:flex;align-items:flex-end;gap:12px}
+.cmp .val .num{font-size:84px;line-height:1}
+.cmp .val small{font:500 34px JMono;color:var(--gris);padding-bottom:8px}
+.cmp .barra{position:relative;height:44px;border:3px solid var(--tinta);border-radius:10px;overflow:hidden;background:#fff}
+.cmp .barra i{display:block;height:100%;background:var(--tinta);transform-origin:left;width:100%}
+.cmp.b .barra i{background:var(--rojo)}
+.item{position:relative;display:flex;align-items:center;gap:24px;font:600 50px ISans;padding:12px 4px;color:var(--tinta);transform-origin:left center}
+.item .bola{width:58px;height:58px;border-radius:50%;border:3px solid var(--tinta);flex:none;position:relative;background:#fff}
+.item .bola div{position:absolute;inset:-3px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid var(--tinta)}
+.cols{display:flex;gap:24px}
+.col2{flex:1;border:3px solid var(--tinta);border-radius:12px;padding:22px;background:#fff;transform-origin:center}
+.col2 h4{font:500 28px JMono;letter-spacing:1px;margin-bottom:12px;display:flex;align-items:center;gap:12px;text-transform:uppercase}
+.col2 h4 span{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.col2 p{font:600 42px/1.25 ISans;margin:8px 0}
+.carpeta{position:relative;height:380px}
+.c-fondo{position:absolute;left:70px;right:70px;top:80px;bottom:30px;background:var(--azul);border:3px solid var(--tinta);border-radius:14px}
+.c-pest{position:absolute;left:70px;top:52px;width:230px;height:46px;background:var(--azul);border:3px solid var(--tinta);border-bottom:none;border-radius:12px 12px 0 0}
+.c-frente{position:absolute;left:70px;right:70px;top:150px;bottom:30px;background:#8DB3EA;border:3px solid var(--tinta);border-radius:14px;display:flex;align-items:center;justify-content:center;font:700 48px ISans;color:#fff;z-index:3}
+.papel{position:absolute;top:0;width:210px;height:150px;background:#fff;border:3px solid var(--tinta);border-radius:10px;z-index:2;padding:16px 14px;font:500 32px JMono;color:var(--tinta)}
+.papel i{display:block;height:10px;width:60%;background:var(--rojo);border-radius:5px;margin-bottom:12px}
+.pastilla{position:absolute;left:0;right:0;margin:0 auto;width:max-content;bottom:-54px;background:var(--tinta);color:#fff;font:500 28px JMono;letter-spacing:2px;padding:12px 26px;border-radius:30px;white-space:nowrap;z-index:4;text-transform:uppercase}
+.pastilla b{color:#FF6A5E;margin-left:10px;font-weight:500}
+.chip{display:inline-flex;align-items:center;gap:12px;font:600 38px ISans;padding:12px 24px;border-radius:40px;border:3px solid var(--tinta);background:#fff}
+.chip.ok{background:var(--tinta);color:#fff}
+
+/* la ventana del navegador (una tienda, una web) */
+.ventana{border-radius:12px;overflow:hidden;border:3px solid var(--tinta);background:#fff}
+.v-barra{height:74px;background:#E6E2DB;border-bottom:3px solid var(--tinta);display:flex;align-items:center;gap:14px;padding:0 20px}
+.v-barra i{width:20px;height:20px;border-radius:50%;border:3px solid var(--tinta);background:#fff;flex:none}
+.v-url{flex:1;height:46px;border-radius:23px;background:#fff;border:3px solid var(--tinta);font:500 28px JMono;display:flex;align-items:center;padding:0 22px;color:var(--gris);margin-left:10px}
+.v-carga{position:absolute;left:0;top:74px;height:8px;background:var(--rojo);transform-origin:left;width:100%}
+
+/* la barra negra del terminal, debajo de la tarjeta */
+.terminal{position:absolute;left:110px;width:860px;height:84px;background:var(--tinta);border-radius:12px;color:#F3F0EA;font:500 40px JMono;display:flex;align-items:center;padding:0 30px;white-space:pre}
+.terminal .p{color:var(--rojo);margin-right:20px}
+.terminal .cursor{display:inline-block;width:22px;height:46px;background:var(--rojo);margin-left:6px}
+
+/* las marcas: insignia, sello, aro */
+.insignia{position:absolute;width:120px;height:120px;border-radius:50%;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center;font:64px Anton;border:3px solid var(--tinta)}
+.sello{position:absolute;font:88px/1 Anton;color:var(--rojo);border:7px solid var(--rojo);border-radius:12px;padding:10px 26px 6px;text-transform:uppercase;letter-spacing:2px;white-space:nowrap;background:rgba(235,231,225,.6)}
+.aro{position:absolute;overflow:visible;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="grano" width="540" height="960"></canvas>
+  <div id="planos"></div>
+  <div id="cabecera"><div id="etiqueta"></div><div id="dato"></div></div>
+  <div id="profesor"></div>
+  <svg id="cortina" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+</div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

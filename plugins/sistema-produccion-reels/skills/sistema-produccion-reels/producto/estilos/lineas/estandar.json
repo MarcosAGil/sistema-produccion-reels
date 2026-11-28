@@ -1,0 +1,134 @@
+{
+  "subtitulos": {
+    "modo": "arriba",
+    "y0": 318,
+    "y1": 482
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 510,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 36,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45,
+    "trazo_px": 2.2,
+    "trazo_fondo_px": 1.2
+  },
+  "trazo": {
+    "normal_px": 2.4,
+    "manda_px": [
+      3,
+      4
+    ],
+    "fondo_px": [
+      1.2,
+      1.6
+    ],
+    "velo": [
+      0.03,
+      0.08
+    ],
+    "redondeo_px": [
+      6,
+      30
+    ],
+    "punto_radio_px": [
+      10,
+      40
+    ],
+    "halo": [
+      0.55,
+      1
+    ],
+    "velo_encendido": [
+      0.12,
+      0.16
+    ]
+  },
+  "paleta": {
+    "fondo": "#060607",
+    "linea": "238,234,226",
+    "tenue": "122,122,128",
+    "acento": "255,98,66",
+    "frio": "116,196,255",
+    "oro": "255,198,96",
+    "acentos_por_video_max": 2,
+    "acento_max_pct": 15,
+    "acentos_nota": "uno de acento y, como mucho, otro con su significado fijo (frío: hecho; oro: vale; coral: mal)"
+  },
+  "camara": {
+    "zoom_2d": [
+      1,
+      1.8
+    ],
+    "zoom_detalle_max": 2.5,
+    "giro_max_rad": 0.08,
+    "empuje_min_pct": 15,
+    "cima_escena_y_min": 500,
+    "base_escena_y_max": 1440
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "contorno_s": [
+      0.4,
+      0.8
+    ],
+    "quieto_antes_del_corte_s": 0.3,
+    "corte_diferencia_min": 20
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "dibujo dentro de la franja del subtítulo",
+    "fondo negro plano sin luz ni rejilla",
+    "más de dos colores de acento",
+    "una cifra encima de líneas o puntos",
+    "algo que tiembla o gira al cortar",
+    "primer fotograma vacío, de canto o descuadrado",
+    "texto que la cámara lleva a donde lo tapa Instagram",
+    "algo a menos de 60 px del borde de la zona útil"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "el primer fotograma ya se entiende",
+    "algo se dibuja en cada frase",
+    "cada cosa se reconoce sin el subtítulo",
+    "la cosa antes que una metáfora genérica",
+    "un sitio nuevo en cada corte, con la luz en otro lado",
+    "la escena llena de y 1100 a y 1440 (suelo, agua, teclado...)",
+    "profundidad: luz del sitio, charco de luz, motas",
+    "el final enlaza con el principio"
+  ],
+  "profundidad": {
+    "foco_al": [
+      0.14,
+      0.26
+    ],
+    "foco_r": [
+      800,
+      1000
+    ],
+    "foco_lado": "uno distinto en cada sitio",
+    "motas_al": [
+      0.06,
+      0.1
+    ],
+    "reflejo_al": [
+      0.1,
+      0.25
+    ],
+    "esfera_radio": [
+      17,
+      120
+    ],
+    "franja_baja_llena_y": [
+      1100,
+      1440
+    ]
+  }
+}

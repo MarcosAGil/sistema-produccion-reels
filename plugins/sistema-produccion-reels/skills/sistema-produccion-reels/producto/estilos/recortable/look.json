@@ -1,0 +1,33 @@
+{
+  "id": "recortable",
+  "nombre": "Recortable",
+  "frase": "Escenas de cuento hechas de papel de colores rasgado y recortado, con sombra suave entre capas, grano, cera, estampados y personajes con cara, animadas a 12 imágenes por segundo.",
+  "para": [
+    "explicar un proceso paso a paso",
+    "cosas de personas y de casa",
+    "cifras y comparaciones contadas con calma",
+    "productos y pantallas contados como un cuento",
+    "historias cortas y cronologías"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "datos muy densos (tablas, muchas cifras a la vez)",
+    "acción rápida o deportiva",
+    "lo que tiene que parecer una foto o un producto real"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "recortable",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa adaptada",
+    "url": "https://github.com/cth9191/animate",
+    "licencia": "MIT (código adaptado de animate: kit cut-paper y core); el resto, Ailendra Labs",
+    "codigo_de_terceros": "sí: funciones de dibujo del kit cut-paper y de kit/core.js de animate (cth9191), licencia MIT, adaptadas en motor/src/base.js, papel.js, texto.js y figuras.js; aviso en LICENCIA-animate.txt",
+    "inspiracion": "estilo 1 (cut-paper) de la lámina docs/styles.png de animate"
+  }
+}

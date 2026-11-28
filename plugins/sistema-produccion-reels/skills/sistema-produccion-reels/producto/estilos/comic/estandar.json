@@ -1,0 +1,93 @@
+{
+  "subtitulos": {
+    "modo": "comic",
+    "y0": 1320,
+    "y1": 1480,
+    "tam_px": 84,
+    "color": "blanco con contorno de tinta, la palabra clave en amarillo #ffd24a"
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 290,
+    "y1": 1300,
+    "margen_px": 120,
+    "texto_del_dibujo_y_min": 290,
+    "nota": "una cifra de 170 a 200 px, con su centro por debajo de y 450 de pantalla; un signo de 150, por debajo de 380"
+  },
+  "paleta": {
+    "tinta": "#221c18",
+    "congelado": [
+      "#ffcf3a",
+      "#ffd84f",
+      "#ffb12a"
+    ],
+    "senal": "#ff7a1a",
+    "papel": "#fbf6ea",
+    "colores_de_cosas": [
+      "#d8342c",
+      "#2f6fc0",
+      "#5bab3f",
+      "#7a3fb0",
+      "#f2c230",
+      "#7fd1b0",
+      "#f0a8a0"
+    ]
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 150,
+    "cosa_principal_pct": 45,
+    "grosor_tinta_px": 5,
+    "cabeza_protagonista_px": 110,
+    "cara_de_cerca_escala_por_zoom": [
+      3.8,
+      4.5
+    ]
+  },
+  "maximos": {
+    "marcas_naranjas_por_plano": 2,
+    "colores_de_cosas_por_plano": 4,
+    "palabras_en_un_bocadillo": 3
+  },
+  "ritmo": {
+    "quietud_max_s": 1.2,
+    "plano_min_s": 1.2,
+    "plano_max_s": 3.0,
+    "corte_antes_de_la_palabra_s": 0.22,
+    "quieto_antes_del_corte_s": [
+      0.15,
+      0.3
+    ]
+  },
+  "camara": {
+    "zoom_min": 1.1,
+    "zoom_max": 2.6,
+    "frena_al_corte": true
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (y < 270, y > 1440, x > 950 desde y 1050)",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "lo importante detrás del subtítulo (y 1320 a 1480 de pantalla)",
+    "una cosa sin contorno de tinta, con degradado o con sombra difusa (parece de otro estilo)",
+    "un plano de lejos con media pantalla de suelo vacío",
+    "letras encima de una cara o un rótulo que repite lo que dice la voz",
+    "la cámara o algo que cae aún moviéndose en el corte",
+    "logotipos, escudos o marcas reales",
+    "un plano que es un objeto solo en el centro sobre fondo liso, con el tercio de arriba o el de abajo vacío (más de 1 s)",
+    "el mismo decorado (o el mismo fondo de rayos con alguien delante) en dos vídeos de temas distintos",
+    "una imagen que dice algo falso o que no cuenta lo que dice la voz (lo que flota no asoma, lo que se pulsa no se hunde, una herramienta en el aire)",
+    "una mano suelta sin brazo, o un brazo que no es de nadie del vídeo",
+    "una cifra que no va con la palabra que suena"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "una cara que reacciona, de cerca, en cada vídeo",
+    "algo se mueve dentro del plano (una flecha que se dibuja, una cifra que cuenta, una cosa que llega) y acaba antes del corte",
+    "la marca naranja cae en la palabra clave, a la vez que el subtítulo amarillo",
+    "cada plano es un sitio con entorno (superficie, pared, dos o tres cosas de fondo)",
+    "un gancho que se mueve en el primer segundo (el congelado, una cosa que cae, algo que se escribe)",
+    "un remate al final (algo que acaba)"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cel",
+  "nombre": "Cel",
+  "frase": "Dibujo animado a mano: tinta negra que hierve sobre papel crema, colores planos descuadrados en rojo tomate y amarillo, manchas de acuarela redondas detrás.",
+  "para": [
+    "explicar cómo funciona algo",
+    "personas y hábitos",
+    "cifras y comparaciones",
+    "procesos paso a paso",
+    "objetos de todos los días",
+    "pantallas y aplicaciones",
+    "ideas de negocio con humor"
+  ],
+  "no_para": [
+    "historias que inquietan o tristes de verdad",
+    "producto real con su aspecto exacto",
+    "lujo o acabado fotográfico",
+    "datos con muchas cifras a la vez"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "cel",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "externo",
+    "url": "_lab/fuentes/mg-styles-15 (prompts/05-cel-boil.md y demos/05-cel-boil)",
+    "licencia": "Ailendra Labs (con código adaptado de mg-styles-15, MIT)",
+    "codigo_de_terceros": "motor/src/tinta.js adapta el pincel de demos/05-cel-boil/js/engine.js de mg-styles-15 (MIT): spline, remuestreo, hervor por campo de ruido con semilla, contorno de grosor variable con puntas, trazo cerrado en dos pasadas y hachuras; aviso en LICENCIA-mg-styles-15.txt. El ruido simplex, el papel y todo lo demás está escrito desde cero.",
+    "inspiracion": "animación cel dibujada a mano con line boil (estilo 05 de mg-styles-15): papel crema con grano, tinta negra viva, rojo tomate y amarillo sol, efectos cel (chispas, humo, rayas de velocidad), etiquetas de papel a lápiz rojo"
+  }
+}

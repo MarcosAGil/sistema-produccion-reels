@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>caramelo</title>
+<style>
+  @font-face { font-family: 'Nunito'; font-weight: 700; src: url('fonts/nunito-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 800; src: url('fonts/nunito-latin-800-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 800; src: url('fonts/nunito-latin-ext-800-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20CF; }
+  @font-face { font-family: 'Nunito'; font-weight: 900; src: url('fonts/nunito-latin-900-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 900; src: url('fonts/nunito-latin-ext-900-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20CF; }
+  @font-face { font-family: 'Inter'; font-weight: 600; src: url('fonts/inter-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; src: url('fonts/inter-700-normal.woff2') format('woff2'); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; background: #efe2ea; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #fade { position: absolute; inset: 0; background: #f6e8f1; opacity: 0; pointer-events: none; }
+  #hud { position: fixed; right: 10px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><canvas id="over" width="1080" height="1920"></canvas><div id="fade"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

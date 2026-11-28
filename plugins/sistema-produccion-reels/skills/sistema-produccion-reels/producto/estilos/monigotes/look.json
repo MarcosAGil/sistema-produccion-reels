@@ -1,0 +1,34 @@
+{
+  "id": "monigotes",
+  "nombre": "Monigotes",
+  "frase": "Gente de cabeza grande en un mundo de dibujos de colores vivos, con contorno de tinta, sombra, brillo y una luz que se ve en cada sitio.",
+  "para": [
+    "un tema contado con alguien que hace algo",
+    "trámites y procesos del día a día",
+    "objetos y aparatos por dentro",
+    "dinero y cifras sencillas",
+    "aplicaciones y pantallas",
+    "experimentos y casos con gente"
+  ],
+  "no_para": [
+    "mapas con calles de verdad",
+    "gráficas con muchos datos exactos",
+    "historias que inquietan o duelen",
+    "temas serios de salud o duelo"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "monigotes",
+  "version": "2.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "el motor canvas parte de código de animation-skills con licencia MIT (aviso en LICENCIA-animation-skills.txt)",
+    "inspiracion": "el reel de piratas original de este motor y el ejemplo del efecto IKEA"
+  }
+}

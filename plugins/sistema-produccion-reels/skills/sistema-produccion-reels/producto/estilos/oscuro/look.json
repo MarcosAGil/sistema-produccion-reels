@@ -1,0 +1,32 @@
+{
+  "id": "oscuro",
+  "nombre": "Oscuro",
+  "frase": "Boceto a lápiz en grises con un solo rojo: caricatura de ojos grandes, sombra plana y el rojo solo en lo importante.",
+  "para": [
+    "explicar algo con personas y cosas de todos los días",
+    "cifras y comparaciones",
+    "procesos paso a paso",
+    "pantallas y programas",
+    "historias cortas inventadas que inquietan"
+  ],
+  "no_para": [
+    "marcas que necesitan su color",
+    "temas alegres o infantiles con mucho color",
+    "fotografía o realismo"
+  ],
+  "motor": "svg",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "oscuro",
+  "version": "2.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio, sobre código adaptado",
+    "url": "",
+    "licencia": "Ailendra Labs (lo propio); MIT (lo adaptado)",
+    "codigo_de_terceros": "dark-story-reels (MIT): las primitivas de trazo, la cabeza, la mano, la cámara y el goteo, adaptadas. Aviso en LICENCIA-dark-story-reels.txt",
+    "inspiracion": "bocetos a lápiz de las historias de miedo en vertical"
+  }
+}

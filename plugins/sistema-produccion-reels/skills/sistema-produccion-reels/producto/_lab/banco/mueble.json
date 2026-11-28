@@ -1,0 +1,16 @@
+{
+  "titulo": "El mueble que montas tú",
+  "idioma": "es",
+  "tipo_de_tema": "personas",
+  "frases": [
+    {
+      "texto": "Cuando montas tú un mueble, te gusta más.",
+      "clave": "montas",
+      "hook": true
+    },
+    {
+      "texto": "Aunque te haya quedado torcido.",
+      "clave": "torcido"
+    }
+  ]
+}

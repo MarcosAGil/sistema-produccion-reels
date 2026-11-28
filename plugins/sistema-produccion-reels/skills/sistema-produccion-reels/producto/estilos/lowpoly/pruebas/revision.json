@@ -1,0 +1,54 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado, pero justo en movimiento. El look es coherente y se reconoce en los cuatro clips: píxel gordo en las texturas, volumen lowpoly, luz cálida y los mismos rótulos HUD. Cada tema tiene su propia escena: monedas que se amontonan con el contador de 1 a 365 €, cubo de hielo flotando en un tanque en la nieve y luego cubitera y vaso, carpintero con la estantería torcida, y monitor con consola y tecla INTRO. Las cosas se reconocen a la primera y los subtítulos se leen bien y caen dentro de la zona segura. Lo más flojo es el clip del mueble, casi quieto y con un personaje algo torpe, y el fondo vacío de baldosa beis en la segunda mitad del hielo.",
+  "revision_del_orquestador": "Aprobado. 3D retro coherente. Es el más áspero de la tanda. Subtítulos en corrección aparte.",
+  "defectos_pendientes": [
+    {
+      "clip": "mueble",
+      "segundo": "0-4",
+      "que": "Es el clip más quieto (mov 17): el personaje está casi de pie sin hacer nada y la estantería apenas cambia hasta el final. Hacer que martillee de verdad (brazo arriba y abajo con chispas en cada golpe) y que la estantería se vaya inclinando poco a poco desde el segundo 2, no de golpe al final.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3.5",
+      "que": "La cara del personaje se ve de perfil raro, con el ojo pegado al borde de la cabeza y la nariz saliendo hacia la estantería; parece un bloque mal girado. Girarlo unos 30 grados hacia cámara para que se lea la cara de frente o de tres cuartos.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3-6",
+      "que": "La caja de cartón de la derecha lleva una etiqueta con pseudotexto ilegible (algo como «CONMHRSH»). Quitar la etiqueta o poner una palabra real corta (p. ej. «MUEBLE»).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2-6",
+      "que": "Tras el plano del bosque nevado, el fondo de la cubitera y del vaso es una pared y un suelo beis con la misma baldosa enorme, sin cocina reconocible: se ve vacío. Añadir algún elemento de cocina detrás (nevera abierta, armario, grifo) o bajar la cámara para que el fondo sea la pared de ladrillo o azulejo pequeño.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1-2",
+      "que": "La etiqueta «FLOTA» queda en x aproximado 950 de 1080, dentro de la columna derecha que tapa Instagram. Moverla a la izquierda del cubo o encima, centrada.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "2",
+      "que": "El rótulo «INTRO» de la tecla verde es diminuto y casi no se lee en el móvil. Agrandarlo o acercar más la cámara a la tecla en ese plano.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

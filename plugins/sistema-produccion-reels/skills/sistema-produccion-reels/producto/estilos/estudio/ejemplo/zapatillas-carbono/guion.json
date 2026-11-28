@@ -1,0 +1,23 @@
+{
+  "titulo": "Las zapatillas prohibidas",
+  "idioma": "es",
+  "estilo": "estudio",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "¿Por qué hay zapatillas prohibidas en las maratones?", "clave": "zapatillas", "hook": true },
+    { "texto": "Por fuera parecen normales, pero dentro esconden esto.", "clave": "dentro", "hook": true },
+    { "texto": "Una placa de fibra de carbono, metida entre dos capas de espuma.", "clave": "carbono" },
+    { "texto": "La espuma se aplasta al pisar y devuelve casi el doble de energía que la de otras zapatillas de maratón.", "clave": "doble" },
+    { "texto": "Y la placa no hace de muelle: es una palanca rígida bajo el pie.", "clave": "palanca" },
+    { "texto": "En un laboratorio, dieciocho corredores gastaron con ellas de media un 4% menos de energía.", "dicho": "En un laboratorio, dieciocho corredores gastaron con ellas de media un cuatro por ciento menos de energía.", "clave": "4%" },
+    { "texto": "Con un prototipo así, Kipchoge bajó por primera vez de las dos horas en una maratón.", "dicho": "Con un prototipo así, Kipchógue bajó por primera vez de las dos horas en una maratón.", "clave": "horas" },
+    { "texto": "Por eso hoy la suela no puede pasar de 40 milímetros, ni llevar más de una placa.", "dicho": "Por eso hoy la suela no puede pasar de cuarenta milímetros, ni llevar más de una placa.", "clave": "40" },
+    { "texto": "No las prohíben por el carbono: lo que tiene límite es cuánto te levantan del suelo.", "clave": "suelo" },
+    { "texto": "Envíaselo a ese amigo que se ha comprado unas de carbono para correr los domingos.", "clave": "domingos" }
+  ]
+}

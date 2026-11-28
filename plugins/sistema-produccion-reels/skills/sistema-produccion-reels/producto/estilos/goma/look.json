@@ -1,0 +1,34 @@
+{
+  "id": "goma",
+  "nombre": "Goma",
+  "frase": "Dibujo animado de los años treinta en blanco, negro y grises de película: personajes de brazos de manguera con guantes blancos y ojos de tarta, objetos que cobran vida y todo rebota al compás.",
+  "para": [
+    "explicar algo con un personaje que lo hace",
+    "objetos de todos los días que cobran vida",
+    "procesos y pasos contados como un número de teatro",
+    "cifras y comparaciones sencillas",
+    "aparatos y pantallas, tratados como cosas de época",
+    "marcas y temas con humor"
+  ],
+  "no_para": [
+    "temas serios de salud, duelo o noticias graves",
+    "gráficas con muchos datos exactos",
+    "cuando el color es la información (un mapa de calor, colores de marca)",
+    "fotografía o producto que tiene que verse tal cual"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "goma",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "referencia",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "la gramática de los dibujos animados de goma de los años treinta (rubber hose): extremidades de manguera, guantes, ojos de tarta, aguadas grises y daño de película. Medida a partir de una ficha de estilo y un fotograma de una fuente con licencia no clara (inventario: rubber-hose); solo inspiración visual, todo el código y los dibujos son propios. Sin personajes, nombres ni diseños de ningún estudio."
+  }
+}

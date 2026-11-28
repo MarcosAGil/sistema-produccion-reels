@@ -1,0 +1,34 @@
+{
+  "id": "lowpoly",
+  "nombre": "Low poly",
+  "frase": "3D retro de consola de los 90: pocos polígonos de caras planas, imagen de 360 × 640 ampliada con píxel gordo, vértices que tiemblan, texturas diminutas, niebla y rótulos de juego.",
+  "para": [
+    "historias cortas con personas o animales",
+    "procesos y pasos",
+    "objetos de todos los días",
+    "cifras con un toque de juego",
+    "software e interfaces",
+    "datos curiosos"
+  ],
+  "no_para": [
+    "producto real que tiene que verse con detalle y fiel",
+    "temas que piden seriedad médica o luto",
+    "mapas exactos"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "lowpoly",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "claude-animation-skills (estilo low-poly) y, como inspiración, visualizemy y awesome-opus (diorama low poly)",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "licencia": "Ailendra Labs; partes adaptadas con licencia MIT",
+    "codigo_de_terceros": "Del estilo low-poly de claude-animation-skills (MIT, LICENCIA-claude-animation-skills.txt): el parche de shader PS1 (vértices pegados a la rejilla y trama de 15 bits, en motor/src/materiales.js), varias texturas de píxel (motor/src/texturas.js) y la letra de píxel A-Z y 0-9 (motor/src/texto.js). Lo demás es propio.",
+    "inspiracion": "low-poly-ps2 de visualizemy y lowpoly-diorama de awesome-opus-5-5-video-styles: solo mirado, nada copiado."
+  }
+}

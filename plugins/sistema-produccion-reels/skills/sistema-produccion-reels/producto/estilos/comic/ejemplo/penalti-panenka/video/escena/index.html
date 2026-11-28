@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>comic</title>
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #s { position: absolute; left: 0; top: 0; display: block; }
+  /* el papel: encima de todo, multiplicando, como un dibujo impreso */
+  #paper { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; mix-blend-mode: multiply; opacity: 0.55; pointer-events: none; }
+  #hud { position: fixed; left: 1090px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+</head>
+<body>
+<div id="stage"><svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><img id="paper" alt=""></div>
+<div id="hud"></div>
+<!-- el kit del look, en este orden: cada archivo añade sus piezas a window.Comic -->
+<script src="./src/tinta.js"></script>
+<script src="./src/camara.js"></script>
+<script src="./src/figuras.js"></script>
+<script src="./src/efectos.js"></script>
+<script src="./src/marcas.js"></script>
+<script src="./src/texto.js"></script>
+<script src="./src/fondos.js"></script>
+<script src="./src/objetos.js"></script>
+<script src="./src/interfaz.js"></script>
+<!-- el tema de este vídeo, encima del kit -->
+<script src="./src/deportes.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

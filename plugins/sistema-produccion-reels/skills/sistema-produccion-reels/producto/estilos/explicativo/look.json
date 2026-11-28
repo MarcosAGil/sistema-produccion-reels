@@ -1,0 +1,36 @@
+{
+  "id": "explicativo",
+  "nombre": "Explicativo",
+  "frase": "Un mundo dibujado con luz y volumen: fondos oscuros con profundidad, objetos con luz, sombra, textura y borde de luz, y brillos que se suman.",
+  "para": [
+    "mecanismos y por qués",
+    "datos y cifras",
+    "objetos de todos los días",
+    "personas y lo que hacen",
+    "pantallas y software",
+    "procesos y recorridos",
+    "espacio y ciencia"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "un momento deportivo real",
+    "estética de papel o de boceto"
+  ],
+  "motor": "lienzo",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "arriba",
+  "version": "2.0.0",
+  "estado": "aprobado",
+  "kit": "motor/kit/ (import * as k from \"#kit\")",
+  "plantilla": "estilos/explicativo/plantilla/",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "los ejemplos del producto: ejemplo/estrella-verde y ejemplo/alcohol"
+  }
+}

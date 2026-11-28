@@ -1,0 +1,295 @@
+{
+  "firma": "4e1dac6216a2",
+  "duracion": 14.36,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Por qué a este penalti lo llamamos «a lo Panenka»?",
+      "clave": "Panenka",
+      "inicio": 0.05,
+      "fin": 3.24
+    },
+    {
+      "n": 2,
+      "texto": "Porque así, flojito y por el centro, Antonín Panenka le dio a Checoslovaquia la Eurocopa de 1976.",
+      "clave": "Eurocopa",
+      "inicio": 3.3,
+      "fin": 10.582
+    },
+    {
+      "n": 3,
+      "texto": "Y cuando llegó el balón, el portero ya se había tirado.",
+      "clave": "tirado",
+      "inicio": 10.76,
+      "fin": 13.56
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.05,
+      "fin": 0.31,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.31,
+      "fin": 0.55,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 0.55,
+      "fin": 0.59,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "este",
+      "inicio": 0.69,
+      "fin": 0.87,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "penalti",
+      "inicio": 0.87,
+      "fin": 1.31,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.31,
+      "fin": 1.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "llamamos",
+      "inicio": 1.43,
+      "fin": 1.86,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "«a",
+      "inicio": 2.03,
+      "fin": 2.145,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.145,
+      "fin": 2.26,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Panenka»?",
+      "inicio": 2.3,
+      "fin": 3.24,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Porque",
+      "inicio": 3.3,
+      "fin": 3.69,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "así,",
+      "inicio": 3.69,
+      "fin": 4.14,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "flojito",
+      "inicio": 4.14,
+      "fin": 4.65,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 4.65,
+      "fin": 4.72,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 4.72,
+      "fin": 4.94,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 4.94,
+      "fin": 5.09,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "centro,",
+      "inicio": 5.1,
+      "fin": 5.72,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Antonín",
+      "inicio": 5.78,
+      "fin": 6.268,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Panenka",
+      "inicio": 6.39,
+      "fin": 6.61,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 6.61,
+      "fin": 6.72,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "dio",
+      "inicio": 6.72,
+      "fin": 6.89,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 6.89,
+      "fin": 6.94,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Checoslovaquia",
+      "inicio": 6.94,
+      "fin": 7.8,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 7.8,
+      "fin": 7.91,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Eurocopa",
+      "inicio": 7.92,
+      "fin": 8.4,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 8.46,
+      "fin": 8.58,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "1976.",
+      "inicio": 8.67,
+      "fin": 10.582,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.76,
+      "fin": 10.824,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 10.84,
+      "fin": 11.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "llegó",
+      "inicio": 11.12,
+      "fin": 11.45,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 11.45,
+      "fin": 11.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "balón,",
+      "inicio": 11.56,
+      "fin": 11.99,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 11.99,
+      "fin": 12.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "portero",
+      "inicio": 12.1,
+      "fin": 12.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ya",
+      "inicio": 12.48,
+      "fin": 12.59,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 12.59,
+      "fin": 12.63,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "había",
+      "inicio": 12.77,
+      "fin": 13,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tirado.",
+      "inicio": 13.04,
+      "fin": 13.56,
+      "frase": 3,
+      "clave": true
+    }
+  ]
+}

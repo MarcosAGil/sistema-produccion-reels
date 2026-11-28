@@ -1,0 +1,54 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado con correcciones menores. Los cuatro clips se reconocen al momento como la misma estética de cuaderno (papel, espiral, trazo de lápiz, rayado de color, resaltado amarillo, letra a mano) y el acabado está cerca del «sketchbook» de referencia. Cada tema tiene su propia escena reconocible sin leer: calendario con moneda y rejilla de 365, vaso con cubito, muñeco con estantería torcida, terminal con engranajes. Los subtítulos se leen bien y quedan dentro de la zona segura. Los puntos flojos: el clip del hielo es el más estático y está ensuciado por flechas y trazos sobrantes, y en el del ahorro hay casi medio segundo de página vacía. Ninguno es grave, pero conviene arreglarlos antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. Página de cuaderno con el lápiz que dibuja. Pendiente: subtítulo que se escribe a medias en algún fotograma.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "4.5-6.0",
+      "que": "Las flechas a lápiz que salen de las etiquetas «se hincha» y «pesa menos» bajan en curva y atraviesan el vaso hasta el cubito, cruzándose con las flechas rojas de expansión; además hay trazos grises sueltos dentro del vaso (una vertical en el lado izquierdo y una horizontal en el fondo) que parecen restos del boceto. Ensucia la escena. Acortar las flechas de las etiquetas para que acaben en el borde del vaso, o quitarlas, y eliminar o difuminar los trazos grises sobrantes.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1.0-4.0",
+      "que": "Es el clip más quieto: el mismo vaso con el mismo cubito durante casi todo el clip; entre los fotogramas 2 y 4 solo aparecen unos copos pequeños. Añadir una acción visible: el cubito que cae y salpica al entrar, el agua que sube de nivel, o un corte a un detalle del cubito creciendo al congelarse.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2.4-2.8",
+      "que": "Tras el cambio de página la hoja queda casi vacía (solo «en un» en la etiqueta y el subtítulo empezando) durante casi medio segundo; en la hoja de contacto se ve un fotograma prácticamente en blanco con el calendario cortado arriba. Hacer que la rejilla de monedas empiece a dibujarse justo al llegar la página, o acortar la transición.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "2.0 frente a 3.0-5.9",
+      "que": "La tecla dice «ir» a los 2 s y «intro» después; parece un cambio de rótulo sin motivo. Usar el mismo rótulo de principio a fin (mejor «intro»).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.5-5.8",
+      "que": "La anotación «¿y este?» con su flecha hacia el tornillo queda pegada y en parte encima de la pierna del muñeco; cuesta leerla. Moverla a la derecha, sobre el suelo libre entre el muñeco y la estantería, o más baja.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "5.5-6.0",
+      "que": "La etiqueta «pesa menos» acaba a unos 80 px del borde derecho; queda justa en la columna derecha. Desplazarla unos 60 px hacia el centro o partirla en dos líneas.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

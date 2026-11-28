@@ -1,0 +1,175 @@
+{
+  "firma": "e6f7191ea581",
+  "proveedor": "ailab-eleven-v4",
+  "tarea": "el-v4:6de2db145ab87f3822109dc78847b677",
+  "ajustes": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.03,
+      "fin": 0.15
+    },
+    {
+      "texto": "vaso",
+      "inicio": 0.15,
+      "fin": 0.44
+    },
+    {
+      "texto": "de",
+      "inicio": 0.44,
+      "fin": 0.59
+    },
+    {
+      "texto": "agua",
+      "inicio": 0.59,
+      "fin": 0.88
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.88,
+      "fin": 1.25
+    },
+    {
+      "texto": "más",
+      "inicio": 1.25,
+      "fin": 1.54
+    },
+    {
+      "texto": "moléculas",
+      "inicio": 1.54,
+      "fin": 2.26
+    },
+    {
+      "texto": "que",
+      "inicio": 2.34,
+      "fin": 2.5
+    },
+    {
+      "texto": "vasos",
+      "inicio": 2.5,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.8,
+      "fin": 2.92
+    },
+    {
+      "texto": "agua",
+      "inicio": 2.92,
+      "fin": 3.19
+    },
+    {
+      "texto": "caben",
+      "inicio": 3.25,
+      "fin": 3.58
+    },
+    {
+      "texto": "en",
+      "inicio": 3.58,
+      "fin": 3.72
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.86,
+      "fin": 4.12
+    },
+    {
+      "texto": "los",
+      "inicio": 4.12,
+      "fin": 4.38
+    },
+    {
+      "texto": "océanos.",
+      "inicio": 4.38,
+      "fin": 5
+    },
+    {
+      "texto": "Y",
+      "inicio": 5.03,
+      "fin": 5.114
+    },
+    {
+      "texto": "no",
+      "inicio": 5.114,
+      "fin": 5.24
+    },
+    {
+      "texto": "por",
+      "inicio": 5.24,
+      "fin": 5.48
+    },
+    {
+      "texto": "poco:",
+      "inicio": 5.48,
+      "fin": 6.06
+    },
+    {
+      "texto": "más",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "de",
+      "inicio": 6.48,
+      "fin": 6.68
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.68,
+      "fin": 6.9
+    },
+    {
+      "texto": "veces.",
+      "inicio": 7.01,
+      "fin": 7.699
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 7.699,
+      "fin": 8.29
+    },
+    {
+      "texto": "de",
+      "inicio": 8.3,
+      "fin": 8.43
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 8.43,
+      "fin": 8.96
+    },
+    {
+      "texto": "tiene",
+      "inicio": 8.96,
+      "fin": 9.29
+    },
+    {
+      "texto": "que",
+      "inicio": 9.29,
+      "fin": 9.43
+    },
+    {
+      "texto": "ser",
+      "inicio": 9.48,
+      "fin": 9.67
+    },
+    {
+      "texto": "una",
+      "inicio": 9.67,
+      "fin": 9.86
+    },
+    {
+      "texto": "molécula?",
+      "inicio": 9.86,
+      "fin": 10.7
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "subtitulos": { "modo": "bauhaus", "y0": 318, "y1": 482 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 480, "y1": 1440 },
+  "rejilla": { "modulo_px": 120, "x0": 60, "escenario_modulos": [8, 8], "escenario": { "x0": 60, "x1": 1020, "y0": 480, "y1": 1440 } },
+  "paleta": { "papel": "#F1E9DA", "rojo": "#E03C31", "amarillo": "#F2B705", "azul": "#1E4FA3", "negro": "#111111", "rejilla": "#CDC5B6" },
+  "minimos": { "texto_px": 40, "cifra_px": 200, "titular_px": 150, "cosa_principal_pct": 45, "cosa_principal_modulos": 4, "papel_pct": 40 },
+  "trazo": { "flecha_px": 40, "linea_px": 6, "fina_px": 2.5, "rejilla_px": 1.1 },
+  "ritmo": { "golpe_s": 0.5, "movimiento_s": 0.3, "quietud_max_s": 1.5, "plano_min_s": 1.2, "corte_antes_s": 0.22, "cascada_s": 0.25 },
+  "prensa": { "registro_px": 1.4, "densidad_tinta": 0.955, "vineta": 0.10, "grano": 0.045, "dientes_px": 2 },
+  "defectos": [
+    "texto donde lo tapa Instagram (encima de y 270, debajo de y 1440, o a la derecha de x 950 desde y 1050)",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "un color fuera de las cuatro tintas y el papel sin motivo",
+    "degradados, sombras, contornos en lo relleno, esquinas redondeadas o transparencias",
+    "rebote o fundido en una animación",
+    "una forma fuera de la rejilla (tamaños o posiciones que no caen en módulos o medios módulos)",
+    "más de un bloque grande de una tinta o el rojo repartido en varias cosas del mismo plano",
+    "nada que se mueva más de 1,5 s"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla (4 × 4 módulos o más)",
+    "cada fotograma parado se puede imprimir como póster",
+    "un gesto por golpe en cada palabra que importa",
+    "el papel ocupa el 40 % del encuadre o más",
+    "una persona o un objeto del tema se reconoce sin el subtítulo"
+  ]
+}

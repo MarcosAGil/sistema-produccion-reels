@@ -1,0 +1,87 @@
+{
+  "resolucion": {
+    "interna": [
+      180,
+      320
+    ],
+    "escala": 6,
+    "nota": "todo en píxeles enteros de 6 x 6 px del vídeo"
+  },
+  "subtitulos": {
+    "modo": "pixel",
+    "x0": 48,
+    "x1": 936,
+    "y0": 1212,
+    "y1": 1428,
+    "letra": "texto (12 filas)",
+    "px_por_pixel": 6
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 948,
+    "y0": 282,
+    "y1": 1200,
+    "en_pixeles_del_look": {
+      "x0": 10,
+      "x1": 158,
+      "y0": 47,
+      "y1": 200
+    }
+  },
+  "minimos": {
+    "texto_px": 42,
+    "cifra_px": 126,
+    "cosa_principal_pct": 40,
+    "persona_principal_px_look": 64,
+    "nota": "texto_px: la mayúscula de la letra «texto» (7 filas x 6 px); cifra_px: «big» a escala 3 (7 x 3 x 6)"
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "dibujo_fps": 12,
+    "congelado_impacto_s": [
+      0.03,
+      0.2
+    ],
+    "fotograma_blanco_fotogramas": 2,
+    "transicion_s": 0.7,
+    "transicion_clip_corto_s": 0.4,
+    "primer_movimiento_s": 0.5
+  },
+  "luz": {
+    "fondo": "#0b0a10 a #2f2956 (noche de pixelfx)",
+    "brillo_glow_k": [
+      0.15,
+      0.5
+    ],
+    "blanco": "solo en el núcleo más caliente y en el brillo de una cosa"
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (y < 45 o y > 240 del look; x > 158 desde y 175)",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "degradados suaves o letra del sistema (todo va en pasos duros y letra de mapa de bits)",
+    "cosas que se mueven medio píxel o que se escalan sin ser por enteros",
+    "una cosa sin su contorno de tinta de 1 px",
+    "palabras en inglés de los efectos de interfaz (LEVEL UP, POW): se cambian con la opción text",
+    "pantalla plana sin luz: todo plano lleva al menos una fuente de luz que se suma",
+    "cambiar de decorado a mitad de una frase o acabar en un fondo genérico (rejilla) que no cuenta el tema",
+    "texturas de plantilla: tramas de figuras repetidas o franjas iguales en vez de vetas, cantos y brillos",
+    "mitad de abajo de relleno plano (ladrillo, rayas, negro)",
+    "cristal tramado con Bayer (mosquitera)",
+    "más de 1,5 s al principio sin que pase nada"
+  ],
+  "objetivos": [
+    "la cosa principal ocupa 40 % o más de la zona útil",
+    "al menos una luz que se suma y un detalle vivo de fondo (estrellas, ventanas, partículas) en cada plano",
+    "un efecto de pixelfx o un golpe en la palabra fuerte de cada frase",
+    "cámara que se desplaza por píxeles enteros o un corte cada 1,5 s como mucho",
+    "la parte de abajo sigue la escena en penumbra",
+    "un solo sitio por frase, el del tema"
+  ],
+  "abajo": {
+    "y0": 200,
+    "y1": 320,
+    "nota": "escena en bajo contraste (suelo en perspectiva, agua honda, frente de la mesa) con K.penumbra desde y 212; nunca un relleno plano"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "titulo": "Un euro al día",
+  "idioma": "es",
+  "tipo_de_tema": "comparación de cifras",
+  "frases": [
+    {
+      "texto": "Un euro al día no parece nada.",
+      "clave": "euro",
+      "hook": true
+    },
+    {
+      "texto": "En un año son trescientos sesenta y cinco.",
+      "clave": "año"
+    }
+  ]
+}

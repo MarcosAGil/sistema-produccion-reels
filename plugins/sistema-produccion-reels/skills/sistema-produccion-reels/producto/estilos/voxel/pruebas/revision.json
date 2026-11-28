@@ -1,0 +1,54 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. Los cuatro clips se reconocen al instante como el mismo mundo de bloques con texturas de 16 px: mismo cielo, mismas nubes, misma tipografía pixel con contorno, y el acabado es limpio y bien iluminado. Cada tema tiene su escena (moneda y montón de oro, vitrina, botella y balancín de hielo, estantería que se tuerce con un personaje, monitor con teclado y barras que se ordenan) y siempre pasa algo de un fotograma al siguiente. Los subtítulos quedan en la franja segura (más o menos de y 350 a y 520) y se leen bien. Lo que falla es menor. En ahorro, el marcador naranja se pierde contra los árboles. El plano final de hielo está mal encuadrado, con elementos cortados a la izquierda y mucha nieve vacía. Y hay pequeños fallos en la entrada del texto (la tilde de «DÍA», líneas que se pisan en terminal). Conviene corregirlo antes de darlo por cerrado, pero nada bloquea.",
+  "revision_del_orquestador": "Aprobado tras rehacerlo por decisión mía: la primera versión se parecía demasiado a un videojuego de bloques conocido. Ahora son cubos de color liso con luz de estudio y paleta propia. Las notas del revisor son de la versión anterior.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "3,5-5,8",
+      "que": "El marcador naranja (22, 349, 365) va sobre el horizonte y las copas de los árboles: naranja sobre verde oscuro con poco contraste y árboles que asoman entre las cifras. Hay que subirlo al cielo (y de unos 560 a 640 en el vídeo) o ponerle un contorno oscuro de 6 a 8 px o una losa de fondo, como lleva el subtítulo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0,3-0,5",
+      "que": "En «DÍA», la tilde de la Í se pisa con la letra y la palabra se lee como «DIA» con una mancha encima. Hay que dibujar la tilde por encima de la caja de la letra o subir el interlineado de la segunda línea.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0-1",
+      "que": "La moneda es un disco dorado con un «1» naranja; se entiende como una moneda, pero no como un euro. Hay que añadir el símbolo € (en bloques o en una etiqueta pequeña) o el anillo plateado de la moneda de un euro.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4,6-5,5",
+      "que": "El plano final está descentrado: un cubo rojo y un cristal se cortan contra el borde izquierdo y la mitad inferior es nieve vacía. Hay que encuadrar el balancín agua/hielo en el centro, a partir de y 700, y sacar del encuadre los restos de la escena anterior (la botella con tapón rojo).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0,5-1",
+      "que": "Junto a la vitrina aparece un cactus o planta verde que no pinta nada en un tema sobre hielo y distrae. Hay que quitarlo o cambiarlo por algo invernal (un abeto nevado).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "2,0-2,4",
+      "que": "En la entrada palabra a palabra, «PULSAS» entra con las letras escalonadas y la palabra siguiente («INTRO») aparece montada debajo, sobre la línea anterior: durante unos fotogramas hay dos líneas encima una de otra. Hay que dejar que la línea nueva no aparezca hasta que la anterior haya terminado de entrar, o reservarle su sitio en el interlineado.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

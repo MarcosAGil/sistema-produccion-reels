@@ -1,0 +1,84 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. Los cuatro clips se reconocen como el mismo look: fondo oscuro de estudio, objetos 3D con luz de catálogo y subtítulo blanco grande. Cada tema tiene su propia escena (monedas, vaso con hielo, estantería con maniquí, monitor con teclado). El de ahorro y el de mueble están cerca del acabado de la referencia de las zapatillas. Los fallos están en los detalles. En terminal, las tarjetas tapan el comando, el subtítulo «el» casi no se lee y la cámara atraviesa geometría. En mueble, el maniquí sale cortado por los bordes y el final queda quieto. En hielo, el agua es un disco azul plano y el agua en forma de cubo no se entiende. Hay que corregirlo antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. Objetos 3D con luz de catálogo. Pendiente: encuadres del clip de terminal.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "4,3 a 5,9",
+      "que": "Las tarjetas con check flotan justo encima de la línea «$ una frase cualquiera» y la tapan; el texto que se acaba de escribir queda convertido en garabatos. Hay que bajar las tarjetas por debajo de la línea de comando (o subir el comando) para que se lean las dos cosas.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4,5",
+      "que": "El subtítulo «el» sale en gris medio sobre el teclado gris oscuro y apenas se lee. Hay que darle el mismo blanco con sombra que al resto de palabras o ponerle una pastilla de fondo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3,5 a 4",
+      "que": "En el cambio de plano del primer plano del teclado al monitor la cámara atraviesa algo: aparece una barra azul clara enorme cruzando la parte de arriba y el pie del monitor flotando. Hay que corregir la trayectoria o hacer un corte limpio para que no se vea geometría por dentro.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4,5 a 5,9",
+      "que": "La ventana del terminal se sale por el borde izquierdo (los semáforos de la ventana quedan cortados). Hay que alejar un poco la cámara o centrar el monitor.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3,3 a 3,8",
+      "que": "El maniquí queda cortado por los bordes: un brazo asoma por la esquina superior izquierda y una mano por el borde izquierdo, sin cuerpo. Además se ve una franja horizontal (unión del fondo) en la parte alta. O se saca el maniquí del encuadre del todo con una salida clara o se mantiene entero en plano; y hay que tapar esa línea del fondo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 1",
+      "que": "Los tablones aparecen sueltos flotando en el aire y uno sale cortado por el borde derecho; se lee como desorden más que como piezas a punto de montarse. Mejor tenerlos apoyados en el suelo o en un montón y que entren dentro del encuadre.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4,5 a 5,8",
+      "que": "Los dos últimos tramos son la estantería casi quieta con el nivel encima: el clip pierde vida al final. Añadir un pequeño giro de cámara, la burbuja del nivel moviéndose o el maniquí volviendo a entrar.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4,5 a 6",
+      "que": "El agua final es un disco azul plano gigante que llena media pantalla, sin superficie ni reflejos: parece una forma de plantilla y rompe el acabado de estudio del resto. Hay que darle material de agua (transparencia, superficie con brillo, línea de flotación sobre el cubo) o volver al vaso del principio.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2 a 3",
+      "que": "«Agua» se representa como un cubo azul macizo: el agua no tiene forma de cubo y cuesta entenderlo sin subtítulo. Mejor mostrar agua dentro del vaso o un volumen líquido que pasa a cubo al congelarse. Las burbujas del cubo de hielo parecen granos pegados en la superficie, no aire dentro: deberían verse en el interior, con transparencia.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0 a 0,5",
+      "que": "La primera moneda, vista de frente, se lee como un aro dorado con un agujero negro: no se reconoce como euro a la primera. Arrancar ya con la moneda girada o con el centro plateado bien iluminado.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1 a 5",
+      "que": "El símbolo € junto a la cifra es diminuto y verde, casi invisible al lado del número blanco gigante; y la mitad inferior del encuadre (debajo del subtítulo) queda vacía. Subir el tamaño del € y acercar la cámara o bajar las pilas para llenar mejor el vertical.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

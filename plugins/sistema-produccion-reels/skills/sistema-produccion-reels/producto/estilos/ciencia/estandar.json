@@ -1,0 +1,89 @@
+{
+  "subtitulos": {
+    "modo": "propio",
+    "archivo": "subtitulos.mjs",
+    "y": 1366,
+    "y0": 1318,
+    "y1": 1414,
+    "tam_px": 72,
+    "caja": "pastilla azul noche translúcida",
+    "alineacion": "centrado, también mientras salen las palabras",
+    "frase1": "es el título, sin subtítulo"
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 270,
+    "y1": 1440,
+    "titulo": {
+      "y0": 270,
+      "y1": 620
+    },
+    "cosa_principal": {
+      "plano1_y0": 640,
+      "con_subtitulo_y1": 1310,
+      "alto_libre_px": 670
+    },
+    "adornos_x_max_centro": 880
+  },
+  "minimos": {
+    "texto_px": 44,
+    "rotulo_px": 50,
+    "titulo_px": 58,
+    "palabra_fuerte_px": 110,
+    "cifra_px": 90,
+    "cosa_principal_pct": 45,
+    "trazo_px": 5,
+    "subtitulo_px": 72
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "corte_antes_s": 0.22,
+    "rotulo_min_s": 0.5,
+    "transiciones_no_corte_max": "1 de cada 3 planos"
+  },
+  "luz": {
+    "angulo_grados": -125,
+    "sombra_k_pct": [
+      12,
+      25
+    ],
+    "grano_opacidad": 0.05
+  },
+  "camara": {
+    "zoom_deriva": [
+      1.0,
+      1.1
+    ],
+    "siempre_se_mueve": true
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee o con algo importante debajo",
+    "algo importante cortado por el borde",
+    "título que no dice la frase 1",
+    "fondo liso blanco o negro",
+    "texto de menos de 44 px",
+    "una cosa con cara que no se reconoce",
+    "media pantalla de abajo vacía (suelo liso)",
+    "el mismo decorado genérico en el segundo plano de temas distintos",
+    "una mano que entra por arriba cruzando el título",
+    "la cosa principal que se mete en el título o en la franja del subtítulo"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "una cosa con cara que cambia de ánimo con la voz",
+    "cada rótulo en su palabra, al lado de lo que nombra",
+    "cada plano en un sitio (fondo) distinto del anterior"
+  ],
+  "fondo": {
+    "suelo": "siempre con textura (tablas, veta, baldosas, moqueta, cesped) y reflejo",
+    "decorado": "dos o tres cosas del sitio (pared, ventana, cuadro, planta, colinas, agua)",
+    "segundo_plano": "un sitio del tema, no el genérico noche + disco + puntos"
+  },
+  "letra": {
+    "texto": "Nunito 800-900",
+    "maquina": "JetBrains Mono 500, solo terminales y código"
+  }
+}

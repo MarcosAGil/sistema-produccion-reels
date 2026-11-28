@@ -1,0 +1,35 @@
+{
+  "id": "cosmos",
+  "nombre": "Cosmos",
+  "frase": "Ilustración vectorial plana de divulgación sobre noche azul y violeta: formas redondeadas sin contorno, colores muy saturados, el lado de noche violeta de cada cosa, halos que brillan, estrellas que parpadean, capas con paralaje y píldoras de colores que saltan.",
+  "para": [
+    "ciencia y cómo funciona algo",
+    "datos sorprendentes y cifras",
+    "escalas y comparaciones (tamaños, distancias)",
+    "procesos y pasos",
+    "personas y hábitos contados con calma",
+    "tecnología, apps y pantallas",
+    "objetos de todos los días"
+  ],
+  "no_para": [
+    "lo que pide realismo de producto o fotografía",
+    "tono de marca seria o corporativa a la luz del día",
+    "temas de duelo o muy tristes (es un look luminoso y amable)"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "cosmos",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "adaptado",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "licencia": "Ailendra Labs; partes adaptadas de código MIT (claude-animation-skills, Artem Novitckii)",
+    "codigo_de_terceros": "motor/src/fondos.js (degradado de noche, neblina, estrellas y destellos de cuatro puntas), motor/src/figuras.js (esfera: bandas, manchas, lado de noche, anillo), motor/src/rotulos.js (píldora, etiqueta héroe, medida discontinua, corchete) y los tiempos de base.js (back.out, latido del remate) adaptan a canvas 2D valores y fórmulas de skills/kurzgesagt/template.html de claude-animation-skills, licencia MIT: LICENCIA-claude-animation-skills.txt",
+    "inspiracion": "la ilustración vectorial plana de divulgación sobre fondo de noche (el lenguaje visual genérico, sin personajes, logos ni textos de nadie). La letra de la fuente (Poppins 500/600) se cambia por Poppins 700/400, OFL, ya en la carpeta"
+  }
+}

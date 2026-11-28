@@ -1,0 +1,33 @@
+{
+  "subtitulos": { "modo": "neon", "y0": 360, "y1": 440 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 510, "y1": 1440 },
+  "minimos": { "texto_px": 60, "cifra_px": 180, "cosa_principal_pct": 45, "tubo_px": 8 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "arranque_s": 0.34, "cambio_de_pose_s": [0.2, 0.5] },
+  "paleta": {
+    "fondo": "#07080b",
+    "paredes": { "ladrillo": "#22170f", "azulejo": "#121b24", "persiana": "#16191e", "revoque": "#19171a", "liso": "#0e0f12" },
+    "gas": { "rosa": "#ff3d9e", "cian": "#1ff2d9", "ambar": "#ffb02e", "violeta": "#a45bff", "rojo": "#ff3a14", "azul": "#3d75ff", "blanco": "#fff1dc", "verde": "#5cff8a" },
+    "colores_por_plano_max": 3
+  },
+  "trazo": { "tubo_px": 15, "nucleo": "el gas mezclado al 60 % con blanco, a 0,52 del grueso; hilo blanco a 0,2", "halo": "capa de luz a media resolución, difuminada 5, 18, 26 y 70 px", "electrodo": "capuchón oscuro de 0,62 del grueso en cada punta", "apoyo_cada_px": 170, "letra_grosor": "0,105 del alto de la letra" },
+  "luz": { "pared_brillo": 4.2, "halo_apretado": 0.62, "halo_ancho": 0.42, "reflejo_asfalto": 0.34, "reflejo_charco": 0.75, "vineta": 0.55, "grano": 0.06, "lluvia": 0.5 },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "una línea fina sin halo ni electrodos (eso es el look «lineas», no neón)",
+    "algo pintado más claro que un tubo encendido",
+    "un relleno de color plano (en neón solo luce el tubo; los tableros son hondos y oscuros)",
+    "una figura que se deforma o se desliza entre poses (las poses cambian de golpe)",
+    "parpadeo largo de algo que hay que leer",
+    "más de tres colores de gas en un plano",
+    "fondo negro liso sin pared, tablero ni suelo"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada plano tiene su arranque, su luz que corre o su cambio de pose en la palabra que lo pide",
+    "el suelo mojado debajo de y 1440 con el reflejo de lo de arriba",
+    "frío contra cálido: dos gases que se distinguen en cada plano",
+    "dos planos seguidos con distinta pared o distinto encuadre"
+  ]
+}

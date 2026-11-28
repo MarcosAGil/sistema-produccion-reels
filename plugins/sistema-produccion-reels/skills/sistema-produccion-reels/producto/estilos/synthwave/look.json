@@ -1,0 +1,34 @@
+{
+  "id": "synthwave",
+  "nombre": "Synthwave",
+  "frase": "Neón de los 80 sobre cinta VHS: cielo violeta con estrellas, sol rayado de amarillo a magenta, rejilla de neón que corre hacia la cámara, cosas de cristal oscuro con contorno de neón magenta y cian, titulares cromados y el acabado de la cinta (canales separados, líneas de barrido y ruido).",
+  "para": [
+    "tecnología, apps y software",
+    "cifras y datos con gancho",
+    "cómo funciona algo (procesos y pasos)",
+    "productos y objetos de todos los días",
+    "personas y hábitos contados con energía",
+    "historias de antes y ahora, nostalgia, el futuro visto desde el pasado"
+  ],
+  "no_para": [
+    "temas graves o tristes (es un look de fiesta y de época)",
+    "lo que pide realismo de producto o fotografía",
+    "mucho texto pequeño en pantalla (el resplandor y la cinta lo ensucian)"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "synthwave",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "adaptado",
+    "url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "licencia": "Ailendra Labs; los valores de color, el sol rayado, la rejilla, el título cromado y el pase VHS adaptan el código MIT de mg-styles-15 (demo 10, synthwave)",
+    "codigo_de_terceros": "motor/src/mundo.js (cielo, sol rayado, rejilla), motor/src/rotulos.js (titular cromado, letrero) y motor/src/cinta.js (pase VHS) adaptan a canvas 2D fórmulas y valores de demos/10-synthwave/index.html de mg-styles-15 (Vincentwei1021), licencia MIT: LICENCIA-mg-styles-15.txt",
+    "inspiracion": "mg-styles-15, estilo 10 (synthwave / VHS); visualizemy (vhs-synthwave), solo mirado, sin copiar nada. Sin personajes, logos, marcas ni textos de la fuente; la letra Archivo y la de rótulo de la fuente se cambiaron por Inter Tight e Instrument Serif (OFL, ya en la carpeta)"
+  }
+}

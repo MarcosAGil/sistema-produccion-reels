@@ -1,0 +1,29 @@
+{
+  "titulo": "Por qué a este penalti lo llamamos a lo Panenka",
+  "idioma": "es",
+  "estilo": "comic",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    {
+      "texto": "¿Por qué a este penalti lo llamamos «a lo Panenka»?",
+      "clave": "Panenka",
+      "hook": true
+    },
+    {
+      "texto": "Porque así, flojito y por el centro, Antonín Panenka le dio a Checoslovaquia la Eurocopa de 1976.",
+      "dicho": "Porque así, flojito y por el centro, Antonín Panenka le dio a Checoslovaquia la Eurocopa de mil novecientos setenta y seis.",
+      "clave": "Eurocopa",
+      "hook": true
+    },
+    {
+      "texto": "Y cuando llegó el balón, el portero ya se había tirado.",
+      "clave": "tirado",
+      "hook": true
+    }
+  ]
+}

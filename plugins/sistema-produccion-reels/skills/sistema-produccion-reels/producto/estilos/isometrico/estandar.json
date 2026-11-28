@@ -1,0 +1,121 @@
+{
+  "subtitulos": {
+    "modo": "isometrico",
+    "y0": 310,
+    "y1": 470,
+    "tam_px": 66,
+    "tam_min_px": 56,
+    "peso": 600,
+    "clave": "en negativo: pastilla de tinta, letra blanca"
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 520,
+    "y1": 1430
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 150,
+    "cosa_principal_pct": 70,
+    "cosa_principal_alto_pct_zona_util": 45,
+    "linea_contorno_px": 4.6,
+    "linea_detalle_px": 2.6,
+    "subtitulo_px": 56
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "muelle_asienta_s": 0.6,
+    "caida_max_alto": 330,
+    "movimiento_medio_puerta_min": 15,
+    "zoom_entre_encuadres": [
+      1.15,
+      1.55
+    ],
+    "acaba_antes_del_corte_s": 0.3,
+    "formas_de_mover": [
+      "encuadres (desplazar y hacer zoom entre dos encuadres)",
+      "porCapas (se monta por capas)",
+      "despiece",
+      "trazaCaja / trazaLinea (las aristas se trazan)",
+      "encaja (rebote pequeño)",
+      "cifra con cuenta(t) por tramos y latido",
+      "recorreAcento (el acento recorre un camino)"
+    ]
+  },
+  "paleta": {
+    "papel": "#ffffff",
+    "borde": "#2e2f37",
+    "interior": "#9a9caa",
+    "suelo": "#d3d6df",
+    "canto": "#a9adba",
+    "pared": "#e7e9ef",
+    "liquido": "#d3def0",
+    "tinta": "#1f2027",
+    "texto": "#3f4049",
+    "acento_por_defecto": "#2f5cff",
+    "foco_relleno_pct": 40,
+    "sombra": "#c3c6d1"
+  },
+  "geometria": {
+    "pendiente": 0.5,
+    "z_acorta": 1.2247,
+    "persona_alto": 170,
+    "zoom_camara_max": 1.55
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "algo importante cortado por el borde",
+    "una línea que se ve a través de un sólido (orden de pintor mal)",
+    "dos cosas con el acento en el mismo fotograma",
+    "una arista que no va por un eje del isométrico (salvo lo que gira)",
+    "la cámara que gira o cambia de ángulo",
+    "líneas de grosor distinto según el zoom",
+    "la cifra que no marca lo que dice la voz en ese momento",
+    "la última palabra del subtítulo gris o descentrada",
+    "el mismo objeto que cambia de forma entre dos planos",
+    "algo del dibujo por encima de y 500 (lo tapan los subtítulos) o importante por debajo de y 1440",
+    "sombras con desenfoque, degradados, grano o colores fuera de la paleta (la sombra de contacto plana sí)",
+    "más de 1,5 s sin que nada cambie",
+    "el dibujo en una franja con media pantalla en blanco",
+    "subtítulo de menos de 56 px",
+    "la misma base en todos los clips o en dos planos seguidos de sitios distintos",
+    "un movimiento que sigue en el último fotograma antes de un corte"
+  ],
+  "objetivos": [
+    "la cosa principal ocupa del 45 al 60 % del alto útil y el conjunto llena de y 520 a y 1430",
+    "movimiento medio de la puerta de 15 o más en cada clip",
+    "cada plano tiene una sola cosa en foco y es la que dice la voz",
+    "la cámara va de un encuadre a otro en cada plano de más de 2 s",
+    "el detalle sale de repetir piezas (teclas, rejillas, monedas), no de textura",
+    "la base cambia con el tema (habitación, mesa, suelo, sombra, peana)",
+    "dos temas distintos no repiten la misma composición ni la misma base",
+    "lo que dice la voz se ve en el dibujo (si dice «flota», algo flota)"
+  ],
+  "escena": {
+    "cosa_principal_alto_pct_zona_util": [
+      45,
+      60
+    ],
+    "conjunto_y": [
+      520,
+      1430
+    ],
+    "conjunto_ancho_pct": [
+      70,
+      90
+    ],
+    "nada_importante_fuera_de_y": [
+      500,
+      1440
+    ]
+  },
+  "bases": [
+    "habitacion",
+    "mesa",
+    "suelo",
+    "sombra",
+    "peana (como mucho un plano de cada tres)"
+  ]
+}

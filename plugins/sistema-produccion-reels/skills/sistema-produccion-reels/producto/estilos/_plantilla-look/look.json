@@ -1,0 +1,19 @@
+{
+  "id": "_plantilla-look",
+  "nombre": "(el nombre del look)",
+  "frase": "(qué es el look en una línea: medio, paleta y trazo)",
+  "para": ["(tipo de tema 1)", "(tipo de tema 2)", "(tipo de tema 3)"],
+  "no_para": ["(lo que no le va)"],
+  "motor": "canvas",
+  "guiones": ["explicativo"],
+  "subtitulos": "arriba",
+  "version": "0.1.0",
+  "estado": "candidato",
+  "origen": {
+    "de": "referencia",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "(qué tipo de imagen se midió: «grabado a dos tintas», «neón sobre negro»; las medidas, en GUIA.md)"
+  }
+}

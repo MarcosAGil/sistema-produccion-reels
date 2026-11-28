@@ -1,0 +1,31 @@
+{
+  "subtitulos": { "modo": "sombras", "archivo": "subtitulos.mjs", "y0": 318, "y1": 482, "y": 400, "tam_px": 64, "caja": "placa de laca oscura con filete de oro y sello bermellón", "frase1": "subtitulada como las demás" },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 510, "y1": 1440, "suelo_y": [1340, 1400], "foco_y": [760, 940] },
+  "minimos": { "texto_px": 44, "cartel_px": 56, "cifra_px": 140, "cosa_principal_pct": 45, "persona_alto_px": 620, "filo_px": 5, "calado_paso_px": 16 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "corte_antes_s": 0.22, "pegarse_s": 0.5, "despegarse_s": 0.9, "cambios_a_mano_por_segundo": 12 },
+  "paleta": { "centro": "#ffe7ad", "pantalla": "#f5ae55", "borde": "#bd5a1e", "fondo": "#2b0e05", "tinta": "#150b06", "lejos": "#c9773a", "acento": "#e5301c", "acento2": "#1d9a86", "laca": "#1d0f08", "oro": "#d9a44a" },
+  "capas": { "prof_0": "tinta, nítida", "prof_0_4": "marrón, 3-4 px de desenfoque", "prof_1": "casi ámbar, 9 px de desenfoque", "paralaje": "una capa a prof 1 se mueve la mitad que la de delante" },
+  "luz": { "parpadeo_pct": 5, "lampara": "una, cálida, más clara en el centro; noche = luz 0,45, nunca azul" },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "una silueta lisa sin ningún calado (parece recorte vectorial)",
+    "negro puro (#000) o blanco puro en vez de tinta y luz de la tela",
+    "más de un color vivo en el plano (acento2 solo si hay dos lados)",
+    "luz fría, azul o gris (la noche es menos lámpara)",
+    "una figura de frente o que no se reconoce de perfil",
+    "una pieza que se deforma o se estira (las piezas giran en remaches, se deslizan o se cambian)",
+    "letras oscuras sobre el borde oscuro de la tela",
+    "algo que entra por la franja del subtítulo o por encima de y 270",
+    "una marioneta quieta del todo (sin temblor) más de 1,5 s"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "tres profundidades en cada plano general (lejos, media, pegada a la tela)",
+    "el tinte solo en lo que la voz marca, y que brille",
+    "varillas y remaches a la vista en lo que se mueve",
+    "lo importante delante del foco de la lámpara (la parte más clara de la tela)",
+    "cada plano con otro foco, otra luz u otro horizonte que el anterior"
+  ]
+}

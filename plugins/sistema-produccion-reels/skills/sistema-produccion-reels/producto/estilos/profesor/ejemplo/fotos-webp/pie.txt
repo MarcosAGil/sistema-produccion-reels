@@ -1,0 +1,3 @@
+Si tu tienda online tarda más de tres segundos en cargar en el móvil, se va más de la mitad de las visitas. Paso uno para arreglarlo: pasa tus fotos a WebP. Pesan entre un 25 y un 34 % menos que en JPEG con la misma calidad, y se hace con una sola orden.
+
+Fuentes: ayuda de Google Ads (dato del 53 %, del estudio de Google «The Need for Mobile Speed», 2016) y Google for Developers, «An image format for the Web» (WebP frente a JPEG: entre un 25 y un 34 % menos).

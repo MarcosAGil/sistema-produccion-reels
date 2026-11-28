@@ -1,0 +1,105 @@
+{
+  "subtitulos": {
+    "modo": "acuarela",
+    "y0": 318,
+    "y1": 482,
+    "tam_px": 84,
+    "cuerpo_px": 2.6,
+    "tinta": "#2a1d17",
+    "palabra_entera_s": 0.1,
+    "anticipo_s": 0.05,
+    "max_palabras": 5,
+    "letras_objetivo": 18,
+    "huerfano_min_letras": 9
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 510,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 160,
+    "cosa_principal_pct": 45,
+    "subtitulo_px": 84
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.6,
+    "pintar_cosa_s": [
+      0.8,
+      2.2
+    ],
+    "transicion_s": {
+      "barrido": 0.55,
+      "niebla": 0.8
+    },
+    "camara": {
+      "funcion": "vaiven",
+      "zoom_recorrido": [
+        0.25,
+        0.4
+      ],
+      "lado_px": [
+        100,
+        250
+      ],
+      "frena_al_final": false
+    },
+    "vida_del_plano": {
+      "florece_alfa": [
+        0.2,
+        0.3
+      ],
+      "pigmento_entra_alfa_max": 0.2,
+      "recursos_por_plano_min": 2
+    },
+    "movimiento_medio_puerta_min": 13
+  },
+  "paleta": {
+    "papel": "#f3ead9",
+    "tinta": "#3a2c25",
+    "tinta2": "#7b5a43",
+    "lapiz": "#8d867c",
+    "acento": "#c8442a",
+    "pigmentos_por_video": [
+      3,
+      5
+    ],
+    "acento_max_pct": 4,
+    "opacidad_mancha": 0.6,
+    "blanco_puro": "nunca"
+  },
+  "trazo": {
+    "lapiz_px": 2.2,
+    "pluma_px": 3.4,
+    "borde_mancha_px": 2.6,
+    "cerdas": [
+      3,
+      9
+    ],
+    "aspereza": 0.22
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "algo que aparece de golpe sin pintarse (salvo el sello)",
+    "blanco puro pintado o un color fuera de la paleta del vídeo sin motivo",
+    "una línea vectorial dura como contorno de algo (el contorno es el borde de la mancha o el lápiz fino)",
+    "un corte seco entre dos sitios que no tienen que ver (va un barrido o una niebla)",
+    "un fotograma de papel vacío",
+    "una palabra del subtítulo a medias en un fotograma",
+    "un plano en el que no pasa nada más de 1,5 s (cámara frenada y todo pintado)",
+    "gotas de pigmento encima de una cara lisa (parecen suciedad)"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada cosa nueva se ve pintarse: lápiz, agua, pigmento, detalle",
+    "una nota con su guía de pluma junto a la cosa clave de cada frase",
+    "como mucho 5 pigmentos más la tinta y un acento en todo el vídeo",
+    "el papel se ve en más de un tercio del fotograma (margen generoso)",
+    "la cámara se mueve hasta el corte (vaiven) y algo se extiende detrás de la cosa todo el plano"
+  ]
+}

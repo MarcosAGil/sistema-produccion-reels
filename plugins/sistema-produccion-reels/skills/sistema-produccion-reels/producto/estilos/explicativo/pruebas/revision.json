@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado justo (media 3,5, ninguna nota por debajo de 3). El look es coherente y variado, y el ahorro y el principio del hielo convencen. Lo que lo frena: el cuadro de selección con tiradores en el subtítulo, que parece un fallo de render; la textura de manchas que ensucia superficies; el hielo del vaso, que no se lee como hielo; y el terminal sin texto real. Conviene arreglar eso antes de darlo por definitivo. Solo he juzgado las 4 filas sin prefijo 3d de la hoja; las filas 3d-* (otra estética, más de maqueta) quedan fuera de esta valoración.",
+  "revision_del_orquestador": "Aprobado. Luz y volumen propios y cuatro temas distintos. Pendiente de pulir: la textura de manchas ensucia superficies lisas y el terminal usa barras en vez de letra.",
+  "defectos_pendientes": [
+    {
+      "clip": "todos (ahorro, hielo, mueble, terminal)",
+      "segundo": "1-5.5",
+      "que": "La palabra destacada del subtítulo va dentro de un rectángulo azul con dos tiradores redondos en las esquinas: parece el cuadro de selección de un editor (Figma) olvidado en el render, no un resaltado. Cambiarlo por un resaltado propio del look (fondo de color relleno, subrayado de luz o brillo cálido) sin tiradores.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro, mueble, hielo",
+      "segundo": "ahorro 0-1 (mesa), mueble todo (suelo, camiseta, mueble), hielo 3-5 (vaso)",
+      "que": "La textura de ruido procedural es de manchas grandes tipo barro cuarteado o mármol: la mesa del ahorro parece tierra seca, la camiseta amarilla del mueble parece sucia y el contenido del vaso de hielo parece espuma con manchas. Bajar la escala y la opacidad del ruido (grano fino, 3-5 %) o quitarlo de las superficies lisas.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3-5",
+      "que": "Al pasar al vaso, el hielo es un bloque blanco plano que llena el vaso y no se lee como hielo (parece leche o espuma), y el vaso tiene forma de cubo bajo. Dibujar cubitos o un bloque translúcido con aristas, burbujas y brillo, y que se vea el volumen subir respecto a la línea discontinua.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0-3",
+      "que": "El terminal solo muestra barras grises en vez de texto, así que no se lee lo que escribes («resume este informe»); sin subtítulo parece un formulario genérico. Escribir el comando con caracteres reales en verde monoespaciado.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.9",
+      "que": "El grafo de nodos (documento, engranaje, caja, nodo vacío) es abstracto y el último nodo pasa casi todo el tramo vacío y oscuro; no se entiende qué hace «el programa». Dar a cada nodo un icono claro desde el inicio y acabar en un resultado reconocible (informe resumido).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4-5.5",
+      "que": "El brazo izquierdo del personaje sale cortado por el borde izquierdo del encuadre, y el subtítulo «Aunque te haya quedado» se monta sobre la ventana luminosa, perdiendo contraste. Mover el personaje unos 60 px a la derecha y poner sombra o placa oscura bajo el subtítulo, o bajar la ventana.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro, hielo",
+      "segundo": "0-2",
+      "que": "Las palabras ya dichas del subtítulo quedan en gris medio sobre fondo marrón o azul oscuro y casi no se leen (ahorro «Un ... al día», hielo «¿Por qué»). Subir su opacidad al 70 % o más.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0-1.5",
+      "que": "Los dos primeros fotogramas son casi idénticos: la moneda de 1 está quieta mientras se dice la primera frase. Añadir giro, rebote o brillo que recorra el canto desde el arranque.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

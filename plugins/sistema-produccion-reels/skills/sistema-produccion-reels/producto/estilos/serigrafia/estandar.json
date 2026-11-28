@@ -1,0 +1,34 @@
+{
+  "subtitulos": { "modo": "serigrafia", "y0": 1316, "y1": 1420 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 300, "y1": 1290 },
+  "minimos": { "texto_px": 44, "cifra_px": 180, "titular_px": 130, "cosa_principal_pct": 50 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "pasada_s": [0.25, 0.7], "cambio_rasqueta_s": 0.4, "cambio_silueta_s": 0.5 },
+  "imprenta": {
+    "tintas_por_plano": [4, 6],
+    "registro_px": [1.6, 3.0],
+    "canto_px": 2.4,
+    "moteado_multiplica": 0.55,
+    "poros_alfa": 0.55,
+    "paletas": ["noche", "alba", "puerto", "invierno", "bosque", "desierto", "verbena"]
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "un degradado liso, un desenfoque, una sombra difuminada o un ctx.filter",
+    "un fundido o algo que aparece con transparencia (en este look todo se imprime o cae de golpe)",
+    "un color que no es de la paleta del plano (ni su cara de luz o de sombra con paso)",
+    "una línea de contorno (stroke): los bordes son donde acaba una tinta",
+    "algo importante entre y 1300 y 1440 (lo tapa la tira del subtítulo)",
+    "un plano sin papel visible en ningún sitio (el papel es una tinta más: brillos, haces, caminos, anillos)",
+    "un tramo de más de 1 s en el que solo cambia un rótulo"
+  ],
+  "objetivos": [
+    "la cosa principal ocupa del 50 al 70 % del ancho",
+    "valores de lejos (claro) a cerca (oscuro): la profundidad es el valor de la tinta",
+    "el acento en una sola cosa por plano",
+    "un cielo o una pared en bandas en los fondos grandes",
+    "lo nuevo de cada plano entra con una pasada de rasqueta en su palabra",
+    "dos planos seguidos con composición distinta, y si comparten sitio, otra paleta"
+  ]
+}

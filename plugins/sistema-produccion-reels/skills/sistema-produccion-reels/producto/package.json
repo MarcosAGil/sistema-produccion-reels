@@ -1,0 +1,17 @@
+{
+  "name": "sistema-produccion-reels",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema de Producción Reels: eliges tipo de guion y look, una idea entra y sale el vídeo.",
+  "author": "Ailendra Labs (Marcos Gil)",
+  "license": "SEE LICENSE IN LICENCIA.md",
+  "imports": {
+    "#kit": "./motor/kit/index.js",
+    "#voz": "./motor/lib/voz-actual.js",
+    "#estilos/*": "./estilos/*"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.97"
+  }
+}

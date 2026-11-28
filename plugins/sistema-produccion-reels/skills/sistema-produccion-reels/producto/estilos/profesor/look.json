@@ -1,0 +1,32 @@
+{
+  "id": "profesor",
+  "nombre": "Profesor",
+  "frase": "Una clase en papel con grano: un profesor de dibujos, tinta, rojo y dibujos planos con sombra de puntos.",
+  "para": [
+    "explicar un paso o un concepto",
+    "datos y comparaciones",
+    "procesos y caminos",
+    "objetos y pantallas por dentro",
+    "personas y situaciones de todos los días",
+    "tecnología y negocio"
+  ],
+  "no_para": [
+    "historias que inquietan o dan miedo",
+    "temas tristes o delicados",
+    "lo que pide fotografía o realismo"
+  ],
+  "motor": "dom",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "profesor",
+  "version": "2.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "partes adaptadas de explainer-reel-studio (licencia MIT), con su aviso en LICENCIA-explainer-reel-studio.txt",
+    "inspiracion": "las clases cortas con presentador dibujado y diapositivas de papel"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "subtitulos": {
+    "modo": "voxel",
+    "y0": 318,
+    "y1": 510,
+    "letra_px": 76,
+    "letra_min_px": 58,
+    "letras_por_linea": 18,
+    "tarjeta": "#faf5ea",
+    "tinta": "#22303a",
+    "clave": "#c9583f"
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 540,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45,
+    "bloque_px": 24,
+    "pantalla_k": 2
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "caida_bloque_s": 0.2,
+    "golpe_final_s": 0.23
+  },
+  "luz": {
+    "fondos": [
+      "crema",
+      "coral",
+      "menta",
+      "mostaza",
+      "lila",
+      "petroleo",
+      "noche"
+    ],
+    "principal": "cálida, sombra blanda (VSM)",
+    "relleno": "fría, 0,28 de la principal",
+    "tone_mapping": "neutro",
+    "colores_por_escena": "4 o 5 de la PALETA más el suelo"
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "bloques que aparecen sin caer",
+    "texturas de píxel (hierba, tierra, piedra, ladrillo) en vez de color liso",
+    "cielo azul con nubes, horizonte o campo de hierba",
+    "personajes, nombres, texturas o paisajes de un juego real",
+    "letra pixelada con contorno",
+    "superficies transparentes que se pisan (motas de colores)",
+    "algo que flota encima del agua en vez de en ella",
+    "palabra clave sobre un fondo de su mismo color",
+    "cifra tapada por el decorado",
+    "dos piezas importantes del mismo color pegadas (se funden)"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "en cada frase algo se construye, cae o cambia",
+    "un golpe con polvo y sacudida en el momento fuerte",
+    "paleta corta y propia en cada escena",
+    "el primer fotograma ya dice qué es",
+    "cada objeto lleva el detalle que lo nombra",
+    "la cámara no se para del todo en ningún momento"
+  ],
+  "encuadre": {
+    "ancho_seguro": [
+      120,
+      900
+    ],
+    "centro_franja_y": 990,
+    "funcion": "encuadra(cosas, { fov, az, el, cerca })"
+  }
+}

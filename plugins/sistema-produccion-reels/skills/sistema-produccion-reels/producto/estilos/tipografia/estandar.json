@@ -1,0 +1,81 @@
+{
+  "subtitulos": {
+    "modo": "tipografia",
+    "y0": 318,
+    "y1": 482
+  },
+  "zona_util": {
+    "x0": 72,
+    "x1": 1008,
+    "y0": 510,
+    "y1": 1440,
+    "x1_bajo_1050": 940,
+    "y_plano": 568
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 220,
+    "palabra_imagen_px": 260,
+    "nota_px": 22,
+    "cosa_principal_pct": 45,
+    "unidad_cifra": 0.62
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "golpe_s": 0.32,
+    "transicion_s": 0.36
+  },
+  "paleta": {
+    "papel": "#F2F0EA",
+    "hoja": "#FFFFFF",
+    "tinta": "#111111",
+    "gris1": "#E2DFD7",
+    "gris2": "#C8C4BA",
+    "gris3": "#77736B",
+    "senal": [
+      "#E30613",
+      "#FF5A00",
+      "#1F3FFF",
+      "#00A04A"
+    ]
+  },
+  "rejilla": {
+    "columnas": 6,
+    "columna_px": 136,
+    "calle_px": 24,
+    "margen_px": 72,
+    "linea_base_px": 24
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (encima de y 270, debajo de y 1440, a la derecha de x 950 por debajo de y 1050)",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "dos colores de señal en el mismo vídeo",
+    "un degradado, una sombra, un brillo o grano",
+    "algo que entra con fundido, rebota, gira sin parar o vuela",
+    "un plano sin una palabra o una cifra grande (más de 260 px)",
+    "texto centrado por costumbre: se alinea a la izquierda, a una columna",
+    "un subtítulo cortado a media transición, una palabra corta sola («y», «El») o la franja vacía en una pausa",
+    "algo del plano en la fila de marcas (y 510 a 545)",
+    "una nota o una palabra medio tapada en un fotograma suelto",
+    "una persona que cambia de pose de golpe",
+    "dos contadores en la misma esquina"
+  ],
+  "objetivos": [
+    "la palabra o la cifra principal ocupa como poco 4 de las 6 columnas",
+    "contraste de escala en cada plano: algo enorme al lado de una nota pequeña",
+    "el color de señal en una sola cosa por fotograma, la que dice la voz",
+    "cada llegada cae en su palabra (golpe aterriza en v.t)",
+    "nada quieto más de 1,5 s: la deriva lineal o un cabezal siempre en marcha",
+    "una palabra o una cifra grande ya en el fotograma 0 (en contorno o en gris2 si la voz la dice tarde)",
+    "cada objeto dicho con su objeto mínimo (marco, rayado, fluido, consola, tecla) y la palabra dentro"
+  ],
+  "maximos": {
+    "senal_pct": 15,
+    "subtitulo_letras": 24,
+    "subtitulo_palabras": 5,
+    "empuje_camara_sin_reglas": 1.1,
+    "barra_barrido_px": 28
+  }
+}

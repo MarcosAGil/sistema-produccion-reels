@@ -1,0 +1,260 @@
+{
+  "firma": "04b08546a47c",
+  "duracion": 11.73,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Dejó que una IA contestara sus correos para ganar tiempo.",
+      "clave": "correos",
+      "inicio": 0.03,
+      "fin": 3.82
+    },
+    {
+      "n": 2,
+      "texto": "Al mes, su jefe le dijo que nunca había escrito tan bien.",
+      "clave": "bien",
+      "inicio": 3.85,
+      "fin": 8.183
+    },
+    {
+      "n": 3,
+      "texto": "Hasta que vio uno enviado a las tres de la madrugada.",
+      "clave": "madrugada",
+      "inicio": 8.218,
+      "fin": 10.93
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Dejó",
+      "inicio": 0.03,
+      "fin": 0.45,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 0.45,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 0.72,
+      "fin": 1,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "IA",
+      "inicio": 1,
+      "fin": 1.15,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "contestara",
+      "inicio": 1.19,
+      "fin": 1.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 1.84,
+      "fin": 2.02,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "correos",
+      "inicio": 2.02,
+      "fin": 2.38,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "para",
+      "inicio": 2.48,
+      "fin": 2.76,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ganar",
+      "inicio": 2.76,
+      "fin": 3.13,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 3.13,
+      "fin": 3.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Al",
+      "inicio": 3.85,
+      "fin": 4.02,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mes,",
+      "inicio": 4.02,
+      "fin": 4.54,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 4.54,
+      "fin": 4.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "jefe",
+      "inicio": 4.71,
+      "fin": 5.05,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "le",
+      "inicio": 5.05,
+      "fin": 5.22,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "dijo",
+      "inicio": 5.22,
+      "fin": 5.54,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 5.61,
+      "fin": 5.81,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 5.81,
+      "fin": 6.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "había",
+      "inicio": 6.3,
+      "fin": 6.74,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "escrito",
+      "inicio": 6.74,
+      "fin": 7.19,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tan",
+      "inicio": 7.19,
+      "fin": 7.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "bien.",
+      "inicio": 8.045,
+      "fin": 8.183,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 8.218,
+      "fin": 8.356,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 8.39,
+      "fin": 8.53,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "vio",
+      "inicio": 8.53,
+      "fin": 8.72,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "uno",
+      "inicio": 8.72,
+      "fin": 8.89,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "enviado",
+      "inicio": 8.95,
+      "fin": 9.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 9.38,
+      "fin": 9.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 9.44,
+      "fin": 9.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.64,
+      "fin": 9.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 9.84,
+      "fin": 9.97,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 9.99,
+      "fin": 10.09,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "madrugada.",
+      "inicio": 10.1,
+      "fin": 10.93,
+      "frase": 3,
+      "clave": true
+    }
+  ]
+}

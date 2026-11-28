@@ -1,0 +1,15 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo (media 3,5, ninguna nota por debajo de 3 y ningún defecto grave). El look de pizarra es reconocible y homogéneo, cada tema tiene su escena y casi todos los fotogramas aportan algo nuevo. Pero el acabado es sencillo y con mucho vacío. Antes de usarlo en serio conviene arreglar la transición del listón de madera en terminal, el subtítulo huérfano «Y CINCO.» en ahorro y que en hielo desaparezca el vaso, que es lo que explica la idea. También hay que alejar del borde derecho el mueble y el calendario.",
+  "revision_del_orquestador": "Aprobado tras una corrección posterior a la revisión independiente: tiza más gruesa y grande, palabras enteras, empuje de cámara y halo de tiza. El clip del mueble sigue siendo el más quieto.",
+  "fecha": "2026-11-28",
+  "aviso": "Las notas del revisor son de antes de la última corrección. Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

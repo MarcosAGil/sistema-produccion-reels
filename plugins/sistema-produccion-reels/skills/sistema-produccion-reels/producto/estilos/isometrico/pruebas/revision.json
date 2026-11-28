@@ -1,0 +1,84 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. La estética es coherente y se entiende el tema de cada clip, con movimiento real entre fotogramas. Pero el acabado queda un escalón por debajo de la referencia: trazo grueso, encuadres demasiado llenos con objetos cortados por los bordes (ahorro, hielo, terminal), etiquetas que se pisan con el dibujo y fotogramas con la píldora del subtítulo vacía. Ninguno es grave por sí solo, pero conviene corregirlos antes de darlo por cerrado.",
+  "revision_del_orquestador": "Aprobado tras una corrección mía posterior a esta revisión: ahora llena la pantalla, la línea se ve y el movimiento medio sube de 5-7 a 17-20.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "3.5-5.8",
+      "que": "Las torres de monedas se salen por los bordes izquierdo y derecho del encuadre, y los números de mes (9, 10, 11...) quedan girados, medio tapados por las pilas y no se leen. Habría que reducir la rejilla de pilas un 15-20 % para que quepa entera con margen y poner los números planos, delante de cada pila, o quitarlos.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4.5",
+      "que": "La nota «1 mes ≈ 30 €» se monta encima de la pila naranja. Bajarla por debajo de la sombra de las pilas o moverla a un lado con su línea de guía.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1-2",
+      "que": "La etiqueta «1 día» aparece cortada y medio transparente en el borde izquierdo, y el calendario al pasar hoja deja un fantasma que cruza con una línea diagonal; además el calendario parece clavado en un hueco de la mesa. Poner la etiqueta dentro del encuadre y opaca, y apoyar el calendario sobre la mesa sin la muesca.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2",
+      "que": "El plano de «0 €» son solo discos grises planos cortados por los bordes: es el fotograma más pobre y no se reconoce como monedas. Dar grosor de canto a los discos (como la moneda dorada) y encajarlos dentro del encuadre.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0.8 y 4.4",
+      "que": "En las transiciones del subtítulo se ve una píldora gris vacía o con el texto casi invisible («Cuando [bloque gris] tú un», y un bloque gris sin palabra antes de «torcido.»). El resaltado debe aparecer con la palabra ya escrita, sin fotogramas de caja vacía.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0.3",
+      "que": "Mismo problema: tras «Un» aparece un bloque gris claro vacío en el subtítulo. Corregir igual que en mueble.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "1.5",
+      "que": "La etiqueta «6 / 7 piezas» queda cruzada por su propia línea de guía y pegada a la balda verde; la habitación además se corta por el borde derecho. Separar la etiqueta y arrancar la línea desde su extremo; reducir la habitación para que quepa con margen.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "5-6",
+      "que": "La etiqueta «peso» se pisa con el contorno del vaso y la flecha; «empuje» va en azul muy pálido y la flecha azul toca el borde izquierdo. Además el cubo se ve casi todo sumergido, con poca parte fuera, lo que no casa a simple vista con la idea de que flota. Mover «peso» fuera del vaso, oscurecer «empuje» y dejar más margen lateral.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1.5-3",
+      "que": "La peana de la cubitera se corta por ambos lados y en el primer momento la cubitera está vacía y blanca, sin agua: no se reconoce qué es hasta que se llena. Encajar la peana dentro del encuadre y mostrar el agua desde el primer fotograma del plano.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0.5-2.5",
+      "que": "El portátil se sale por el borde derecho (la pantalla y «frase» quedan pegadas al borde, en la columna que tapa Instagram) y la mesa se corta por la izquierda. Alejar la cámara o desplazar el portátil a la izquierda para dejar al menos 180 px libres a la derecha.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "",
+      "que": "El trazo es bastante más grueso y los objetos más grandes que en la referencia isométrica, que respira con línea fina y mucho blanco; aquí los encuadres van llenos y varios elementos tocan los bordes. Afinar el trazo un 30-40 % y reducir la escala general para recuperar aire.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 2,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

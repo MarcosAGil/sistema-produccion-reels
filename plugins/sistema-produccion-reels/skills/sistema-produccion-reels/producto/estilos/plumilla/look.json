@@ -1,0 +1,33 @@
+{
+  "id": "plumilla",
+  "nombre": "Plumilla",
+  "frase": "Tinta a plumilla que tiembla, sombreado cruzado y lápiz de color sobre papel crema: cálido y artesano.",
+  "para": [
+    "mecanismos y procesos",
+    "objetos de casa y de todos los días",
+    "personas y lo que hacen",
+    "pantallas y software contados con calma",
+    "cifras y comparaciones",
+    "historias pequeñas de un día cualquiera"
+  ],
+  "no_para": [
+    "historias que inquietan (para eso, oscuro)",
+    "deporte o acción muy rápida",
+    "producto real que tiene que verse fotográfico"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "plumilla",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa adaptada",
+    "url": "https://github.com/cth9191/animate",
+    "licencia": "MIT (código de la fuente); el resto, Ailendra Labs",
+    "codigo_de_terceros": "funciones de dibujo de kit/core.js de animate (wobble, ink, paint, hatch, pencil, stipple, grain), adaptadas en motor/src/tinta.js; licencia MIT en LICENCIA-animate.txt",
+    "inspiracion": "estilo crosshatch de animate (número 2 de su lámina docs/styles.png)"
+  }
+}

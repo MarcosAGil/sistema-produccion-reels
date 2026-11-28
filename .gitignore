@@ -1,0 +1,16 @@
+# Lo de cada sistema (lo instala instalar.mjs en cada máquina)
+node_modules/
+
+# Lo de cada creador: nunca va al repositorio
+.env*
+preferencias.md
+maquina.md
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/proyectos/*
+!plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/proyectos/.gitkeep
+plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/salida/*
+!plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/salida/.gitkeep
+
+# Borradores de los ejemplos (se rehacen con render.mjs --borrador)
+**/ejemplo/*/revisar/*.mp4
+
+.DS_Store

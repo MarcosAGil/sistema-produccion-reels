@@ -1,0 +1,121 @@
+{
+  "subtitulos": {
+    "modo": "pizarra",
+    "y0": 1240,
+    "y1": 1420,
+    "x0": 130,
+    "x1": 930,
+    "tam": 76,
+    "nota": "base de las líneas en y 1308 y 1408; tiza blanca de 9,5 px, la palabra clave en amarilla y subrayada; cada palabra entera en 0,1 s; bloques de 5 palabras como mucho (unas 18 letras), sin huérfanas de menos de 9. Con la cámara movida: pantalla = 960 + (y_mundo - y_cámara) × zoom",
+    "tiza_px": 9.5,
+    "palabra_entera_s": 0.1,
+    "anticipo_s": 0.05,
+    "max_palabras": 5,
+    "letras_objetivo": 18,
+    "huerfano_min_letras": 9
+  },
+  "zona_util": {
+    "x0": 70,
+    "x1": 1010,
+    "y0": 290,
+    "y1": 1190
+  },
+  "minimos": {
+    "texto_px": 44,
+    "rotulo_px": 54,
+    "cifra_px": 220,
+    "titulo_px": 100,
+    "tiza_px": 5,
+    "cosa_principal_pct": 45,
+    "subtitulo_tam": 76
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "letra_s": 0.055,
+    "dibujar_objeto_s": [
+      0.8,
+      1.4
+    ],
+    "borra_s": 0.8,
+    "panel_s": 0.6,
+    "empezar_tras_borra_s": 0.45,
+    "polvo_por_s": 12,
+    "camara": {
+      "funcion": "empuja",
+      "zoom_inicio": [
+        0.8,
+        0.9
+      ],
+      "zoom_fin": [
+        1.1,
+        1.25
+      ],
+      "desliza_px": [
+        160,
+        380
+      ],
+      "ancla_y_pantalla": [
+        1170,
+        1185
+      ],
+      "frena_al_final": false
+    },
+    "halo_alfa": 0.1,
+    "movimiento_medio_puerta_min": 12
+  },
+  "paleta": {
+    "pizarra": "#20392f",
+    "pizarra_oscuro": "#152820",
+    "blanca": "#f2efe4",
+    "amarilla": "#f6d86b",
+    "rosa": "#f2a1b4",
+    "azul": "#8ccbee",
+    "naranja": "#f4a15c",
+    "madera": "#8a5a34",
+    "pared": "#dcd3bf"
+  },
+  "trazo": {
+    "grosor_por_defecto_px": 10,
+    "grosor_letra": "0,085 × tamaño (mínimo 5 px)",
+    "vetas": 4,
+    "rayado_sep_px": [
+      12,
+      18
+    ],
+    "temblor_px": [
+      1,
+      2.4
+    ]
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "dibujo o rótulo dentro de la franja de los subtítulos (y 1240 a 1420)",
+    "más de dos tizas de color en el mismo plano",
+    "el acento (amarilla) en más de una cosa del plano, o en flechas y adornos",
+    "degradados, brillos o sombras en la tiza",
+    "letra de fuente tipográfica en lugar de la letra de tiza",
+    "cosas que aparecen de golpe o con fundido en vez de escribirse",
+    "una cifra inventada",
+    "la pizarra vacía más de 0,5 s",
+    "pizarra sucia de verdad: restos 2 en todos los planos o fantasmas que se leen",
+    "la cámara inclinada o girada",
+    "un plano después de 'borra' que empieza a escribir antes de 0,45 s",
+    "una palabra del subtítulo a medias en un fotograma",
+    "un bloque de subtítulo huérfano de menos de 9 letras",
+    "la cámara frenada y la pizarra quieta más de 1,5 s",
+    "una luz de tiza (halo) tan fuerte que tapa lo escrito"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "una sola tiza escribiendo en cada momento",
+    "contorno blanco y el color solo en el relleno rayado",
+    "una palabra o una cosa en amarilla por plano",
+    "se borra la pizarra cuando cambia la idea",
+    "un detalle de profesor por plano (subrayado, círculo, tachón, flecha)",
+    "lo que se cuenta se reconoce sin subtítulo",
+    "la cámara empuja hasta el corte y algo se sombrea o cae (halo, polvo) todo el plano"
+  ]
+}

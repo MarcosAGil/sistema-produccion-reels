@@ -1,0 +1,130 @@
+{
+  "subtitulos": {
+    "modo": "diorama",
+    "y0": 370,
+    "y1": 490,
+    "linea_base": 430,
+    "tam": 96,
+    "una_palabra": true
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 520,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45,
+    "bloque_ancho_pct": 75
+  },
+  "camara": {
+    "fov": [
+      28,
+      36
+    ],
+    "fov_normal": 32,
+    "angulo_grados": [
+      15,
+      45
+    ],
+    "elevacion_grados": [
+      12,
+      40
+    ],
+    "llena_ancho": [
+      0.8,
+      0.9
+    ],
+    "pulso": 1,
+    "encuadre_zona": {
+      "x0": 80,
+      "x1": 920,
+      "y0": 560,
+      "y1": 1400
+    },
+    "primer_fotograma": "el bloque entero (encuadre(B))"
+  },
+  "luz": {
+    "cielos": [
+      "dia",
+      "tarde",
+      "nublado"
+    ],
+    "sol": 3.1,
+    "sol_dir": [
+      -0.45,
+      0.8,
+      0.55
+    ],
+    "exposicion": 1.0,
+    "bloom": 0.12,
+    "ao": 1,
+    "vineta": 0.22,
+    "grano": 0.014
+  },
+  "paleta": {
+    "acento_azul": "#2F7CF6",
+    "acento_rojo": "#E5483B",
+    "acento_verde": "#2FAE66",
+    "acento_amarillo": "#FFC83D",
+    "tinta": "#16181D",
+    "clave_subtitulo": "#FFD23F"
+  },
+  "medidas": {
+    "unidad": "metro",
+    "persona_alto": 1.72,
+    "bloque_tipico": [
+      10,
+      7,
+      2.6
+    ]
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "algo_nuevo_por_frase": 1
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "algo importante debajo de la franja de los subtítulos (y 370-490)",
+    "el bloque cortado por los bordes en el plano general",
+    "un fondo liso sin cielo ni nubes",
+    "cosas que flotan o se hunden en la superficie del bloque",
+    "un objeto grande de un color plano sin material",
+    "la cámara quieta del todo más de 1,5 s",
+    "planos de texto sueltos que la oclusión dibuja como rayas (marcar userData.sinAO)",
+    "una marca o un logo real",
+    "el primer fotograma sin el bloque entero (un primer plano suelto)",
+    "lo más alto de detrás (tejado, pantalla, árboles) dentro de la franja de los subtítulos en un plano cerrado",
+    "un sitio cerrado sin luz (negro debajo de una losa)",
+    "una pose que contradice la frase (celebrar lo que sale mal)",
+    "una fuerza o flecha fuera del sitio donde actúa"
+  ],
+  "objetivos": [
+    "el corte del bloque se ve en casi todos los fotogramas",
+    "lo que importa llena media pantalla cuando la voz lo nombra",
+    "algo conocido al lado para la escala (una persona, una puerta, un coche)",
+    "un solo color de dibujo por vídeo (azul, por defecto) para lo que no se ve",
+    "dos vídeos de temas distintos con bloques distintos (no siempre césped)",
+    "densidad: una o dos personas haciendo algo y tres o cuatro cosas del sitio",
+    "lo abstracto llevado a un sitio (sótano, sala de máquinas, hucha)"
+  ],
+  "escala_como_dato": {
+    "cuando": "solo el objeto que es el dato (moneda, pantalla, billete)",
+    "moneda_radio_m": [
+      0.3,
+      0.6
+    ],
+    "pantalla": "tipo 'valla' (4,2 x 2,4 m) o escala 3 a 6",
+    "persona_alto": 1.72
+  },
+  "agua": {
+    "claridad_con_algo_dentro": [
+      0.7,
+      0.9
+    ],
+    "hielo_fuera_del_agua": 0.1
+  }
+}

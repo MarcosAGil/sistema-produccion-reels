@@ -1,0 +1,78 @@
+{
+  "subtitulos": {
+    "modo": "plumilla",
+    "y0": 318,
+    "y1": 482,
+    "letra_px": 76, "letra_min_px": 56 
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 510,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 160,
+    "cosa_principal_pct": 45,
+    "linea_tinta_px": 3.5,
+    "cosa_principal_px": 470,
+    "cosa_principal_de": "la zona útil (940 px de alto), no la pantalla entera"
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "dibujos_por_segundo": 24,
+    "hervor_por_segundo": 12
+  },
+  "paleta": {
+    "tinta": "#3a2417",
+    "papel": "#f4ecd9",
+    "crema": "#efe5cf",
+    "madera": "#d6a466",
+    "amarillo": "#f0c55a",
+    "verde": "#5f9c5c",
+    "rojo": "#d4382c",
+    "cielo": "#9cc4d6",
+    "rosa": "#d98b8b",
+    "terracota": "#d97757",
+    "marino": "#0c0d1c",
+    "pervinca": "#c8d0f0",
+    "cian": "#52d6c4"
+  },
+  "luz": "siempre de arriba a la izquierda; sombras rayadas abajo a la derecha",
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "un relleno plano sin trama ni lápiz (salvo el papel)",
+    "una línea quieta (sin hervor) o de regla",
+    "negro puro o blanco puro en vez de tinta y papel",
+    "luz que viene de la derecha o sombras que caen a la izquierda",
+    "letras que no son Lora, Instrument Serif o JetBrains Mono",
+    "tira del subtítulo vacía, gris o más ancha que lo dicho",
+    "una transición que parte objetos o los repite",
+    "algo que flota dibujado hundido",
+    "algo que entra desde fuera pasando por el subtítulo o por encima de y 270",
+    "un contador que no dice el número que se oye",
+    "una persona en la misma pose más de 2 s"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada plano tiene al menos un sólido con trama cruzada en su lado de sombra",
+    "algo se dibuja o se mueve al menos cada 1,5 s",
+    "dos o tres colores vivos por plano además de la tinta y el papel",
+    "la persona cambia de pose o de gesto en las palabras fuertes",
+    "lo transparente con sus capas (detrás, dentro, delante)"
+  ],
+  "maximos": {
+    "persona_entera_px": 880,
+    "caida_px": 280
+  },
+  "camara": {
+    "zum_max": 1.18,
+    "y_min_dibujo_con_zum": 600,
+    "formula": "pantalla = (540 + (x - camX) * z, 960 + (y - camY) * z)"
+  },
+  "version": "1.1.0"
+}

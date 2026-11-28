@@ -1,0 +1,72 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. Se reconoce la misma estética 3D suave en los cuatro clips, cada tema tiene su escena y casi siempre hay movimiento. El acabado es irregular: el personaje del mueble se ve de maniquí con fallos de malla, la balanza del hielo queda vacía y de plantilla, y en ahorro las monedas tapan la cifra, que además no cuadra con el subtítulo. El contraste del subtítulo sobre fondos claros es débil. No hay ningún defecto grave y la media es de 3,67, pero conviene arreglar los defectos de nivel medio antes de dar el look por bueno para producción.",
+  "revision_del_orquestador": "Aprobado. 3D limpio y legible. Pendiente de pulir: la persona se ve de maniquí y la escena de la balanza queda pobre.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "4-5",
+      "que": "Las monedas que caen pasan por delante de la cifra roja (308 €) y tapan parte de los dígitos. El número tiene que ir siempre por delante de las monedas (orden de dibujado o profundidad) o subir unos 150 px para que la torre no lo alcance.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3-5",
+      "que": "El subtítulo «son trescientos sesenta» sale mientras el contador marca 99 y luego 308. Decir 365 y ver otra cifra confunde. Hay que sincronizar el contador para que llegue a 365 justo cuando suena «trescientos sesenta y cinco» o sacar el subtítulo cuando la cifra ya esté parada.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-2",
+      "que": "El personaje se ve de maniquí. Los brazos de madera tienen las articulaciones a la vista, por la cadera cuelga un trozo de pantalón negro suelto y la cara se ve deformada en el perfil (gafas y boca como pegadas). El destornillador flota en el aire sin tocar la estantería. Hay que arreglar la malla de la cadera y el perfil de la cara, poner las manos sobre el mueble y ajustar el plano para que la pierna no se corte por el borde izquierdo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-1",
+      "que": "El subtítulo cae encima del cuerpo del personaje (camiseta y pantalón negro). Se lee, pero compite con la figura. Habría que encuadrar al personaje más arriba o dejar una zona más limpia detrás del texto.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0-2",
+      "que": "El subtítulo blanco sobre fondo casi blanco y vaso de cristal («¿Por qué flota», «el hielo?») tiene muy poco contraste. Hace falta un contorno o una sombra más fuerte, u oscurecer un poco el fondo de esta primera escena.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2-6",
+      "que": "La escena de la balanza es pobre: dos cubos sobre un fondo salmón liso, sin suelo ni decorado, se ve de plantilla. Las etiquetas «agua» y «hielo» son pequeñas para un móvil. Hace falta una mesa o superficie, algo de ambiente y etiquetas un 50 % más grandes. Además los dos cubos parecen del mismo tamaño, cuando la frase dice que el agua «se hincha»: el cubo de hielo debería crecer de forma visible.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0-1",
+      "que": "Subtítulo blanco sobre fondo beige claro («Un euro al día», «no parece nada»): poco contraste. Hay que reforzar la sombra o el contorno del texto.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3",
+      "que": "En el plano del teclado el monitor queda cortado arriba sin intención clara, con un negro que ocupa la parte superior. Hay que encuadrar con el monitor fuera del todo o con él entero.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4-6",
+      "que": "Los engranajes de detrás de la tarjeta asoman cortados, y a la derecha flotan unas sombras sueltas en el suelo, sin un objeto que las proyecte. Hay que quitar las sombras huérfanas y dejar que los engranajes se vean claramente o esconderlos del todo.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

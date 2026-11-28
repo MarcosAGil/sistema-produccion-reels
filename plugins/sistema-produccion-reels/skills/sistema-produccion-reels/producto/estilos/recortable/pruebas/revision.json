@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. El look está bien resuelto y es reconocible: acabado de papel cuidado, cercano al nivel de la referencia, cuatro escenas distintas y con movimiento real (pilas que crecen, balanza que se inclina, cambio de escena en terminal). Lo más flojo es el subtítulo: tiras con mucho hueco vacío, fundidos que lo dejan ilegible mientras se dice la palabra y un tamaño algo pequeño, más algunos elementos metidos en la columna derecha de Instagram. Son arreglos de plantilla, no del look, y conviene corregirlos antes de usarlo en producción.",
+  "revision_del_orquestador": "Aprobado. Papel de colores en capas con acabado alto. Subtítulos en corrección aparte.",
+  "defectos_pendientes": [
+    {
+      "clip": "todos",
+      "segundo": "en cada cambio de palabra",
+      "que": "La tira de papel del subtítulo sale con un ancho fijo mucho mayor que el texto (por ejemplo «Un», «no», «En», «y» en una tira casi vacía). Parece que falta texto o que está a medio cargar. Ajustar el ancho de la tira al texto de cada momento, con un margen fijo, o ir escribiendo el texto completo de la frase en gris y resaltar la palabra que se dice.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "último segundo de cada frase (ahorro 5.5, hielo 5.8, mueble 4.5)",
+      "que": "El subtítulo se desvanece y durante varios fotogramas queda casi invisible («cinco.», «y pesa menos.», «Aunque te haya quedado»), cuando la voz todavía lo está diciendo. Retrasar el fundido de salida hasta que acabe la palabra y acortarlo a 4 o 6 fotogramas.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "Composición muy cargada arriba: de y 1200 a y 1440 solo hay suelo vacío con el subtítulo pequeño en medio. Subir el subtítulo hasta pegarlo a la escena o bajar la escena unos 150 px y aumentar el tamaño del subtítulo (ahora queda pequeño para leerse en el móvil).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3.5 y 5.0",
+      "que": "Las etiquetas de la balanza aparecen recortadas o vacías durante la entrada (una sale solo como «a», y el rótulo superior aparece en blanco antes de que salga «pesa menos»). Hacer que la etiqueta entre ya con su texto completo, no que el texto se revele después del papel.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3 a 6",
+      "que": "La maceta de la derecha queda cortada por el borde del encuadre y en la columna derecha que tapa Instagram. Moverla hacia dentro o quitarla.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3 a 5.8",
+      "que": "El brazo levantado del personaje y la lámpara quedan en la columna derecha que tapan los botones de Instagram. Desplazar el personaje unos 80 px a la izquierda.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 5.7",
+      "que": "El personaje y la ventana están pegados al borde derecho, dentro de la zona de botones de Instagram. Centrar más la composición: mueble y personaje juntos hacia el centro.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 4",
+      "que": "El personaje apenas se mueve en todo el clip (misma pose en los seis fotogramas) y el mueble es lo único que cambia. Añadir algo de acción al personaje (sujetar una pieza, mirar el mueble, encogerse de hombros al torcerse).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "1.5 a 3.5",
+      "que": "El brazo de rayas rojas que pulsa la tecla entra desde la nada y parece un churro o un caramelo, no un brazo. Darle manga y color de piel coherentes con las personas del look o que entre desde el borde de cuadro.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4.5 a 5.9",
+      "que": "La tarjeta superior izquierda sube por encima de y 270, en la zona que tapa la cabecera de Instagram. Bajar el grupo de tarjetas y engranajes unos 60 px.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

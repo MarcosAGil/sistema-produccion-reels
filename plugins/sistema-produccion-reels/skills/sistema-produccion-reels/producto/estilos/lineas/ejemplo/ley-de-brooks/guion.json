@@ -1,0 +1,23 @@
+{
+  "titulo": "La ley de Brooks",
+  "idioma": "es",
+  "estilo": "lineas",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "¿Por qué meter más gente en un proyecto que va tarde lo retrasa todavía más?", "clave": "tarde", "hook": true },
+    { "texto": "Porque cada persona nueva no suma trabajo: suma conversaciones.", "clave": "conversaciones", "hook": true },
+    { "texto": "Entre dos personas hay una conversación. Entre tres, tres. Entre cinco, diez.", "clave": "diez" },
+    { "texto": "Con diez personas, ya son 45.", "dicho": "Con diez personas, ya son cuarenta y cinco.", "clave": "45" },
+    { "texto": "El equipo crece de uno en uno, pero las conversaciones se disparan.", "clave": "disparan" },
+    { "texto": "Y el que llega tiene que aprender: alguien deja de avanzar para enseñarle.", "clave": "enseñarle" },
+    { "texto": "Es la ley de Brooks: la escribió en 1975 un jefe de proyecto de IBM.", "dicho": "Es la ley de Brooks: la escribió en mil novecientos setenta y cinco un jefe de proyecto de i be eme.", "clave": "Brooks" },
+    { "texto": "Por eso en Amazon un equipo tiene que poder comer con dos pizzas.", "clave": "pizzas" },
+    { "texto": "Más manos no acaban antes el proyecto: equipos pequeños, sí.", "clave": "pequeños" },
+    { "texto": "Envíaselo a ese amigo que lo arregla todo contratando a más gente.", "clave": "contratando" }
+  ]
+}

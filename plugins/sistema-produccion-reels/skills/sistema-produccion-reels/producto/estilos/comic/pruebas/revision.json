@@ -1,0 +1,54 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. El look es coherente y está bien acabado, y cada tema tiene su propio decorado (cocina con bote, mesa con vaso y balanza, salón con estantería, escritorio nocturno con terminal). Los subtítulos se leen bien y caen por encima de y 1440. Hay movimiento real en todas las filas. Quedan dos defectos medios que conviene corregir antes de dar el estilo por cerrado: el congelador de hielo no se reconoce como congelador y tiene un plano casi vacío, y el check y el círculo finales de terminal están en la columna derecha que tapa Instagram. El resto son detalles leves.",
+  "revision_del_orquestador": "Aprobado. De los mejores: decorado propio por tema, caras y movimiento.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "2,5 a 4,0",
+      "que": "El interior del congelador no se lee como congelador: parece una despensa con tarros y cajas, y solo los carámbanos del techo lo delatan. En 3,6 s el plano queda casi vacío, gris y con los recipientes cortados por los dos bordes. Habría que añadir señales claras de congelador (puerta abierta con el marco y la goma, escarcha en las paredes, cubitera o bolsas de congelados, vaho frío) y encuadrar los recipientes completos para que se vea cómo el agua se hincha.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4,5 a 5,9",
+      "que": "El círculo naranja y el check verde del final quedan pegados al borde derecho, en la columna que tapan los botones de Instagram, y el círculo llega a cortarse. Hay que moverlos hacia el centro de la pantalla del monitor (x < 900).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3,8 a 5,9",
+      "que": "La foto enmarcada con la cara del personaje relajado que aparece arriba a la izquierda no se entiende (¿es una foto en la pared? ¿una webcam?). Para transmitir que el programa trabaja solo, mejor un bocadillo de pensamiento o la cara real del personaje recostado, no un retrato flotante.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3,5",
+      "que": "El barrido con desenfoque es tan fuerte que el fotograma entero es una mancha durante el subtítulo «El programa hace». Vale como transición, pero conviene acortarlo para que el subtítulo no aparezca sobre una imagen ilegible.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1,5 a 5,8",
+      "que": "El personaje desaparece tras la segunda frase y el resto del clip es solo el bote. No es un error, pero el cierre con «¡CLINC!» y 365 € ganaría con el personaje reaccionando al lado del bote lleno.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0 a 1,0",
+      "que": "La cabeza del personaje en primer plano queda cortada por el borde izquierdo y tiene una expresión algo rígida; desplazarla 60 a 80 px hacia dentro.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

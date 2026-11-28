@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo, con una media de 3,5. Los cuatro clips se reconocen como la misma estética: bloque cortado flotando sobre nubes, luz suave y cielo que cambia según el tema. Cada tema tiene su propio decorado: hucha y monedas, lago nevado con bloque de hielo, salón con estantería torcida y terminal con servidores en el sótano. Hay movimiento continuo de cámara y de elementos. Los subtítulos se leen bien y caen dentro de la zona segura. Lo que más resta son los rótulos: «peso» cortado por el borde en hielo, «365 €» que choca con la hucha en ahorro y «empuje» en la columna derecha. Además, en hielo y mueble la cámara se acerca tanto al final que el bloque se sale de cuadro. El acabado es correcto pero no llega al de la referencia. Hay que arreglar los defectos medios antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. Bloques distintos por tema. Pendiente: las cosas quedan pequeñas dentro del bloque y hay etiquetas en el borde.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "4,5 a 6",
+      "que": "La etiqueta roja «peso» queda cortada por el borde izquierdo (empieza en x=0) y lleva al lado una flecha oscura apuntando a la izquierda que no significa nada. Hay que meter la etiqueta al menos 60 px hacia dentro, pegada a la flecha roja del peso, y quitar la flecha oscura.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3,5 a 5,8",
+      "que": "La cifra de bulto «365 €» choca con la hucha: el morro y la pata del cerdito tapan el «3» y la cifra parece metida dentro del cerdo. Hay que subir la cifra por encima de la hucha o ponerla en el hueco libre de la derecha (sobre las baldosas, entre la hucha y la maceta), sin que se toquen.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "5 a 6",
+      "que": "La etiqueta «empuje» y su flecha azul caen en la columna derecha que tapa Instagram (x por encima de 950 aprox.). En el segundo 5 la flecha de empuje solo se ve como un cono azul suelto bajo el bloque. Hay que poner flecha y rótulo de empuje justo debajo del bloque de hielo, centrados, con el rótulo a la izquierda de x 900.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "5 a 5,8",
+      "que": "Al final, el acercamiento de cámara corta la habitación por los dos lados (pared, suelo y losa se salen de cuadro) y se pierde la lectura de diorama cortado. Hay que frenar el acercamiento antes, para que quede un margen de cielo a ambos lados del bloque.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4 a 6",
+      "que": "Igual que en mueble: la cámara se acerca tanto que el bloque se sale por los dos laterales y deja de verse como pieza flotante. Hay que reducir el acercamiento final o centrar mejor el bloque.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1 a 6",
+      "que": "El hielo se lee como un cubo de cristal: la cara de arriba queda a ras del agua y casi no asoma por encima. Para que se entienda «flota» sin leer, una parte (en torno a una décima) debería sobresalir del agua, con un tono más blanco y escarchado que el del agua.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 2",
+      "que": "En los primeros segundos las piezas sueltas del suelo (tablas y caja abierta) se leen mal, como manchas blancas. Hay que darles un color de madera o de cartón claro para que se entienda que es un mueble en piezas.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El acabado queda por debajo de la referencia de la piscina: personas tipo maniquí sin rostro trabajado, superficies limpias y poco detalle en los cortes del terreno. No impide publicar, pero para subir nota habría que dar más textura y detalle a los cortes (piedras, raíces) y personas algo más trabajadas.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

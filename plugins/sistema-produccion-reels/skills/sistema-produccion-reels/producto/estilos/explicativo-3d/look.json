@@ -1,0 +1,34 @@
+{
+  "id": "explicativo-3d",
+  "nombre": "Explicativo 3D",
+  "frase": "3D de dibujos con personas de hoy y objetos a su tamaño real, luz de sol con sombra y datos dentro del mundo.",
+  "para": [
+    "mecanismos y física de todos los días",
+    "cifras y comparaciones de tamaño",
+    "procesos paso a paso",
+    "programas y pantallas",
+    "objetos por dentro",
+    "personas que hacen algo"
+  ],
+  "no_para": [
+    "historias que inquietan o tristes",
+    "temas abstractos sin ninguna cosa que enseñar",
+    "vídeos que piden un aspecto plano o de papel"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "explicativo-3d",
+  "version": "2.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "vídeos de «¿y si...?» en 3D de dibujos"
+  }
+}

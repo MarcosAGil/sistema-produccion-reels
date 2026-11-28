@@ -1,0 +1,35 @@
+{
+  "id": "caramelo",
+  "nombre": "Caramelo",
+  "frase": "Render 3D pastel de estudio: ciclorama rosa lila sin esquinas, luz de caja grande y blanda, todo de gominola, plástico brillante, goma y cromo, palabras y cifras hinchadas como globos, cosas que caen y botan, y poca profundidad de campo.",
+  "para": [
+    "datos y cifras dichos con gracia (la cifra cae y bota)",
+    "objetos de todos los días y productos de consumo",
+    "procesos y pasos (un camino de peanas, flechas de churro)",
+    "personas sencillas que hacen algo (muñecos de goma)",
+    "apps, pantallas y software amable",
+    "algo por dentro (despiece de capas)"
+  ],
+  "no_para": [
+    "historias que inquietan, tristes o de luto",
+    "temas que piden seriedad técnica o médica estricta",
+    "sitios reales, mapas y paisajes (el estudio no es un sitio)",
+    "caras expresivas o un personaje concreto con parecido"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "caramelo",
+  "version": "1.3.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "referencia: estilo «3D render» de mg-styles-15 (prompts/04-3d-render.md y su demo), leído como tipo de imagen",
+    "url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "licencia": "Ailendra Labs; partes adaptadas con licencia MIT",
+    "codigo_de_terceros": "Adaptado de mg-styles-15 (MIT, LICENCIA-mg-styles-15.txt): la deformación de gominola (aplastar como barril y doblar la punta, en motor/src/formas.js, hacerGelatina) y los números del acabado (viñeta ciruela, grano, golpe de cámara del 3,5 % en 6 fotogramas, empuje final). La demo original es un render de Blender: el motor three.js, el ciclorama, el campo, lo hinchado, las personas y todo lo demás es propio.",
+    "inspiracion": "el render de producto pastel de estudio con materiales de golosina y campos de clones (tipo de imagen, no una obra)"
+  }
+}

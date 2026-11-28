@@ -1,0 +1,34 @@
+{
+  "id": "acuarela",
+  "nombre": "Acuarela",
+  "frase": "Página de cuaderno de campo que se pinta sola: manchas translúcidas sobre papel de algodón cálido, lápiz fino debajo y notas a pluma al lado.",
+  "para": [
+    "mecanismos y procesos explicados con calma",
+    "objetos de casa y productos",
+    "personas y hábitos",
+    "cifras y comparaciones sencillas",
+    "lugares, rutas y naturaleza",
+    "pantallas e interfaz contadas como un apunte"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "ritmo frenético o de impacto",
+    "producto de lujo con acabado fotográfico",
+    "código o datos muy densos"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "acuarela",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "lemo-opuscar",
+    "url": "",
+    "licencia": "Ailendra Labs (escrito desde cero; la fuente, de licencia mixta o no clara, solo como inspiración visual)",
+    "codigo_de_terceros": "no",
+    "inspiracion": "estilo «watercolor» de lemo-opuscar (_lab/fuentes/lemo-opuscar/repo/styles/watercolor/STYLE.md y su póster): papel de algodón, pinceladas translúcidas con cerdas y pincel seco, manchas que se extienden, notas con guía de pluma, cuaderno de campo naturalista. No se ha copiado código ni recursos."
+  }
+}

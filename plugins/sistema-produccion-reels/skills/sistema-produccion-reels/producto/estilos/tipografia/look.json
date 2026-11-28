@@ -1,0 +1,35 @@
+{
+  "id": "tipografia",
+  "nombre": "Tipografía",
+  "frase": "La letra es la imagen: papel claro, tinta negra y un solo color de señal por vídeo; palabras y cifras enormes y condensadas que entran de golpe, se parten y hacen de estructura sobre una rejilla suiza de seis columnas, con barras, filetes y pictogramas mínimos para lo que no es letra.",
+  "para": [
+    "cifras y datos de un negocio (la cifra llena la pantalla)",
+    "ideas, principios y reglas que se dicen en pocas palabras",
+    "procesos y pasos numerados",
+    "comparaciones y antes y después",
+    "apps, webs y software (la interfaz es letra y barras)",
+    "personas y hábitos contados con pictogramas",
+    "objetos de todos los días y productos, en pictograma"
+  ],
+  "no_para": [
+    "historias que inquietan o que piden atmósfera (el look es frío y exacto)",
+    "realismo de producto, caras reconocibles o fotografía",
+    "lo que solo se entiende viendo un sitio o un paisaje"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "tipografia",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "lemo-opuscar",
+    "url": "_lab/fuentes/lemo-opuscar/repo/styles/swiss-motion/STYLE.md",
+    "licencia": "Ailendra Labs (la fuente, de licencia mixta o no clara, solo se ha mirado)",
+    "codigo_de_terceros": "no",
+    "inspiracion": "Estilo tipográfico internacional en movimiento (swiss-motion de lemo-opuscar, solo leído: papel, tinta, un color de señal, rejilla modular, curva exacta sin rebote, entradas por recorte, borrado con cuchilla); tipografía cinética de cartel (letra condensada que entra de golpe, cifra que llena la pantalla); tipografía arquitectónica (la palabra hace de dintel, de carga colgada, de soporte). Todo escrito desde cero, sin código ni recursos de las fuentes."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. El look está muy bien resuelto y es reconocible en los cuatro clips, con movimiento real y escenas distintas. Lo que lo baja: en ahorro las monedas tapan la cifra del contador y hay una transición turbia con un rectángulo claro; en hielo el cubito rojo no se reconoce como hielo ni el bloque negro como agua; en terminal la mano y la escena de engranajes cuestan de leer. Ningún defecto es bloqueante, pero conviene arreglar los tres de gravedad media antes de dar el look por cerrado. Notas: acabado 4, mismo look 5, tema 3, variedad 4, legibilidad 3, movimiento 4 (media 3,83).",
+  "revision_del_orquestador": "Aprobado. Teatro de siluetas con mucha personalidad. Pendiente: el hielo en rojo no se reconoce como hielo.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "3.3 a 4.5",
+      "que": "Las monedas que caen pasan por delante de la placa del contador y tapan las cifras (se lee «7? €», «4? €», «35? €»): el dato clave no se lee hasta el final. Hacer que las monedas caigan por detrás de la placa, o mover la placa por encima de la trayectoria o a un lado de la hucha.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1.9 a 2.3",
+      "que": "El cambio de escena mano a hucha es un fundido turbio: toda la imagen pierde contraste y queda marrón apagada durante medio segundo, y en un fotograma de la hoja aparece un rectángulo claro en la mitad inferior izquierda (capa de luz que no cubre todo el cuadro). Usar un corte limpio o un apagón de foco a negro uniforme y revisar que la capa de pantalla ocupe el ancho completo durante la transición.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "1 a 6",
+      "que": "El cubito de hielo es un cuadrado rojo con rayitas: parece una baldosa o una brasa, no hielo. En la balanza el agua es un bloque negro rayado que tampoco se reconoce como agua. Dar al hielo un tinte claro, translúcido o azulado con brillo de arista, y representar el agua como un vaso o jarra con nivel de líquido en el otro platillo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 3",
+      "que": "La mano que pulsa Enter se lee como un ratón pinchado en un palo: el brazo diagonal rayado es enorme y sale del cuadro por abajo, y la mano no tiene dedos reconocibles. Usar la pieza mano() del kit con dedo índice extendido, más pequeña y entrando desde el lateral.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5 a 5.9",
+      "que": "La escena de engranajes y cinta con cajas es genérica (fábrica) y no dice «programa». Añadir algo que conecte con la terminal: la pantalla pequeña al fondo, líneas de código saliendo, o una barra de progreso en la cinta.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 5.8",
+      "que": "El pecho rojo del personaje atrae la mirada sin motivo (el acento rojo debería estar en lo que se explica, el mueble torcido). Pasar el rojo al cajón o pata torcida en el remate «torcido».",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El tercio inferior (por debajo de y 1440) es casi siempre suelo marrón oscuro vacío y la acción se concentra arriba; correcto para Instagram pero deja la composición algo pesada abajo. Subir ligeramente la línea de suelo o dar textura/luz al suelo.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

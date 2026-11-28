@@ -1,0 +1,236 @@
+[
+  {
+    "text": "¿Tu",
+    "start": 0.06,
+    "end": 0.22,
+    "id": "w0"
+  },
+  {
+    "text": "tienda",
+    "start": 0.22,
+    "end": 0.55,
+    "id": "w1"
+  },
+  {
+    "text": "online",
+    "start": 0.55,
+    "end": 0.83,
+    "id": "w2"
+  },
+  {
+    "text": "tarda",
+    "start": 0.9,
+    "end": 1.16,
+    "id": "w3"
+  },
+  {
+    "text": "más",
+    "start": 1.16,
+    "end": 1.39,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 1.39,
+    "end": 1.49,
+    "id": "w5"
+  },
+  {
+    "text": "3",
+    "start": 1.5,
+    "end": 1.59,
+    "id": "w6"
+  },
+  {
+    "text": "segundos",
+    "start": 1.71,
+    "end": 2.13,
+    "id": "w7"
+  },
+  {
+    "text": "en",
+    "start": 2.13,
+    "end": 2.24,
+    "id": "w8"
+  },
+  {
+    "text": "cargar?",
+    "start": 2.24,
+    "end": 2.81,
+    "id": "w9"
+  },
+  {
+    "text": "En",
+    "start": 2.88,
+    "end": 3.01,
+    "id": "w10"
+  },
+  {
+    "text": "el",
+    "start": 3.03,
+    "end": 3.22,
+    "id": "w11"
+  },
+  {
+    "text": "móvil",
+    "start": 3.22,
+    "end": 3.82,
+    "id": "w12"
+  },
+  {
+    "text": "se",
+    "start": 3.82,
+    "end": 4.02,
+    "id": "w13"
+  },
+  {
+    "text": "va",
+    "start": 4.02,
+    "end": 4.22,
+    "id": "w14"
+  },
+  {
+    "text": "el",
+    "start": 4.22,
+    "end": 4.41,
+    "id": "w15"
+  },
+  {
+    "text": "53%",
+    "start": 4.53,
+    "end": 5.13,
+    "id": "w16"
+  },
+  {
+    "text": "de",
+    "start": 5.13,
+    "end": 5.32,
+    "id": "w17"
+  },
+  {
+    "text": "las",
+    "start": 5.33,
+    "end": 5.63,
+    "id": "w18"
+  },
+  {
+    "text": "visitas.",
+    "start": 5.63,
+    "end": 6.73,
+    "id": "w19"
+  },
+  {
+    "text": "Paso",
+    "start": 6.82,
+    "end": 7.16,
+    "id": "w20"
+  },
+  {
+    "text": "1.",
+    "start": 7.16,
+    "end": 7.82,
+    "id": "w21"
+  },
+  {
+    "text": "Pasa",
+    "start": 7.82,
+    "end": 8.18,
+    "id": "w22"
+  },
+  {
+    "text": "tus",
+    "start": 8.18,
+    "end": 8.33,
+    "id": "w23"
+  },
+  {
+    "text": "fotos",
+    "start": 8.45,
+    "end": 8.9,
+    "id": "w24"
+  },
+  {
+    "text": "a",
+    "start": 8.9,
+    "end": 8.99,
+    "id": "w25"
+  },
+  {
+    "text": "WebP.",
+    "start": 8.99,
+    "end": 9.59,
+    "id": "w26"
+  },
+  {
+    "text": "Pesan",
+    "start": 9.72,
+    "end": 10.18,
+    "id": "w27"
+  },
+  {
+    "text": "entre",
+    "start": 10.18,
+    "end": 10.7,
+    "id": "w28"
+  },
+  {
+    "text": "un",
+    "start": 10.71,
+    "end": 10.92,
+    "id": "w29"
+  },
+  {
+    "text": "25",
+    "start": 10.92,
+    "end": 11.56,
+    "id": "w30"
+  },
+  {
+    "text": "y",
+    "start": 11.56,
+    "end": 11.66,
+    "id": "w31"
+  },
+  {
+    "text": "un",
+    "start": 11.66,
+    "end": 11.87,
+    "id": "w32"
+  },
+  {
+    "text": "34%",
+    "start": 11.87,
+    "end": 12.52,
+    "id": "w33"
+  },
+  {
+    "text": "menos,",
+    "start": 13.05,
+    "end": 13.44,
+    "id": "w34"
+  },
+  {
+    "text": "con",
+    "start": 13.44,
+    "end": 13.6,
+    "id": "w35"
+  },
+  {
+    "text": "la",
+    "start": 13.6,
+    "end": 13.63,
+    "id": "w36"
+  },
+  {
+    "text": "misma",
+    "start": 13.78,
+    "end": 14.07,
+    "id": "w37"
+  },
+  {
+    "text": "calidad.",
+    "start": 14.07,
+    "end": 14.72,
+    "id": "w38"
+  }
+]

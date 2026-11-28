@@ -1,0 +1,8 @@
+{
+  "tipo": "escena",
+  "plantilla": "motor/plantilla/web",
+  "quitar": [
+    "words.js",
+    "warp.js"
+  ]
+}

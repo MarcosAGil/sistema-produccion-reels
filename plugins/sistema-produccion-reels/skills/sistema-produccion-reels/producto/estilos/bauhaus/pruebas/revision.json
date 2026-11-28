@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. La estética Bauhaus está bien resuelta y es idéntica en los cuatro clips, con buen acabado de textura y movimiento suficiente entre fotogramas. Lo que más resta es el subtítulo: la palabra que entra se descuelga y se le cortan los descendentes («conaelarse», «más», «pulsas»), un fallo repetido del sistema que hay que arreglar antes de producir más. Hielo y ahorro se apoyan demasiado en formas abstractas (hielo rojo, rejillas de puntos) y algunos elementos invaden los bordes o la zona inferior de Instagram. Con esos ajustes subiría a un 4 claro en legibilidad y en comprensión del tema.",
+  "revision_del_orquestador": "Aprobado. Formas y primarios muy coherentes. Subtítulos en corrección aparte (descendentes cortados).",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "2.5",
+      "que": "La palabra que entra en el subtítulo sale más baja que la línea y con la parte inferior cortada por la caja: «congelarse» se lee «conaelarse» (la g pierde el rabo). Hacer que la palabra entre ya alineada a la línea base o ampliar la máscara de la ranura hacia abajo para que quepan los descendentes (g, p, q, j, y).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2.5",
+      "que": "Mismo fallo de subtítulo: «más» entra descolgada y cortada por abajo junto a «te gusta». Misma corrección: máscara con margen para descendentes y palabra alineada a la línea base mientras entra.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "2.3",
+      "que": "En la hoja, «y pulsas» aparece desplazada hacia abajo y la p cortada («oulsas»). Corregir igual que en los otros clips.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0.5-5.5",
+      "que": "El cubito de hielo es rojo y la red cristalina también es de cuadrados rojos, mientras el agua es azul: el rojo choca con la idea de hielo y hace que el vaso con un cuadrado rojo flotando no se reconozca a la primera como hielo en agua. Dar al hielo un color frío distinto del agua (blanco o azul claro con brillo) o marcarlo claramente como cubo translúcido; reservar el rojo para el acento.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.5-3.5",
+      "que": "La franja azul inferior ocupa aprox. y 1445 a 1625, dentro de la zona que tapa la interfaz de Instagram, y la flecha negra de los fotogramas 5.2 queda en la columna derecha (x 970 a 1030). Subir la base del vaso para que termine por encima de y 1440 y acercar la flecha al centro (x < 900).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2.5",
+      "que": "Fotograma de transición poco legible: rejilla de puntos amarillos cortada por los dos bordes laterales, un rectángulo rojo vacío sin significado y una barra negra más un bloque negro pegado al borde derecho por debajo de y 1440. Durante el paso de calendario a puntos, mantener los puntos dentro de los márgenes y que el bloque rojo ya muestre la cifra (o no aparezca) en vez de un rectángulo en blanco.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3.5-5.5",
+      "que": "El cuarto de círculo negro junto a la etiqueta «365 €» no se entiende (parece una pieza suelta). Quitarlo o convertirlo en algo con significado (hucha, moneda).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.5-5.7",
+      "que": "La estantería torcida y el bloque azul de libros tocan y se cortan por el borde izquierdo (x aprox. 15 a 40), y el bloque azul llega a y 1445. Reducir la escala de la estantería un 10 a 15 % y centrarla para que respire dentro de los márgenes.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble y terminal",
+      "segundo": "último fotograma",
+      "que": "Al final la caja del subtítulo queda vacía, solo con la barra negra y un resto rojo de la palabra anterior. Ocultar la caja completa cuando no hay palabra o mantener la última palabra hasta el corte.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro, hielo",
+      "segundo": "general",
+      "que": "Tema del ahorro e hielo dependen bastante del subtítulo: sin leerlo, la rejilla de puntos y la red de cuadrados son abstractas. Añadir un objeto ancla reconocible (hucha o calendario visible junto a los puntos; un iceberg o vaso persistente junto a la red molecular).",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

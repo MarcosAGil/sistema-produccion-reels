@@ -1,0 +1,60 @@
+{
+  "subtitulos": {
+    "modo": "lowpoly",
+    "y0": 1242,
+    "y1": 1347,
+    "letra_px": 66, "letra_min_px": 58 
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 300,
+    "y1": 1230
+  },
+  "minimos": {
+    "texto_px": 42,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45
+  },
+  "resolucion": {
+    "dibujo": [
+      360,
+      640
+    ],
+    "ampliacion": 3,
+    "texto_hud_tam_min": 2,
+    "cifra_hud_tam_min": 7
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (HUD: y < 90, y > 480 o x > 316 desde y 350, en píxeles pequeños)",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "letra suave o con antialias dentro de la imagen (rompe el píxel gordo)",
+    "geometría redonda de muchas caras (más de 12 lados) en algo que importa",
+    "una geometría tuya con mate() que sale negra o sin sombra pintada (pásala por oscurece())",
+    "plano totalmente quieto (la cámara siempre deriva)",
+    "lo que nombra la voz tapado por el subtítulo (y 1242 a 1347)",
+    "una sombra() vista a través de algo transparente (cuña oscura)",
+    "algo frío (hielo, agua, cristal) que sale beis o marrón con luz cálida",
+    "un plano que salta a otro mundo a mitad de una idea",
+    "un cambio que dice la voz (crece, se hincha, se tuerce) que no se ve"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada plano con un color vivo de acento sobre fondo de tierra o cielo",
+    "lo lejano se funde en la niebla",
+    "un rótulo de HUD como mucho por idea, en la palabra que lo dice",
+    "el objeto del tema se ve desde el primer fotograma",
+    "una o dos cosas del tema en el fondo y una luz que sale de algo"
+  ],
+  "encuadre": {
+    "centro_y": 0.4,
+    "alto": 0.42,
+    "ancho": 0.8,
+    "nota": "encuadra() de camara.js usa estos valores: la cosa principal centrada en y 770 del vídeo, entre y 300 y 1230"
+  }
+}

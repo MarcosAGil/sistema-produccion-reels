@@ -1,0 +1,36 @@
+{
+  "subtitulos": { "modo": "estudio", "centro": 1318, "y0": 1228, "y1": 1408, "tam": 78, "ancho": 820 },
+  "zona_util": { "x0": 60, "x1": 940, "y0": 300, "y1": 1220 },
+  "zonas": {
+    "titular": { "y0": 300, "y1": 620 },
+    "etiquetas": { "x0": 60, "x1": 940, "y0": 300, "y1": 1220 },
+    "centro_de_la_camara_y": 800
+  },
+  "minimos": { "texto_px": 44, "cifra_px": 140, "titular_px": 84, "etiqueta_px": 46, "nota_px": 27, "cosa_principal_pct": 45 },
+  "paletas": ["grafito", "noche", "brasa", "musgo", "hueso"],
+  "color": { "acento": "#F08A5D", "rojo_solo_para_lo_que_esta_mal": "#ff4d3d", "tinta": "#f3f1ed", "gris": "#9aa0a8" },
+  "luz": { "principal": "arriba a la izquierda, con sombra blanda", "contraluces": 2, "bloom": 0.22, "vineta": 0.32 },
+  "camara": { "fov": [24, 34], "fov_normal": 30, "temblor": false, "golpe_permitido": "empujon() en un choque o un encaje" },
+  "escala": { "unidad": "10 cm", "maniqui": 17.5, "movil": 1.5, "mesa": 7.5 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "algo_nuevo_por_frase": 1, "palabra_quieta_min_s": 0.5 },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "algo dibujado en la franja de los subtítulos (y 1228 a 1408)",
+    "algo importante cortado por el borde",
+    "un fondo plano, una pared con esquinas o un sitio realista detrás",
+    "una pieza sin material (un color plano sin brillo, sin sombra ni contraluz)",
+    "más de un rojo por plano o el rojo para algo que no está mal",
+    "una etiqueta sin tarjeta oscura sobre una pieza clara",
+    "la cámara que tiembla o deriva sola",
+    "un plano quieto del todo más de 1,5 s",
+    "una mancha blanca de brillo en el suelo detrás del objeto"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla o más",
+    "cada frase hace algo con un objeto: se abre, gira, crece, se mueve, se corta, se monta",
+    "lo que la voz nombra llega en su palabra y se queda medio segundo quieto",
+    "el acento en una o dos cosas por plano: lo que hay que mirar",
+    "en un vídeo de varios planos, al menos dos clases de pieza distintas (objeto, maniquí, cifra hecha objeto, pantalla, camino)",
+    "el último plano acaba como empieza el primero (bucle)"
+  ]
+}

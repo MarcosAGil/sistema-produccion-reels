@@ -1,0 +1,31 @@
+{
+  "subtitulos": { "modo": "propio", "archivo": "subtitulos.mjs", "y": 1360, "y0": 1300, "y1": 1420, "tam_px": 62, "caja": "sin caja: blanco con sombra violeta y halo oscuro; la clave en amarillo #ffc93b" },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 330, "y1": 1290, "heroe_y": [380, 480], "cosa_principal": { "centro_y": [820, 1050], "alto_px": [520, 900] } },
+  "minimos": { "texto_px": 44, "pildora_px": 40, "heroe_px": 56, "cifra_px": 140, "cosa_principal_pct": 45, "persona_alto_px": 420 },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "corte_antes_s": 0.22, "llega_s": 0.34, "salta_s": 0.35, "serie_paso_s": 0.29, "latido": { "escala": 1.035, "sube_s": 0.12, "vuelve_s": 0.45 } },
+  "paleta": {
+    "fondo": ["#140c3f", "#0c0830", "#26103f"], "neblina": "#3a1f86", "noche": "#1c1653",
+    "vivos": { "verde": "#3cf2a0", "naranja": "#ff7a5c", "rosa": "#ff3d6e", "violeta": "#8d7dff", "amarillo": "#ffc93b", "azul": "#2f8cff", "cian": "#2fc6c9" },
+    "vivos_por_fotograma_max": 4
+  },
+  "luz": { "direccion": "desde la derecha y arriba", "noche_opacidad": 0.78, "noche_desplazamiento_pct": 11, "halo_blur_pct_tam": 40, "grano": 0.035, "vineta": 0.45 },
+  "camara": { "deriva_zoom": [0.96, 1.1], "siempre_se_mueve": true, "paralaje_capas": [0.1, 0.15, 0.35, 0.45, 0.7, 1] },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee o con algo importante debajo",
+    "algo importante cortado por el borde",
+    "un contorno negro o una sombra negra (la sombra del look es violeta #1c1653)",
+    "un fondo liso sin estrellas ni neblina",
+    "un color apagado o gris fuera de la paleta",
+    "una cosa sin lado de noche (se ve recortada y pegada)",
+    "dos etiquetas héroe en el mismo vídeo",
+    "una píldora encima de la cosa que nombra"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla y tiene un halo detrás",
+    "cada cosa llega con rebote, una a una, nunca todas de golpe",
+    "una sola luz en todo el plano (desde la derecha)",
+    "cada píldora al lado de lo que nombra, saltando en su palabra",
+    "dos planos seguidos en sitios distintos (espacio, horizonte, interior, dentro de una pantalla)"
+  ]
+}

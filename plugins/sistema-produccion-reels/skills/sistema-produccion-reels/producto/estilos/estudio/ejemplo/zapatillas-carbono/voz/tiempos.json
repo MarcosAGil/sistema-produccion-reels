@@ -1,0 +1,1065 @@
+{
+  "firma": "0e6d678df2bd",
+  "duracion": 47.3,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Por qué hay zapatillas prohibidas en las maratones?",
+      "clave": "zapatillas",
+      "inicio": 0.04,
+      "fin": 2.46
+    },
+    {
+      "n": 2,
+      "texto": "Por fuera parecen normales, pero dentro esconden esto.",
+      "clave": "dentro",
+      "inicio": 2.5,
+      "fin": 6.66
+    },
+    {
+      "n": 3,
+      "texto": "Una placa de fibra de carbono, metida entre dos capas de espuma.",
+      "clave": "carbono",
+      "inicio": 6.7,
+      "fin": 10.74
+    },
+    {
+      "n": 4,
+      "texto": "La espuma se aplasta al pisar y devuelve casi el doble de energía que la de otras zapatillas de maratón.",
+      "clave": "doble",
+      "inicio": 10.78,
+      "fin": 16.7
+    },
+    {
+      "n": 5,
+      "texto": "Y la placa no hace de muelle: es una palanca rígida bajo el pie.",
+      "clave": "palanca",
+      "inicio": 16.82,
+      "fin": 20.94
+    },
+    {
+      "n": 6,
+      "texto": "En un laboratorio, dieciocho corredores gastaron con ellas de media un 4% menos de energía.",
+      "clave": "4%",
+      "inicio": 20.98,
+      "fin": 27.12
+    },
+    {
+      "n": 7,
+      "texto": "Con un prototipo así, Kipchoge bajó por primera vez de las dos horas en una maratón.",
+      "clave": "horas",
+      "inicio": 27.16,
+      "fin": 32.48
+    },
+    {
+      "n": 8,
+      "texto": "Por eso hoy la suela no puede pasar de 40 milímetros, ni llevar más de una placa.",
+      "clave": "40",
+      "inicio": 32.52,
+      "fin": 37.36
+    },
+    {
+      "n": 9,
+      "texto": "No las prohíben por el carbono: lo que tiene límite es cuánto te levantan del suelo.",
+      "clave": "suelo",
+      "inicio": 37.4,
+      "fin": 42.24
+    },
+    {
+      "n": 10,
+      "texto": "Envíaselo a ese amigo que se ha comprado unas de carbono para correr los domingos.",
+      "clave": "domingos",
+      "inicio": 42.28,
+      "fin": 46.5
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.04,
+      "fin": 0.19,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.27,
+      "fin": 0.45,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 0.45,
+      "fin": 0.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "zapatillas",
+      "inicio": 0.6,
+      "fin": 1.05,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "prohibidas",
+      "inicio": 1.17,
+      "fin": 1.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 1.6,
+      "fin": 1.69,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 1.69,
+      "fin": 1.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "maratones?",
+      "inicio": 1.88,
+      "fin": 2.46,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Por",
+      "inicio": 2.5,
+      "fin": 2.65,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "fuera",
+      "inicio": 2.73,
+      "fin": 3.1,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "parecen",
+      "inicio": 3.15,
+      "fin": 3.67,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "normales,",
+      "inicio": 3.67,
+      "fin": 4.52,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "pero",
+      "inicio": 4.52,
+      "fin": 4.83,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "dentro",
+      "inicio": 4.83,
+      "fin": 5.02,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "esconden",
+      "inicio": 5.47,
+      "fin": 6.04,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "esto.",
+      "inicio": 6.04,
+      "fin": 6.66,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Una",
+      "inicio": 6.7,
+      "fin": 6.86,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "placa",
+      "inicio": 6.93,
+      "fin": 7.16,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 7.24,
+      "fin": 7.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "fibra",
+      "inicio": 7.36,
+      "fin": 7.71,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 7.71,
+      "fin": 7.85,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "carbono,",
+      "inicio": 7.85,
+      "fin": 8.49,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "metida",
+      "inicio": 8.49,
+      "fin": 8.91,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.91,
+      "fin": 9.22,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.22,
+      "fin": 9.67,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "capas",
+      "inicio": 9.67,
+      "fin": 9.81,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 9.91,
+      "fin": 9.97,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "espuma.",
+      "inicio": 9.97,
+      "fin": 10.74,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "La",
+      "inicio": 10.78,
+      "fin": 10.91,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "espuma",
+      "inicio": 10.91,
+      "fin": 11.38,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 11.43,
+      "fin": 11.58,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "aplasta",
+      "inicio": 11.58,
+      "fin": 12.17,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 12.17,
+      "fin": 12.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pisar",
+      "inicio": 12.33,
+      "fin": 12.8,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 12.8,
+      "fin": 12.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 12.88,
+      "fin": 13.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 13.32,
+      "fin": 13.75,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 13.75,
+      "fin": 13.85,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "doble",
+      "inicio": 13.85,
+      "fin": 14.19,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 14.2,
+      "fin": 14.34,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "energía",
+      "inicio": 14.34,
+      "fin": 14.94,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 14.94,
+      "fin": 15.02,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 15.09,
+      "fin": 15.22,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 15.22,
+      "fin": 15.29,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "otras",
+      "inicio": 15.54,
+      "fin": 15.61,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "zapatillas",
+      "inicio": 15.61,
+      "fin": 16.17,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 16.24,
+      "fin": 16.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "maratón.",
+      "inicio": 16.28,
+      "fin": 16.7,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.82,
+      "fin": 16.884,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 16.884,
+      "fin": 16.98,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "placa",
+      "inicio": 17.05,
+      "fin": 17.28,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 17.37,
+      "fin": 17.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "hace",
+      "inicio": 17.52,
+      "fin": 17.82,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.82,
+      "fin": 17.97,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "muelle:",
+      "inicio": 17.97,
+      "fin": 18.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 18.56,
+      "fin": 18.7,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 18.7,
+      "fin": 18.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "palanca",
+      "inicio": 18.92,
+      "fin": 19.34,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "rígida",
+      "inicio": 19.52,
+      "fin": 19.93,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "bajo",
+      "inicio": 20.03,
+      "fin": 20.26,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 20.26,
+      "fin": 20.41,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pie.",
+      "inicio": 20.41,
+      "fin": 20.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "En",
+      "inicio": 20.98,
+      "fin": 21.09,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 21.09,
+      "fin": 21.23,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "laboratorio,",
+      "inicio": 21.23,
+      "fin": 22.22,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 22.23,
+      "fin": 22.69,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "corredores",
+      "inicio": 22.69,
+      "fin": 23.45,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "gastaron",
+      "inicio": 23.45,
+      "fin": 24.05,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 24.05,
+      "fin": 24.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ellas",
+      "inicio": 24.28,
+      "fin": 24.65,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 24.72,
+      "fin": 24.81,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "media",
+      "inicio": 24.81,
+      "fin": 25.19,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 25.19,
+      "fin": 25.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "4%",
+      "inicio": 25.32,
+      "fin": 25.64,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "menos",
+      "inicio": 25.75,
+      "fin": 26.02,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 26.02,
+      "fin": 26.15,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "energía.",
+      "inicio": 26.19,
+      "fin": 27.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Con",
+      "inicio": 27.16,
+      "fin": 27.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 27.39,
+      "fin": 27.47,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "prototipo",
+      "inicio": 27.47,
+      "fin": 28.1,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "así,",
+      "inicio": 28.1,
+      "fin": 28.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Kipchoge",
+      "inicio": 28.52,
+      "fin": 29.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "bajó",
+      "inicio": 29.08,
+      "fin": 29.43,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 29.43,
+      "fin": 29.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "primera",
+      "inicio": 29.64,
+      "fin": 30.13,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.13,
+      "fin": 30.26,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.37,
+      "fin": 30.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 30.48,
+      "fin": 30.69,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.69,
+      "fin": 30.83,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "horas",
+      "inicio": 30.9,
+      "fin": 31.25,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 31.25,
+      "fin": 31.38,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 31.39,
+      "fin": 31.59,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "maratón.",
+      "inicio": 31.59,
+      "fin": 32.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Por",
+      "inicio": 32.52,
+      "fin": 32.67,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.67,
+      "fin": 32.86,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 32.86,
+      "fin": 32.98,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 33.06,
+      "fin": 33.18,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "suela",
+      "inicio": 33.18,
+      "fin": 33.5,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 33.5,
+      "fin": 33.54,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "puede",
+      "inicio": 33.65,
+      "fin": 33.95,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "pasar",
+      "inicio": 33.95,
+      "fin": 34.27,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 34.27,
+      "fin": 34.39,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "40",
+      "inicio": 34.39,
+      "fin": 34.78,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "milímetros,",
+      "inicio": 34.78,
+      "fin": 35.63,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 35.73,
+      "fin": 35.77,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "llevar",
+      "inicio": 35.76,
+      "fin": 36.15,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 36.15,
+      "fin": 36.41,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 36.41,
+      "fin": 36.53,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 36.53,
+      "fin": 36.73,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "placa.",
+      "inicio": 36.73,
+      "fin": 37.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "No",
+      "inicio": 37.4,
+      "fin": 37.49,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 37.49,
+      "fin": 37.65,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "prohíben",
+      "inicio": 37.69,
+      "fin": 38.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 38.24,
+      "fin": 38.42,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 38.53,
+      "fin": 38.57,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "carbono:",
+      "inicio": 38.56,
+      "fin": 39.13,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.13,
+      "fin": 39.25,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 39.25,
+      "fin": 39.44,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 39.45,
+      "fin": 39.73,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "límite",
+      "inicio": 39.76,
+      "fin": 40.21,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 40.21,
+      "fin": 40.37,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 40.37,
+      "fin": 40.79,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 40.79,
+      "fin": 40.92,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "levantan",
+      "inicio": 40.92,
+      "fin": 41.43,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "del",
+      "inicio": 41.43,
+      "fin": 41.62,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 41.62,
+      "fin": 42.24,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 42.28,
+      "fin": 42.74,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 42.83,
+      "fin": 42.87,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 42.87,
+      "fin": 43.01,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 43.06,
+      "fin": 43.29,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 43.4,
+      "fin": 43.52,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 43.52,
+      "fin": 43.64,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "ha",
+      "inicio": 43.64,
+      "fin": 43.76,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "comprado",
+      "inicio": 43.76,
+      "fin": 44.23,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "unas",
+      "inicio": 44.23,
+      "fin": 44.47,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 44.47,
+      "fin": 44.59,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "carbono",
+      "inicio": 44.59,
+      "fin": 44.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 44.8,
+      "fin": 45.25,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "correr",
+      "inicio": 45.25,
+      "fin": 45.59,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 45.59,
+      "fin": 45.71,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "domingos.",
+      "inicio": 45.78,
+      "fin": 46.5,
+      "frase": 10,
+      "clave": true
+    }
+  ]
+}

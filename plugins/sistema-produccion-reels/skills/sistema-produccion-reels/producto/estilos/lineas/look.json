@@ -1,0 +1,32 @@
+{
+  "id": "lineas",
+  "nombre": "Líneas",
+  "frase": "Trazo fino color hueso y puntos blancos sobre negro, con un solo acento: las cosas se dibujan mientras la voz las dice.",
+  "para": [
+    "ideas y mecanismos",
+    "procesos paso a paso",
+    "cifras que crecen o se comparan",
+    "personas que hacen algo",
+    "objetos de todos los días y pantallas",
+    "software e interfaz"
+  ],
+  "no_para": [
+    "enseñar el aspecto real de un producto (color, textura, marca)",
+    "historias que necesitan caras y emoción",
+    "lugares reales concretos"
+  ],
+  "motor": "lienzo",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "lineas",
+  "version": "2.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "dibujo técnico de línea fina sobre negro; ejemplo ley-de-brooks"
+  }
+}

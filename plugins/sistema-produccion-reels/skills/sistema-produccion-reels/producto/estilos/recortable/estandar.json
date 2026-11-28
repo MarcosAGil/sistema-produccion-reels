@@ -1,0 +1,25 @@
+{
+  "subtitulos": { "modo": "recortable", "y0": 1285, "y1": 1420, "letra_px": 70, "letra_min_px": 56 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 300, "y1": 1270 },
+  "minimos": { "texto_px": 44, "cifra_px": 160, "cosa_principal_pct": 45, "persona_alto_px": 520, "detalles_de_vida": 3, "estampados_por_cuadro": 1 },
+  "ritmo": { "pasos_por_segundo": 12, "quietud_max_s": 1.5, "plano_min_s": 1.2, "aparece_s": 0.25, "transicion_s": { "rasgado": 0.5, "ventana": 0.6, "deslizar": 0.45 } },
+  "paleta": { "tinta": "#2a1d18", "papel": "#fbf6ea", "crema": "#f3ead6", "blanco": "#efe5cf", "protagonista": "#ec7a4f" },
+  "papel": { "rasgado": 1.6, "temblor": 0.9, "sombra": { "desenfoque": 12, "x": 3, "y": 7, "color": "rgba(35,20,10,0.30)" } },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "texto suelto sobre el dibujo, sin su papel (etiqueta, nota, bocadillo o letras recortadas)",
+    "un relleno sin recorta(): color plano sin borde rasgado, grano ni sombra",
+    "una cosa flotando sobre papel en blanco sin pared ni suelo",
+    "naranja usado de adorno (es solo del protagonista)",
+    "algo importante cortado por el borde o tapado por la tira del subtítulo",
+    "algo que se desvanece con globalAlpha en vez de saltar o irse",
+    "la cámara quieta todo el plano"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada plano con su propio color de pared, distinto del anterior",
+    "un personaje o una cosa con cara que reacciona en la palabra que toca",
+    "tres detalles de vida de fondo por cuadro",
+    "al menos un estampado por cuadro"
+  ]
+}

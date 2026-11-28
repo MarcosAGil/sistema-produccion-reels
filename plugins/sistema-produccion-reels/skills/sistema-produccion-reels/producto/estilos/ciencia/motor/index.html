@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ciencia</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #s { position: absolute; left: 0; top: 0; display: block; }
+  #grano { position: absolute; inset: 0; mix-blend-mode: overlay; opacity: 0.05; pointer-events: none; background-repeat: repeat; }
+  #hud { position: fixed; left: 1090px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+</head>
+<body>
+<div id="stage"><svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="grano"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

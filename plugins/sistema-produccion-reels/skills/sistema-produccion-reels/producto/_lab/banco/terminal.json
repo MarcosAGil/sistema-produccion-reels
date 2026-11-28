@@ -1,0 +1,16 @@
+{
+  "titulo": "Una frase en el terminal",
+  "idioma": "es",
+  "tipo_de_tema": "herramienta de software",
+  "frases": [
+    {
+      "texto": "Escribes una frase en el terminal y pulsas intro.",
+      "clave": "terminal",
+      "hook": true
+    },
+    {
+      "texto": "El programa hace el resto.",
+      "clave": "resto"
+    }
+  ]
+}

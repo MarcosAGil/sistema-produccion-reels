@@ -1,0 +1,74 @@
+{
+  "subtitulos": {
+    "modo": "cuaderno",
+    "y0": 1220,
+    "y1": 1420,
+    "x0": 120,
+    "x1": 920,
+    "tam": 76,
+    "nota": "cifras de pantalla: con la cámara movida, pantalla = 960 + (y_página - y_cámara) × zoom"
+  },
+  "zona_util": {
+    "x0": 80,
+    "x1": 940,
+    "y0": 290,
+    "y1": 1200
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 180,
+    "cosa_principal_pct": 55,
+    "tinta_px": 3,
+    "rotulo_px": 52
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "hervor_por_s": 12,
+    "dibujar_objeto_s": [
+      0.8,
+      1.4
+    ],
+    "pasa_pagina_s": 0.55,
+    "desliza_s": 0.45,
+    "gancho_dibujar_s": [
+      0.5,
+      0.6
+    ],
+    "gancho_accion_desde_s": 1.0
+  },
+  "paleta": {
+    "papel": "#f2ead8",
+    "tinta": "#2a2420",
+    "grafito": "#6f6a63",
+    "acento": "#d97757",
+    "resaltador": "#f7d64a",
+    "rojo": "#e0483a",
+    "verde": "#4f9d5d"
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "dibujo o rótulo dentro de la franja de los subtítulos (y 1220 a 1440)",
+    "más de una cosa en terracota de tipos distintos en el mismo plano",
+    "degradados de sombra o sombras planas (la sombra es trama o mancha)",
+    "letra de fuente tipográfica en lugar de la letra de trazos",
+    "cosas que aparecen de golpe sin dibujarse (salvo una reacción)",
+    "la página tapada de borde a borde",
+    "una cifra inventada",
+    "una transición con hueco o barra oscura entre páginas",
+    "lo que da sentido a la escena desaparece antes de acabar la idea",
+    "la segunda mitad de un plano quieta más de 1,5 s (solo hervor)",
+    "una cosa con color propio (agua, hielo, moneda) pintada de terracota"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "un solo lápiz dibujando en cada momento",
+    "una palabra resaltada por plano",
+    "se pasa la página cuando cambia la idea",
+    "la vida del margen se mueve en grafito",
+    "uno o dos detalles de cuaderno por plano (nota, flecha a mano, tachón)",
+    "lo que se monta, se llena o se rompe se reconoce sin subtítulo"
+  ]
+}

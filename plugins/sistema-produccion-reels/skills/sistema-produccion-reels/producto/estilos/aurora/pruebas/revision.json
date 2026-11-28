@@ -1,0 +1,72 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado, aunque por poco en algunos detalles. Los cuatro clips comparten la estética con claridad, el tema se reconoce a la primera, cada uno tiene su escena y hay movimiento real entre fotogramas. Los subtítulos quedan dentro de la zona segura (en torno a y 400) y el contenido no baja de y 1440. No hay defectos graves. Lo más flojo es el hielo en su segunda mitad: rectángulos fantasma detrás del cubo y un agua en forma de losa con bordes duros que se ve menos acabada que los demás clips. Siguen pendientes pastillas de texto demasiado pequeñas en ahorro, huecos o palabras sueltas en el subtítulo y algún icono sin sentido claro en mueble. Conviene pulirlo antes de dar el look por plantilla definitiva.",
+  "revision_del_orquestador": "Aprobado. Cristal y luz con acabado alto. Pendiente: subtítulo fino.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "4.0-4.5",
+      "que": "Detrás del cubo aparecen dos o tres rectángulos de contorno fino, desplazados entre sí, que parecen un fallo de render o un fantasma de capas. Si quieren indicar el volumen desplazado o el peso, hay que quitarlos o cambiarlos por algo legible (flechas hacia abajo, una sombra en el agua). Tal como están, ensucian el plano principal.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3.0-6.0",
+      "que": "El agua es un rectángulo con bordes laterales rectos y duros (deja una franja vacía a izquierda y derecha) y la mitad inferior está vacía. Parece una caja de cristal sin vaso. Hay que llevar el agua hasta los bordes o meterla en el vaso del principio, y añadir algo en la zona baja (burbujas o un degradado) por encima de y 1440.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.0",
+      "que": "Dentro de la gota hay una rayita suelta que parece la aguja de un reloj y no se entiende. Habría que quitarla o convertirla en un termómetro o en un copo que marque la congelación.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2.0",
+      "que": "Fotograma de transición entre la moneda y el anillo: el anillo está vacío, con una mancha borrosa en el centro y el subtítulo «En» casi transparente. Se lee como un hueco. Hay que acortar el fundido o hacer que la cifra arranque en 0 € nada más aparecer el anillo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1.0 y 5.5",
+      "que": "Las pastillas «al día» y «1 € x 365 días» quedan diminutas bajo la moneda y el anillo, y no se leen en el móvil. Habría que subirlas al menos al doble de tamaño.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "1.0",
+      "que": "Hay un fotograma sin subtítulo mientras se monta la estantería. Conviene mantener el último bloque de texto en pantalla hasta que entre el siguiente.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2.5-5.5",
+      "que": "El icono de corazón flota junto a la cabeza sin relación clara con nada, y lo que la persona sostiene (un palo luminoso en L) no se reconoce como herramienta. Habría que dibujar una llave Allen o un destornillador reconocible y poner el corazón como bocadillo que salga de la persona.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "varios",
+      "que": "El subtítulo a veces se queda en una sola palabra corta («Por», «Un», «El», «y») y la palabra siguiente sale casi transparente; en algunos fotogramas no hay nada que leer. Habría que mostrar el bloque de frase completo con la palabra activa resaltada, no una palabra suelta.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4.5-5.9",
+      "que": "Las fotos acaban en una cuadrícula ordenada, pero nada indica que estén «por fecha». Bastaría con una etiqueta de fecha o mes en cada miniatura, o con números en orden.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

@@ -1,0 +1,32 @@
+{
+  "subtitulos": { "modo": "goma", "y0": 318, "y1": 482 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 510, "y1": 1440 },
+  "minimos": { "texto_px": 44, "cifra_px": 140, "cosa_principal_pct": 45, "linea_px": 6, "cara_ojo_px": 40 },
+  "paleta": {
+    "blanco": "#f8f4ea", "tinta": "#15130f",
+    "rampa_fondo": ["#d8d2c5", "#bfb8aa", "#a49d8f", "#878073", "#68625a", "#48433d"],
+    "banda": "#d2cbbd",
+    "color_vivo_max_pct": 0
+  },
+  "ritmo": { "quietud_max_s": 1.5, "plano_min_s": 1.2, "dibujos_por_segundo": 12, "compas_s": 0.5, "respira_pct": 5.5 },
+  "pelicula": { "vaiven_px": 1.2, "parpadeo_pct": 4, "rayas_max": 3, "motas": [3, 8], "grano": 0.09, "vineta": 0.62, "contraste": 1.12 },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "cualquier color que no sea gris (el look no tiene matiz en ninguna parte)",
+    "un fondo más blanco que los personajes o más negro que la tinta",
+    "un fotograma gris plano, sin blanco de personaje ni negro de tinta",
+    "algo que aparece fundiéndose (aquí todo salta, se dibuja o entra con iris)",
+    "una cosa quieta: todo lo que está en escena respira con el compás",
+    "un brazo o una pierna con codo o rodilla",
+    "un personaje que recuerda a uno conocido (orejas redondas, gato negro, cabeza de taza con pajita)",
+    "una línea de grosor distinto al del look sin motivo"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla, en plano medio (nunca un plano general lejano para un gag)",
+    "cada idea de la voz la hace alguien o algo con cara y guantes",
+    "en la palabra clave, un gesto: se agacha, aguanta y salta, o un golpe con su estrella",
+    "dos vídeos de temas distintos no repiten decorado ni personaje"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titulo": "El viaje de un paquete",
+  "idioma": "es",
+  "tipo_de_tema": "proceso o logística",
+  "frases": [
+    {
+      "texto": "Tu paquete sale del almacén y cruza la ciudad.",
+      "clave": "paquete",
+      "hook": true
+    },
+    {
+      "texto": "Por la tarde llama a tu puerta.",
+      "clave": "puerta"
+    }
+  ]
+}

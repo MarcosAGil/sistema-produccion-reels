@@ -1,0 +1,34 @@
+{
+  "id": "maqueta",
+  "nombre": "Maqueta",
+  "frase": "Mundo blanco de maqueta en 3D, como cartón pluma o yeso, con sombras suaves, un solo color de acento para lo que importa y una capa 2D limpia encima.",
+  "para": [
+    "procesos y pasos",
+    "personas que hacen algo",
+    "objetos y aparatos por dentro o por fuera",
+    "cifras y proporciones construidas con piezas",
+    "programas y pantallas",
+    "sitios: una habitación, un edificio, una ciudad, rutas"
+  ],
+  "no_para": [
+    "historias que inquietan o tristes",
+    "temas que piden texturas reales (comida, piel, materiales)",
+    "vídeos que piden un aspecto dibujado a mano o de papel"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "maqueta",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "sacado del estilo ruta (la ciudad blanca de maqueta) y generalizado; maquetas de arquitectura de cartón pluma con figuritas"
+  }
+}

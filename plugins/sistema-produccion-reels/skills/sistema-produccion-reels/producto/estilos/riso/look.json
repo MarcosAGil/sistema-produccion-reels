@@ -1,0 +1,34 @@
+{
+  "id": "riso",
+  "nombre": "Riso",
+  "frase": "Una lámina impresa en risografía: papel crema, tres tintas planas (turquesa, rosa fluorescente y amarillo) que se montan y dan los demás colores, trama de puntos, registro un poco movido y grano de tinta.",
+  "para": [
+    "datos y cifras de un negocio",
+    "cómo funciona algo (procesos, pasos, mecanismos)",
+    "personas y hábitos",
+    "productos y objetos de todos los días",
+    "apps, webs y software",
+    "ideas que se quieren contar con calidez y humor"
+  ],
+  "no_para": [
+    "historias que inquietan o temas graves (la paleta es alegre)",
+    "realismo de producto o fotografía",
+    "lo que necesita mucho texto pequeño en pantalla"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "riso",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "adaptado",
+    "url": "https://github.com/cth9191/animate",
+    "licencia": "Ailendra Labs; la imprenta (tintas, tramas, planchas, trazo) adapta código MIT de animate (cth9191)",
+    "codigo_de_terceros": "motor/src/imprenta.js y motor/src/base.js adaptan styles/riso/kit.js y kit/core.js de animate (cth9191), licencia MIT: LICENCIA-animate.txt",
+    "inspiracion": "animate (estilo riso, número 3 de su lámina de estilos); onetake (riso a dos tintas) y visualizemy (risograph), solo mirados, sin copiar nada"
+  }
+}

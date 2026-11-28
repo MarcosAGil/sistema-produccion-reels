@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por los pelos: la media es 3,5 justa, ninguna nota baja de 3 y no hay ningún defecto grave. Los cuatro clips se reconocen como la misma serigrafía: textura de papel, bandas, anillos de registro y el mismo subtítulo condensado en caja oscura con filete amarillo. Cada tema tiene su propio decorado. Ahorro es el mejor; hielo y terminal se entienden solo a medias sin el subtítulo. El acabado flojea en tres puntos: la caja del subtítulo va descompasada en casi todos los cambios de palabra, el subtítulo choca con la barra de terminal en 4.5 y hay restos de transición (la barra suelta en hielo, el manchón festoneado en ahorro). Los personajes de mueble están por debajo de las piezas del kit. No hay nada en las zonas que tapa Instagram: los subtítulos van hacia y≈1350.",
+  "revision_del_orquestador": "Aprobado. Cartel de tintas planas muy reconocible y con mucho movimiento.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "4.5",
+      "que": "Mientras la barra de progreso sube a su sitio, el subtítulo «EL» se monta encima de ella, y la palabra sale por fuera de su caja, que todavía es más estrecha. Hay que dejar la barra quieta en su posición final antes de que aparezca el subtítulo, o reservar una franja libre de unos 40 px por encima de la caja.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos (sobre todo hielo y terminal)",
+      "segundo": "en cada cambio de palabra (hielo 4.5, terminal 4.5, ahorro 2.5 «EN», hielo 1.0 «EL»)",
+      "que": "La caja oscura del subtítulo no va al compás de su texto. A veces sobra mucha caja con una sola letra («Y» en una caja tres veces más ancha, con el borde derecho dentado), a veces la palabra se sale por el borde. Visto en fotogramas parece un fallo. La caja tiene que crecer al mismo ritmo que el texto, o fijar su ancho al de la frase completa antes de empezar a escribir.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.4",
+      "que": "En la báscula hay dos cubos azules iguales, y el «agua» no se distingue de una caja (en el de la derecha hasta parece haber un asa). Además, por el borde izquierdo entra a medias una barra gris suelta, a la altura de y≈500. Hay que dibujar el agua como agua (un vaso o recipiente con superficie ondulada y brillos que corren) y quitar o terminar esa barra que sobra de la transición.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0.5-1.5",
+      "que": "El icono «!» amarillo y el sol con anillos flotan sin función. Junto a los trozos de hielo blanco a la izquierda, el plano queda confuso. Sobra el «!»; el cubo de hielo debería ir medio sumergido y con la línea de flotación clara.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3.5-5.5",
+      "que": "El busto tiene una cara tosca, una especie de máscara triangular con boca de robot, que queda por debajo del nivel de la pieza «busto» del kit. Además, el subtítulo tapa el borde inferior del busto. Hay que rehacer la cara con la media sombra del kit y bajar o recortar el busto para que no choque con el subtítulo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0.5-2",
+      "que": "La persona tiene la cara vacía y está encima de la ventana: la cabeza se solapa con el marco y se pierde la silueta. Hay que separarla de la ventana o mover la ventana, y dejar claro que lo que lleva en la mano es un destornillador (ahora parece un puntero).",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0.5-1.5",
+      "que": "El 40 % de abajo es un plano azul marino vacío, con el subtítulo «NO» muy pequeño, y la composición pesa arriba. Hay que subir el suelo o meter algo en primer término (monedas, una mesa) y centrar el peso visual.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "1.8-2.2",
+      "que": "La transición es un manchón oscuro con borde festoneado que entra por la izquierda y no pertenece al lenguaje del kit (tintas planas, bandas, pasada de rasqueta). Hay que cambiarla por una pasada de banda o un barrido de tinta recto.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3-5.5",
+      "que": "Las pilas de monedas son verde azulado, así que parecen fichas de casino y no euros. Conviene usar el dorado de la pieza «moneda» o poner un símbolo € en la moneda de arriba de cada pila.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.5",
+      "que": "El engranaje rojo tiene un contorno irregular, como una mancha, y no se lee como engranaje; la caja de cartón sale cortada por el borde izquierdo. Hay que darle dientes regulares y meter la caja entera en el plano o hacerla entrar con movimiento.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

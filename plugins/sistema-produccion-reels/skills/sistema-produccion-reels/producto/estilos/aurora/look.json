@@ -1,0 +1,34 @@
+{
+  "id": "aurora",
+  "nombre": "Aurora",
+  "frase": "Tarjetas y cosas de cristal esmerilado con filo de luz sobre manchas de aurora violeta, azul, cian y magenta que derivan despacio en un fondo índigo casi negro; líneas e iconos de luz clara, cifras grandes y ligeras, todo lento.",
+  "para": [
+    "tecnología, apps, software e inteligencia artificial",
+    "cifras y datos que se cuentan con calma",
+    "cómo funciona algo (procesos y pasos)",
+    "objetos de todos los días por dentro o en uso",
+    "personas y hábitos (bienestar, descanso, rutinas)",
+    "producto y servicios con acabado de marca"
+  ],
+  "no_para": [
+    "historias con mucha acción o golpes (el look es lento a propósito)",
+    "temas graves o de época (es un look de producto actual)",
+    "lo que pide textura física, suciedad o realismo fotográfico"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "momento",
+    "historia"
+  ],
+  "subtitulos": "aurora",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "adaptado",
+    "url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "licencia": "Ailendra Labs; la aurora, el cristal esmerilado, la lente y los valores de color adaptan el código MIT de mg-styles-15 (demo 12, aurora y cristal)",
+    "codigo_de_terceros": "motor/src/luz.js (la aurora: manchas gaussianas, cobertura y calor donde se solapan, de FS_AURORA), motor/src/cristal.js (el cristal y la lente, de FS_CARD y FS_LENS) y los colores de motor/src/base.js y motor/src/interfaz.js adaptan a canvas 2D fórmulas y valores de demos/12-aurora-glass/ (shaders.js y main.js) de mg-styles-15 (Vincentwei1021), licencia MIT: LICENCIA-mg-styles-15.txt",
+    "inspiracion": "mg-styles-15, estilo 12 («Gradient Blur (Aurora) & Glassmorphism», el cristal líquido de las presentaciones de producto de IA de 2025-2026). Sin textos, nombres, marca ni composición de la fuente; la Sora y la HarmonyOS Sans de la fuente se cambiaron por Montserrat ligera (OFL, ya en estilos/kit/node_modules/@fontsource) e Inter"
+  }
+}

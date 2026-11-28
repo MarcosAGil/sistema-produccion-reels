@@ -1,0 +1,22 @@
+{
+  "name": "sistema-produccion-reels",
+  "owner": {
+    "name": "Ailendra Labs",
+    "url": "https://ailendra.com"
+  },
+  "metadata": {
+    "description": "Sistema de Producción Reels de Ailendra Labs para Claude Code. La voz va con el plugin ailab del marketplace ailendra-labs (MarcosAGil/ailab-skills)."
+  },
+  "allowCrossMarketplaceDependenciesOn": [
+    "ailendra-labs"
+  ],
+  "plugins": [
+    {
+      "name": "sistema-produccion-reels",
+      "source": "./plugins/sistema-produccion-reels",
+      "description": "Sistema de producción de reels verticales dibujados, en tu ordenador: eliges tipo de guion y look, una idea entra y sale el vídeo. 34 looks generales con el mismo método.",
+      "category": "creativity",
+      "homepage": "https://ailendra.com"
+    }
+  ]
+}

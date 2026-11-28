@@ -1,0 +1,35 @@
+{
+  "id": "pizarra",
+  "nombre": "Pizarra",
+  "frase": "Tiza blanca y cuatro tizas de color que se escriben solas, trazo a trazo y con polvo, sobre una pizarra verde de clase.",
+  "para": [
+    "explicar cómo funciona algo",
+    "procesos paso a paso",
+    "cifras y cuentas sencillas",
+    "personas y hábitos",
+    "pantallas y programas",
+    "corregir una idea equivocada",
+    "comparar antes y después"
+  ],
+  "no_para": [
+    "producto real con su aspecto exacto",
+    "lujo o acabado fotográfico",
+    "historias que inquietan",
+    "marcas con su identidad visual"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "pizarra",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "lemo-opuscar",
+    "url": "",
+    "licencia": "Ailendra Labs (todo escrito desde cero; la fuente, de licencia mixta o no clara, solo se miró)",
+    "codigo_de_terceros": "no",
+    "inspiracion": "estilo «chalkboard» de lemo-opuscar (_lab/fuentes/lemo-opuscar/repo/styles/chalkboard/STYLE.md y poster.jpg), solo como referencia visual: pizarra verde limpia, tiza que se escribe sola en orden de trazo con presión y polvo al levantar, tres tizas como máximo por plano, borrador que limpia, cámara de frente"
+  }
+}

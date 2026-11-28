@@ -1,0 +1,28 @@
+{
+  "name": "sistema-produccion-reels",
+  "displayName": "Sistema de Producción Reels",
+  "version": "2.0.0",
+  "description": "Sistema de producción de reels: eliges un tipo de guion y un look, y de una idea sale el vídeo vertical terminado, con su guion, su voz, sus subtítulos y su sonido. 34 looks generales, tres tipos de guion y el mismo método de nueve pasos, con research de fuentes y dos hooks para elegir.",
+  "author": {
+    "name": "Ailendra Labs (Marcos Gil)",
+    "url": "https://ailendra.com"
+  },
+  "homepage": "https://ailendra.com",
+  "license": "LicenseRef-Ailendra-Labs",
+  "keywords": [
+    "ailendra",
+    "animacion",
+    "explicativo",
+    "guion",
+    "looks",
+    "reels",
+    "sistema-de-produccion",
+    "video"
+  ],
+  "icon": "./assets/icon.png",
+  "skills": "./skills/",
+  "dependencies": [
+    "ailab@ailendra-labs"
+  ],
+  "repository": "https://github.com/MarcosAGil/sistema-produccion-reels"
+}

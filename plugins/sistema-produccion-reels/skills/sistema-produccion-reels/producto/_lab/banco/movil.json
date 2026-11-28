@@ -1,0 +1,16 @@
+{
+  "titulo": "Un móvil por dentro",
+  "idioma": "es",
+  "tipo_de_tema": "objeto por dentro",
+  "frases": [
+    {
+      "texto": "Dentro de tu móvil hay tres capas.",
+      "clave": "capas",
+      "hook": true
+    },
+    {
+      "texto": "Pantalla, placa y batería, como un sándwich.",
+      "clave": "sándwich"
+    }
+  ]
+}

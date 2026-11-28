@@ -1,0 +1,21 @@
+{
+  "subtitulos": { "modo": "papel", "y0": 318, "y1": 482 },
+  "zona_util": { "x0": 60, "x1": 950, "y0": 500, "y1": 1440 },
+  "minimos": { "texto_px": 44, "cifra_px": 200, "cosa_principal_pct": 45, "persona_alto_hoja": 340, "grosor_tinta_pct": 3, "aire_entre_sitios_hoja": 1500 },
+  "ritmo": { "quietud_max_s": 1.0, "plano_min_s": 1.2, "sube_s": 0.6, "viaje_s": [0.5, 1.0], "clave_quieta_s": 0.3 },
+  "camara": { "tumbada": { "inclina": [0.7, 1.0], "zoom": [1.0, 1.4] }, "de_frente": { "inclina": 0, "zoom": [0.9, 1.3] }, "rasante": { "inclina": [1.05, 1.2], "zoom": [1.6, 3.0] } },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee (sin velo con algo detrás)",
+    "algo importante cortado por el borde o por la caja del recorte",
+    "una cosa pegada al papel sin estar de pie ni con sombra cuando es la protagonista",
+    "un acento que cambia de significado dentro del vídeo",
+    "la cámara quieta más de un segundo"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada cosa se levanta del papel en la palabra que la nombra",
+    "el hilo une todos los sitios y el final vuelve al primero",
+    "dos o tres colores vivos por fotograma sobre el papel"
+  ]
+}

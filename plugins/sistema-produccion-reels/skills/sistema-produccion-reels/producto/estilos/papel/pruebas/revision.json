@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. La estética es reconocible y se mantiene en los 4 clips, los temas se entienden casi sin subtítulo y hay movimiento real. Aun así, el acabado no llega al de la referencia de carritos: allí hay profundidad, objetos grandes que llenan el cuadro y perspectiva, y aquí son pegatinas medianas sobre papel con aire vacío. Además se repiten dos fallos que lo afean: los hilos negros sueltos, que parecen errores, y los restos de la escena anterior cortados arriba y en fantasma detrás del subtítulo (sobre todo en terminal). Antes de darlo por cerrado hay que arreglar los hilos, la limpieza entre escenas y la costura del papel arriba.",
+  "revision_del_orquestador": "Aprobado. Recortables claros y variados. Pendiente: el hilo aparece suelto sin unir nada.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "4.3-5.9",
+      "que": "Al subir la cámara, la ventana del terminal y la tecla «intro» quedan medio transparentes justo detrás del subtítulo «El programa hace el resto», y el texto se monta encima de la tecla. Además, la ventana queda cortada por el borde superior, dentro de la franja que tapa Instagram (y<270). Hay que sacar del todo la escena anterior (fundido a 0 o fuera de cuadro) antes de que entre el subtítulo, o dejar el subtítulo sobre papel limpio.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El «hilo» negro aparece como una raya suelta que no conecta nada: cruza por encima de la cifra en ahorro, atraviesa el lado izquierdo en hielo, sale como un garabato abajo a la izquierda en mueble y como una línea verde colgando en terminal. Parece un fallo de render. O se ata de forma visible a dos objetos (de A a B) o se quita.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "En la parte de arriba (y≈0-250) se ve una franja de papel con la cuadrícula a otra escala o de otro tono: es el borde del plano del suelo. Se nota como una costura. Hay que ampliar el plano o subir la cámara para que el papel llegue hasta el borde sin cortes.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.5-6",
+      "que": "El vaso de la escena anterior se queda cortado contra el borde superior durante varios segundos, con una flecha azul suelta al lado. Hay que sacarlo de cuadro del todo o desvanecerlo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4-5.8",
+      "que": "La pila de monedas de la derecha llega hasta x≈1020 y la de abajo pasa de y≈1440. Se meten en la columna derecha y en la franja inferior que tapa la interfaz de Instagram. Hay que estrechar el grupo a unos 120-900 px de ancho y subirlo unos 80 px.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-1",
+      "que": "El primer fotograma (un rectángulo marrón y el muñeco con un objeto amarillo) no se lee como «montar un mueble». Parece una puerta. Hay que mostrar piezas sueltas, tornillos o una llave Allen, o el mueble medio montado, desde el principio.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2-4",
+      "que": "Entre «gusta» y «Aunque» la escena casi no cambia (mismo muñeco celebrando y mismo corazón). Conviene meter un gesto o un cambio de cámara en ese tramo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "La parte gris del subtítulo (las palabras ya dichas) tiene poco contraste sobre el papel claro y es algo más pequeña que en la referencia. Hay que oscurecer ese gris o subir el cuerpo de letra un 10-15 %.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

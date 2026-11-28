@@ -1,0 +1,253 @@
+{
+  "firma": "e6f7191ea581",
+  "duracion": 11.5,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Un vaso de agua tiene más moléculas que vasos de agua caben en todos los océanos.",
+      "clave": "moléculas",
+      "inicio": 0.03,
+      "fin": 5
+    },
+    {
+      "n": 2,
+      "texto": "Y no por poco: más de mil veces.",
+      "clave": "mil",
+      "inicio": 5.38,
+      "fin": 7.9
+    },
+    {
+      "n": 3,
+      "texto": "¿Cómo de pequeña tiene que ser una molécula?",
+      "clave": "pequeña",
+      "inicio": 8.62,
+      "fin": 10.7
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.03,
+      "fin": 0.15,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vaso",
+      "inicio": 0.15,
+      "fin": 0.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 0.44,
+      "fin": 0.59,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "agua",
+      "inicio": 0.59,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.88,
+      "fin": 1.25,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 1.25,
+      "fin": 1.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "moléculas",
+      "inicio": 1.54,
+      "fin": 2.26,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 2.34,
+      "fin": 2.5,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vasos",
+      "inicio": 2.5,
+      "fin": 2.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 2.8,
+      "fin": 2.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "agua",
+      "inicio": 2.92,
+      "fin": 3.19,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "caben",
+      "inicio": 3.25,
+      "fin": 3.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 3.58,
+      "fin": 3.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.86,
+      "fin": 4.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 4.12,
+      "fin": 4.38,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "océanos.",
+      "inicio": 4.38,
+      "fin": 5,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 5.38,
+      "fin": 5.45,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 5.45,
+      "fin": 5.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 5.55,
+      "fin": 5.75,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "poco:",
+      "inicio": 5.83,
+      "fin": 6.07,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 6.43,
+      "fin": 6.87,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 6.87,
+      "fin": 7.13,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.13,
+      "fin": 7.52,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "veces.",
+      "inicio": 7.52,
+      "fin": 7.9,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 8.62,
+      "fin": 8.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 8.8,
+      "fin": 8.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 8.88,
+      "fin": 9.37,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "tiene",
+      "inicio": 9.37,
+      "fin": 9.67,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 9.67,
+      "fin": 9.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "ser",
+      "inicio": 9.84,
+      "fin": 10.01,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 10.01,
+      "fin": 10.18,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "molécula?",
+      "inicio": 10.18,
+      "fin": 10.7,
+      "frase": 3,
+      "clave": false
+    }
+  ]
+}

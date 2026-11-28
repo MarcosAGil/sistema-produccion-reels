@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. El acabado está cerca del nivel de la referencia: pixel art limpio, buena paleta por escena, brillos y partículas con gracia y rótulos con relieve. Los cuatro clips comparten caja de diálogo, tipografía y tratamiento de luz, y cada uno tiene su escena y su objeto protagonista reconocible (bote de monedas, cubo de hielo en el mar, persona montando una estantería, pantalla de terminal ordenando carpetas). Pasan cosas de un fotograma a otro: contador que sube, cubo que se hincha, estantería que aparece y se tuerce, archivos que se mueven a sus carpetas. Textos y subtítulos quedan dentro de la zona segura. Lo que más baja la nota está en hielo: el destello de 1 bit al principio parece un fallo y el último subtítulo se queda en una sola palabra. Ninguno de los dos es grave, pero conviene corregirlos antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. De los mejores: pixel art limpio, luz aditiva y caja de diálogo propia.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "0.6",
+      "que": "Fotograma en blanco y negro de 1 bit (sin color ni degradados, el cubo es un bloque blanco plano). Si es un destello de entrada, dura lo bastante para que en un fotograma suelto parezca un render roto. Hay que acortarlo a 2 o 3 fotogramas o cambiarlo por un iris o fundido con el color de la escena.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "5.5-6.1",
+      "que": "El subtítulo final se queda solo en «menos.», mientras que en los demás clips la frase se va acumulando entera (ahorro y mueble terminan con la frase completa). Se pierde el contexto «...y pesa menos». Hay que mantener la frase completa o al menos «se hincha y pesa menos» en el último bloque.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "0-1",
+      "que": "En el primer fotograma de la hoja el cubo de hielo aparece flotando en el cielo, encima del mar, antes de caer. Eso confunde la idea de «flotar en el agua». Mejor que entre desde arriba en caída clara (con estela) o que empiece ya tocando la superficie.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4.5",
+      "que": "En el rótulo «SE HINCHA» la última A va desplazada hacia arriba y en pequeño porque la letra aún está entrando, y en una pausa parece una errata. Hay que acelerar la entrada de las letras para que el rótulo quede asentado antes del pico de la palabra.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.5-5.9",
+      "que": "Cuando el monitor se agranda, la caja de subtítulo tapa el teclado y la mesa. Del puesto solo se ve una tira gris bajo la caja y la escena pierde el contexto del ordenador. Hay que subir un poco el monitor ampliado o bajar el subtítulo para que el teclado asome entero.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El tercio inferior (por debajo de y 1440) es siempre suelo o fondo vacío: tarima en ahorro y mueble, puntos oscuros en hielo y terminal. No es un error porque Instagram lo tapa, pero la escena se ve algo apretada en los dos tercios superiores. Se puede valorar repartir mejor y dar algo de aire o profundidad a ese suelo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-1.5",
+      "que": "Las tablas apiladas en el suelo se leen como un montón de madera genérico. Con el destornillador se entiende, pero cuesta un segundo. Una caja de cartón de mueble con su dibujo o unas instrucciones al lado lo harían reconocible a la primera.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

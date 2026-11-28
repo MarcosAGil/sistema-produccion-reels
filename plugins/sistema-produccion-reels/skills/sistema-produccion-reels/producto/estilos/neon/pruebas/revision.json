@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. Es un look coherente y con buen acabado. Los cuatro clips comparten paleta, rótulos de tubo y suelo reflectante, y cada tema tiene su escena propia: moneda y contador, vaso y cubo, persona y mueble, monitor y tecla. Ninguna nota baja de 4 (media 4,2) y no hay defectos graves. Antes de darlo por cerrado, falta arreglar la mano cortada en mueble y el tramo flojo de hielo: el cubo apagado sobre un panel gris y unas flechas de «hincha y pesa» que no se leen. Ese clip es el que peor cuenta el tema sin subtítulo.",
+  "revision_del_orquestador": "Aprobado. Tubos de luz con reflejo; coherente y limpio. Pendiente: letra de tubo algo fina.",
+  "defectos_pendientes": [
+    {
+      "clip": "mueble",
+      "segundo": "4.5",
+      "que": "En la pose de celebrar, la mano izquierda de la persona toca o pasa el borde izquierdo del encuadre (x aprox. 0). Hay que mover la figura unos 60-80 px hacia la derecha o bajarle un poco la escala para dejar margen de seguridad.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.3-2.8",
+      "que": "En «congelarse» el cubo sale apagado, gris y fino, sobre un tablero gris plano: durante ese tramo la escena parece vacía o rota y el tablero tiene pinta de plantilla. Habría que encender el cubo con el destello de arranque, o mostrar el agua del vaso pasando a hielo (las ondas se convierten en cristales) en lugar de un panel aislado.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4-6",
+      "que": "Las flechas que deberían explicar «hincha y pesa» son dos flechitas grises casi invisibles bajo el cubo. No se entiende la idea sin el subtítulo. Haría falta un gesto claro: el cubo crece con flechas de expansión hacia fuera en color, o una báscula o el cubo flotando en el vaso (que es lo que se quiere explicar).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El tercio inferior (aprox. y 1440-1920) solo tiene el reflejo del suelo, y en ahorro y terminal la escena es un único objeto centrado sobre pared oscura. Correcto para la zona que tapa Instagram, pero la composición queda algo vacía. Añadir algún detalle ambiental secundario y discreto (cartel apagado, bajante, charco con luz) en ahorro y terminal, como ya tiene mueble con la ventana y la pared de ladrillo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3-6",
+      "que": "El marco del monitor llega hasta x aprox. 1005 entre y 570 y 1180, rozando la columna derecha de botones de Instagram. Estrechar el monitor unos 60 px o desplazarlo a la izquierda.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3.5-4.5",
+      "que": "El contador muestra cifras intermedias (198, 309) mientras el subtítulo dice «sesenta» o «trescientos», lo que crea una disonancia momentánea entre lo que se oye y lo que se lee. Sincronizar el contador para que termine en 365 justo cuando se dice la cifra, o que el subtítulo no coincida en pantalla con números contradictorios.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo y terminal",
+      "segundo": "5-6",
+      "que": "Los dos últimos fotogramas son prácticamente idénticos: el final se queda quieto. Añadir un remate (parpadeo, pulso de luz, el check que destella o el cubo que flota) en el último segundo.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

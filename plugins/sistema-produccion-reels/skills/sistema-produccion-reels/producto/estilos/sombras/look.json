@@ -1,0 +1,34 @@
+{
+  "id": "sombras",
+  "nombre": "Sombras",
+  "frase": "Teatro de sombras: siluetas casi negras caladas como encaje ante una pantalla de tela con luz ámbar, capas de atrás claras y borrosas, varillas a la vista y un solo tinte bermellón que brilla.",
+  "para": [
+    "mecanismos y procesos contados como una función",
+    "personas y lo que hacen",
+    "objetos de casa y de todos los días",
+    "cifras y comparaciones",
+    "pantallas y software dichos con calma",
+    "historias, fábulas y lo que pasó una vez",
+    "quién mueve los hilos de algo (detrás de la pantalla)"
+  ],
+  "no_para": [
+    "producto real que tiene que verse en su color y su textura",
+    "datos con muchos números a la vez (tablas, gráficas finas)",
+    "temas que piden luz fría o de laboratorio"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia"
+  ],
+  "subtitulos": "sombras",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa (solo inspiración visual)",
+    "url": "_lab/fuentes/lemo-opuscar (styles/shadow-puppet y styles/paper-lantern, solo leídos)",
+    "licencia": "fuente de licencia mixta o no clara: no se ha copiado código ni recursos; todo el código del look es propio (Ailendra Labs). Letras Lora y JetBrains Mono, OFL.",
+    "codigo_de_terceros": "no",
+    "inspiracion": "el teatro de sombras clásico (pantalla retroiluminada, marionetas de piel caladas con remaches y varillas, piel teñida que brilla) y las cajas de luz de papel recortado (escalera de valores por profundidad)"
+  }
+}

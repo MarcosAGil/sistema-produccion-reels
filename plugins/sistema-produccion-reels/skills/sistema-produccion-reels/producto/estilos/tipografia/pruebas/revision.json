@@ -1,0 +1,60 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. Los cuatro clips comparten claramente la misma estética, cada tema tiene su escena propia, se mueven y el rótulo se lee bien dentro de la zona segura. Lo flojo está en que se entienda el tema: ahorro y terminal se entienden a la primera, pero en mueble no aparece ningún mueble reconocible y la segunda frase de hielo se queda en una abstracción tipográfica. Además, en hielo una etiqueta pisa la palabra principal. Nada es grave, pero conviene corregir mueble y hielo antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado. La letra hace de imagen; vale mejor para cifras y software que para escenas con personas.",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "1,0 a 1,5",
+      "que": "La etiqueta mono «nivel del agua» cae encima de la O negra de HIELO y no se lee (texto gris sobre negro, montado sobre la letra). Moverla fuera del recuadro, a la derecha de la línea azul o bajo ella, o ponerla en blanco con hueco propio.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3 a 6",
+      "que": "La segunda frase («el agua se hincha y pesa menos») se queda abstracta: AGUA en contorno con letras espaciadas y una flecha suelta no dice que el hielo ocupa más y por eso sube. Las dos últimas viñetas son casi iguales. Hacer que AGUA crezca de ancho al congelarse (espaciado que se abre de forma visible) y pase a llamarse HIELO subiendo sobre la línea azul, o usar las barras de comparación agua/hielo con más tamaño y contraste.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 6",
+      "que": "No se ve un mueble: es la palabra MUEBLE sobre dos postes, que se lee como un dintel o una portería. Sin el rótulo cuesta saber que se habla de montar un mueble. Añadir un detalle reconocible (tablero con baldas, cajón, llave Allen o tornillos) o dar al conjunto silueta de estantería.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 6",
+      "que": "El personaje naranja ocupa x 850 a 1000 aprox. y baja hasta y 1270, dentro de la columna derecha que tapan los botones de Instagram en su parte baja. Desplazar la escena (postes y persona) unos 100 px a la izquierda o reducirla.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4,5",
+      "que": "Datos incoherentes en pantalla: el marcador dice «día 293» mientras la cifra grande dice 304 €, a 1 € al día deberían coincidir. Sincronizar el contador de día con la cifra y con el llenado de la rejilla.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "4 a 5,9",
+      "que": "PROGRAMA ocupa todo el ancho hasta x ~1020 y las marcas mono de la derecha («t 05.00», «ordenando») quedan en la columna derecha. No tapan nada clave en esa altura, pero conviene dejar 80 a 100 px de margen derecho como en el resto de clips.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "En ahorro, mueble y terminal el tercio inferior (y 1450 a 1920) queda vacío y la composición se ve algo alta y desequilibrada en pantalla completa. No es grave porque es zona de Instagram, pero se podría bajar ligeramente el bloque central o prolongar la línea base/filete hasta ahí.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

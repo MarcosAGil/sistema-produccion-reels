@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por los pelos. Los cuatro clips son claramente la misma estética (noche violeta, vector plano con brillo, píldoras rosas con icono, mismo subtítulo blanco con palabra en amarillo) y cada tema tiene su propio escenario: arena y moneda, nieve y molécula, habitación con estantería, prado verde con fotos. Ahorro e hielo se entienden sin leer, y en los cuatro pasan cosas de un fotograma a otro. Lo que frena el resultado es el oficio: subtítulos que se desvanecen mientras aún se dicen (ahorro y mueble), el personaje cortado por el borde en mueble, la tecla Intro metida en la columna derecha de Instagram y un terminal genérico que no parece un terminal. Además, muchas escenas tienen la mitad inferior vacía, así que el acabado queda en correcto y no llega a cuidado. Antes de usarlo como plantilla general hay que arreglar los defectos de opacidad del subtítulo y los encuadres.",
+  "revision_del_orquestador": "Aprobado. Vector plano sobre noche violeta, muy legible y con escenas propias por tema.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "1,6",
+      "que": "El subtítulo «Un euro al día no parece» sale a media opacidad, gris sobre la arena rosada, justo mientras se dice «parece». Cuesta leerlo. Hay que dejarlo al 100 % de opacidad mientras suena la frase y empezar el fundido solo cuando haya terminado (o hacer un corte seco). Conviene además oscurecer la arena detrás del texto o darle una sombra más fuerte.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4,5 a 5,2",
+      "que": "El personaje queda cortado por el borde izquierdo: el brazo y la mano levantados salen del cuadro (en 0,0 ya roza el borde con el brazo extendido). Hay que mover al personaje unos 120 px a la derecha o escalar la escena al 90 % para que entre entero.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4,8 aprox. (5.º fotograma de la hoja)",
+      "que": "El subtítulo «torcido.» sale atenuado y pequeño, casi invisible sobre la base de la estantería. Debe salir a plena opacidad mientras se dice. Además conviene subirlo o bajarlo para que no caiga encima del zócalo de la estantería y de los pies del personaje.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0 a 1",
+      "que": "Al principio el mueble es un rectángulo marrón liso con un listón y se lee como una puerta o una pizarra; el destornillador apunta al aire. Para que se entienda «montar un mueble» desde el primer fotograma hay que mostrar ya las baldas sueltas apoyadas o en el suelo, tornillos o una caja de piezas, y hacer que el destornillador toque la madera.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 0,5",
+      "que": "La tecla Intro entra por el borde derecho, cortada, más o menos entre y 980 e y 1220: es la columna de botones de Instagram. Hay que hacerla entrar desde abajo o desde el centro y dejarla siempre por debajo de x 900.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 3",
+      "que": "La ventana del terminal es una tarjeta oscura pequeña con barras grises de relleno y un rótulo «terminal» diminuto que no se lee: parece una plantilla y no un terminal. Hay que agrandarla (unos 800 px de ancho), poner fondo negro con prompt «$» y letra monoespaciada, quitar las barras de relleno y escribir el texto con un cuerpo de 48 px o más.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3,3 aprox. (4.º fotograma de la hoja)",
+      "que": "En el fundido, el texto del terminal queda como fantasma («ordena estas fotos») encima de las fotos que caen y ensucia el cuadro. Hay que hacer el fundido del terminal más rápido, antes de que entren las fotos, o sacarlo del cuadro con un movimiento.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2 a 5,8",
+      "que": "Al pasar al bote desaparece el horizonte de arena y la mitad inferior se queda vacía (fondo liso de y 1300 a 1920). El bote flota sin suelo y cuesta más que en los otros clips. Hay que mantener el suelo de arena o poner una mesa o superficie bajo el bote y subir la escena para que el cuadro quede equilibrado.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4,5",
+      "que": "La cifra va con retraso respecto a la voz: el contador marca 354 mientras el subtítulo ya dice «sesenta y cinco». Hay que hacer que el contador llegue a 365 justo cuando se dice «trescientos sesenta y cinco».",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "general",
+      "que": "El fondo es noche lisa con estrellas sueltas y hay mucho espacio vacío arriba y abajo. Acaba resultando algo de plantilla. Habría que añadir una capa más de profundidad en cada escena (nebulosa más marcada, un planeta o luna lejanos, partículas en primer plano desenfocadas) para dar la riqueza de capas que promete el look.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

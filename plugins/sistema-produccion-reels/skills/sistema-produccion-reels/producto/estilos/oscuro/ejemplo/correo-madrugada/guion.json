@@ -1,0 +1,28 @@
+{
+  "titulo": "Dejó que una IA contestara sus correos",
+  "idioma": "es",
+  "estilo": "oscuro",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    {
+      "texto": "Dejó que una IA contestara sus correos para ganar tiempo.",
+      "dicho": "Dejó que una ía contestara sus correos para ganar tiempo.",
+      "clave": "correos",
+      "hook": true
+    },
+    {
+      "texto": "Al mes, su jefe le dijo que nunca había escrito tan bien.",
+      "clave": "bien",
+      "hook": true
+    },
+    {
+      "texto": "Hasta que vio uno enviado a las tres de la madrugada.",
+      "clave": "madrugada"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titulo": "Los carritos abandonados",
+  "idioma": "es",
+  "estilo": "papel",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "¿Sabías que de cada diez carritos que se llenan en una tienda online, siete se quedan sin pagar?", "clave": "siete", "hook": true },
+    { "texto": "Y no es mala suerte: es la media de 50 estudios.", "dicho": "Y no es mala suerte: es la media de cincuenta estudios.", "clave": "50", "hook": true },
+    { "texto": "Quitando a los que solo miraban, cuatro de cada diez se van por lo mismo: el envío y los gastos extra.", "clave": "gastos" },
+    { "texto": "Detrás: que tarde en llegar, no fiarse de dar la tarjeta y tener que crearse una cuenta.", "clave": "cuenta" },
+    { "texto": "Y el pago medio te pone delante 23 casillas, cuando puede bastar con 12.", "dicho": "Y el pago medio te pone delante veintitrés casillas, cuando puede bastar con doce.", "clave": "casillas" },
+    { "texto": "Arreglando solo el pago, una tienda grande puede vender un 35% más con las mismas visitas.", "dicho": "Arreglando solo el pago, una tienda grande puede vender un treinta y cinco por ciento más con las mismas visitas.", "clave": "35%" },
+    { "texto": "Así que el problema no son las visitas: es el último paso.", "clave": "último" },
+    { "texto": "Envíaselo a ese amigo que tiene tienda online y solo mira las visitas.", "clave": "visitas" }
+  ]
+}

@@ -1,0 +1,960 @@
+{
+  "firma": "764c2e6290d2",
+  "duracion": 41.28,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Por qué quieres más el mueble que has montado tú, aunque esté torcido?",
+      "clave": "torcido",
+      "inicio": 0.04,
+      "fin": 3.44
+    },
+    {
+      "n": 2,
+      "texto": "Se llama efecto IKEA, y lo han medido.",
+      "clave": "IKEA",
+      "inicio": 3.49,
+      "fin": 6.56
+    },
+    {
+      "n": 3,
+      "texto": "Unos estudiantes montaron una caja de IKEA, y a otros se la dieron montada.",
+      "clave": "montada",
+      "inicio": 6.61,
+      "fin": 11.07
+    },
+    {
+      "n": 4,
+      "texto": "Al pujar por ella, los que la habían montado ofrecieron un 60 % más.",
+      "clave": "60 %",
+      "inicio": 11.21,
+      "fin": 16.15
+    },
+    {
+      "n": 5,
+      "texto": "Con grullas de papel, quien dobló la suya pagaba casi lo mismo que otros por la de un experto.",
+      "clave": "experto",
+      "inicio": 16.2,
+      "fin": 21.58
+    },
+    {
+      "n": 6,
+      "texto": "Y quien no la había doblado ofrecía por esa grulla casi cinco veces menos.",
+      "clave": "cinco",
+      "inicio": 21.62,
+      "fin": 26.1
+    },
+    {
+      "n": 7,
+      "texto": "Pero hay truco: quien paró a dos pasos de acabar la caja pujó menos de la mitad.",
+      "clave": "mitad",
+      "inicio": 26.45,
+      "fin": 31.54
+    },
+    {
+      "n": 8,
+      "texto": "Así que ese mueble no vale más por bueno: vale más porque lo has acabado tú.",
+      "clave": "acabado",
+      "inicio": 31.59,
+      "fin": 36.63
+    },
+    {
+      "n": 9,
+      "texto": "Envíaselo a ese amigo que aún presume de la estantería que montó él.",
+      "clave": "estantería",
+      "inicio": 36.68,
+      "fin": 40.48
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.04,
+      "fin": 0.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.24,
+      "fin": 0.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "quieres",
+      "inicio": 0.44,
+      "fin": 0.78,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 0.78,
+      "fin": 0.98,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 0.98,
+      "fin": 1.08,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mueble",
+      "inicio": 1.08,
+      "fin": 1.3,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.38,
+      "fin": 1.51,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "has",
+      "inicio": 1.51,
+      "fin": 1.67,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "montado",
+      "inicio": 1.67,
+      "fin": 1.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tú,",
+      "inicio": 2.05,
+      "fin": 2.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "aunque",
+      "inicio": 2.22,
+      "fin": 2.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "esté",
+      "inicio": 2.56,
+      "fin": 2.83,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "torcido?",
+      "inicio": 2.89,
+      "fin": 3.44,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Se",
+      "inicio": 3.49,
+      "fin": 3.61,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "llama",
+      "inicio": 3.64,
+      "fin": 4.07,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "efecto",
+      "inicio": 4.07,
+      "fin": 4.62,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "IKEA,",
+      "inicio": 4.62,
+      "fin": 5.16,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.25,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.25,
+      "fin": 5.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "han",
+      "inicio": 5.49,
+      "fin": 5.69,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "medido.",
+      "inicio": 5.7,
+      "fin": 6.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Unos",
+      "inicio": 6.61,
+      "fin": 6.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 6.84,
+      "fin": 7.63,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "montaron",
+      "inicio": 7.63,
+      "fin": 8.21,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 8.21,
+      "fin": 8.42,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 8.42,
+      "fin": 8.7,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 8.7,
+      "fin": 8.83,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "IKEA,",
+      "inicio": 8.83,
+      "fin": 9.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 9.12,
+      "fin": 9.19,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 9.19,
+      "fin": 9.26,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "otros",
+      "inicio": 9.26,
+      "fin": 9.62,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 9.62,
+      "fin": 9.71,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 9.76,
+      "fin": 9.9,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dieron",
+      "inicio": 9.9,
+      "fin": 10.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "montada.",
+      "inicio": 10.62,
+      "fin": 11.07,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Al",
+      "inicio": 11.21,
+      "fin": 11.31,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pujar",
+      "inicio": 11.31,
+      "fin": 11.69,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 11.69,
+      "fin": 11.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ella,",
+      "inicio": 11.92,
+      "fin": 12.38,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 12.38,
+      "fin": 12.61,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 12.61,
+      "fin": 12.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 12.84,
+      "fin": 12.99,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "habían",
+      "inicio": 12.99,
+      "fin": 13.43,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "montado",
+      "inicio": 13.6,
+      "fin": 14.06,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ofrecieron",
+      "inicio": 14.07,
+      "fin": 14.7,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 14.7,
+      "fin": 15.25,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "60 %",
+      "inicio": 15.25,
+      "fin": 15.51,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "más.",
+      "inicio": 15.51,
+      "fin": 16.15,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Con",
+      "inicio": 16.2,
+      "fin": 16.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "grullas",
+      "inicio": 16.38,
+      "fin": 16.86,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 16.86,
+      "fin": 16.97,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "papel,",
+      "inicio": 17,
+      "fin": 17.46,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "quien",
+      "inicio": 17.51,
+      "fin": 17.83,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "dobló",
+      "inicio": 17.83,
+      "fin": 18.26,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 18.26,
+      "fin": 18.39,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "suya",
+      "inicio": 18.39,
+      "fin": 18.74,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pagaba",
+      "inicio": 18.74,
+      "fin": 19.14,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 19.18,
+      "fin": 19.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.44,
+      "fin": 19.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "mismo",
+      "inicio": 19.56,
+      "fin": 19.7,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 19.7,
+      "fin": 20.26,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "otros",
+      "inicio": 20.26,
+      "fin": 20.45,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 20.45,
+      "fin": 20.66,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 20.66,
+      "fin": 20.7,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 20.82,
+      "fin": 20.92,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 21.04,
+      "fin": 21.11,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "experto.",
+      "inicio": 21.12,
+      "fin": 21.58,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.62,
+      "fin": 21.715,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "quien",
+      "inicio": 21.715,
+      "fin": 22,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 22,
+      "fin": 22.13,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 22.14,
+      "fin": 22.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "había",
+      "inicio": 22.28,
+      "fin": 22.7,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "doblado",
+      "inicio": 22.7,
+      "fin": 23.31,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ofrecía",
+      "inicio": 23.36,
+      "fin": 23.86,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 24.02,
+      "fin": 24.1,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.1,
+      "fin": 24.31,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "grulla",
+      "inicio": 24.31,
+      "fin": 24.73,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "casi",
+      "inicio": 24.73,
+      "fin": 25,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25,
+      "fin": 25.12,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "veces",
+      "inicio": 25.12,
+      "fin": 25.72,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "menos.",
+      "inicio": 25.72,
+      "fin": 26.1,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.45,
+      "fin": 26.69,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "hay",
+      "inicio": 26.69,
+      "fin": 26.91,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "truco:",
+      "inicio": 26.91,
+      "fin": 27.5,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "quien",
+      "inicio": 27.5,
+      "fin": 27.85,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "paró",
+      "inicio": 27.85,
+      "fin": 28.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 28.2,
+      "fin": 28.27,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.27,
+      "fin": 28.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pasos",
+      "inicio": 28.48,
+      "fin": 28.83,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 28.84,
+      "fin": 28.97,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "acabar",
+      "inicio": 28.97,
+      "fin": 29.38,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 29.42,
+      "fin": 29.53,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 29.53,
+      "fin": 29.87,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pujó",
+      "inicio": 29.87,
+      "fin": 30.3,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "menos",
+      "inicio": 30.5,
+      "fin": 30.65,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 30.65,
+      "fin": 30.79,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 30.79,
+      "fin": 30.92,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 31.06,
+      "fin": 31.54,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Así",
+      "inicio": 31.59,
+      "fin": 31.83,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 31.83,
+      "fin": 32.05,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 32.06,
+      "fin": 32.28,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mueble",
+      "inicio": 32.28,
+      "fin": 32.72,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 32.72,
+      "fin": 32.84,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vale",
+      "inicio": 32.89,
+      "fin": 33.16,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 33.16,
+      "fin": 33.47,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 33.47,
+      "fin": 33.69,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "bueno:",
+      "inicio": 33.69,
+      "fin": 34.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vale",
+      "inicio": 34.36,
+      "fin": 34.64,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 34.64,
+      "fin": 34.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "porque",
+      "inicio": 34.92,
+      "fin": 35.09,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.09,
+      "fin": 35.61,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "has",
+      "inicio": 35.61,
+      "fin": 35.69,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "acabado",
+      "inicio": 35.69,
+      "fin": 36.06,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "tú.",
+      "inicio": 36.2,
+      "fin": 36.63,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 36.68,
+      "fin": 37.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 37.24,
+      "fin": 37.3,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 37.3,
+      "fin": 37.45,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 37.48,
+      "fin": 37.78,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 37.78,
+      "fin": 37.94,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "aún",
+      "inicio": 37.96,
+      "fin": 38.2,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "presume",
+      "inicio": 38.2,
+      "fin": 38.6,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 38.7,
+      "fin": 38.74,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 38.74,
+      "fin": 38.86,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "estantería",
+      "inicio": 38.86,
+      "fin": 39.47,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 39.53,
+      "fin": 39.7,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "montó",
+      "inicio": 39.7,
+      "fin": 40.06,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "él.",
+      "inicio": 40.06,
+      "fin": 40.48,
+      "frase": 9,
+      "clave": false
+    }
+  ]
+}

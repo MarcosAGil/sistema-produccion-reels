@@ -1,0 +1,72 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado justo. Los cuatro clips se reconocen como la misma estética de maqueta blanca con acento azul. Cada tema tiene su propia escena y los subtítulos están bien colocados (empiezan hacia y 310) y se leen. Terminal es el mejor resuelto y mueble y ahorro se entienden sin leer. Por debajo de la referencia de camiones fallan dos cosas: el acabado de ahorro (fondo lila sin base y sombras en franja que parecen un fallo) y lo quieto que está mueble desde el segundo 2. Antes de usar el look en serio, arregla la sombra y el suelo de ahorro y los materiales de agua y hielo.",
+  "revision_del_orquestador": "Aprobado. Blanco con acento azul muy limpio; subtítulos bien colocados.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "1,2 y 4,5",
+      "que": "La sombra de la moneda grande y de las torres es una franja plana y alargada que sale en horizontal hasta el borde derecho del encuadre. Parece un fallo de render, no una sombra. Hay que bajar la luz o girarla para que la sombra quede corta y pegada al objeto, o poner un plano de suelo que la recoja.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "0-6",
+      "que": "Es el único clip con fondo lila grisáceo, sin base ni mesa: los objetos flotan en un vacío con el horizonte desenfocado. Además, por debajo de la etiqueta 365 € no hay nada (la mitad inferior está vacía). Hay que poner la peana o mesa blanca como en los demás clips y bajar un poco el encuadre para que la pila apoye en algo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3,5-4,5",
+      "que": "Las monedas que caen pasan por detrás del subtítulo y asoman por encima de él, en la franja de arriba (y 250-500). Ensucian el rótulo. Hay que hacer que caigan desde más abajo o que aparezcan bajo la caja del subtítulo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3,5-6",
+      "que": "El «agua» de la balanza es un cubo azul translúcido: el agua no se reconoce como agua. El cubo de hielo es un bloque azul opaco y no parece hielo. Hay que poner el agua en un vaso o recipiente con el mismo volumen y dar al hielo un material blanquecino y translúcido con aristas biseladas. Además, en 4,8 la balanza sigue nivelada mientras el subtítulo dice «pesa»: tiene que inclinarse antes y más.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4,5-6",
+      "que": "La etiqueta «hielo» termina hacia x 960, pegada a la columna derecha que tapa Instagram. Hay que moverla a la izquierda o encima del cubo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "2-6",
+      "que": "Desde el segundo 2 la cámara y el decorado no cambian: solo cambia la pose del muñeco, así que cuatro de los seis fotogramas son casi iguales. Hay que añadir un movimiento de cámara (acercarse a la estantería al decir «torcido») y que la estantería se tuerza con más claridad, por ejemplo con un balda que se suelte o un indicador de inclinación.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0-6",
+      "que": "La planta del borde derecho es una masa blanca cortada por el encuadre y no se reconoce. La cabeza del muñeco tiene una marca rara que parece un ojo suelto. Hay que meter la planta entera en el encuadre o quitarla, y limpiar la cabeza.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "0,3",
+      "que": "En el primer fotograma el muñeco aparece cortado por el borde derecho y los paneles de la estantería salen sueltos y sin forma: no se lee qué pasa. Hay que empezar con el muñeco dentro del encuadre y las piezas reconocibles en el suelo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0-6",
+      "que": "El plano casi no cambia: la misma mesa y el mismo monitor, con un zoom leve. Todo el movimiento está en el texto. Por debajo del teclado (y 1500-1920) hay un vacío blanco. Hay que añadir un gesto, como una mano o un muñeco que teclee o carpetas que salgan del monitor, y apretar el encuadre.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

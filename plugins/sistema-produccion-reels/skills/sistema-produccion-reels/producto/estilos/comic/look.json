@@ -1,0 +1,36 @@
+{
+  "id": "comic",
+  "nombre": "Cómic",
+  "frase": "Dibujo 2D de tebeo: contorno grueso de tinta, colores planos y vivos, caras exageradas y el instante clave congelado sobre rayos amarillos.",
+  "para": [
+    "un momento o un instante que se cuenta (lo que pasó, el antes y el después)",
+    "personas en situaciones de todos los días",
+    "objetos y cosas de casa",
+    "pantallas, aplicaciones y avisos",
+    "cifras sencillas y comparaciones",
+    "procesos paso a paso",
+    "deporte y momentos famosos"
+  ],
+  "no_para": [
+    "mapas con calles de verdad",
+    "gráficas con muchos datos exactos",
+    "temas tristes, de duelo o de salud delicada",
+    "lo que pide fotografía o realismo",
+    "marcas que necesitan su logotipo o su color exacto"
+  ],
+  "motor": "svg",
+  "guiones": [
+    "explicativo",
+    "momento"
+  ],
+  "subtitulos": "comic",
+  "version": "1.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio, sacado del estilo jugada",
+    "url": "",
+    "licencia": "Ailendra Labs (lo propio); MIT (lo adaptado)",
+    "codigo_de_terceros": "moment-reel (MIT): la persona, las caras, los rayos, las líneas de velocidad, la flecha, el círculo, la cámara y las piezas de deporte del ejemplo, adaptados. Aviso en LICENCIA-moment-reel.txt",
+    "inspiracion": "el estilo jugada (un momento deportivo en dibujos 2D) y los tebeos de colores planos con trama de puntos"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 5,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado. Los cuatro clips se leen como la misma familia visual, el acabado está cerca de la referencia (glow, profundidad, grano suave) y la variedad entre temas es alta, con movimiento real en cada fila. Quedan dos defectos de encuadre de gravedad media (calendarios de ahorro y ventana de terminal saliéndose por los bordes en sus transiciones) y algunos detalles leves (doble aro de la moneda, marca roja suelta en mueble, meses casi invisibles). Conviene corregirlos antes de dar el look por cerrado, pero no impiden publicarlo.",
+  "revision_del_orquestador": "Aprobado. De los mejores: mismo look en todo, temas reconocibles solo con línea.",
+  "defectos_pendientes": [
+    {
+      "clip": "ahorro",
+      "segundo": "1.5 a 2.5",
+      "que": "Durante la entrada de los calendarios, la rejilla de 12 meses sale cortada por el borde derecho y baja hasta el borde inferior, dentro de la zona que tapa Instagram (por debajo de y 1440). Hay que hacer que los calendarios entren ya colocados dentro del área segura (x 80 a 1000, y 300 a 1400), o animar la entrada con escala o fundido en vez de desplazamiento desde fuera.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "3.3 a 3.8",
+      "que": "En el caos de fotos, la ventana aparece inclinada y se sale por el borde derecho y varias fotos quedan cortadas en la columna derecha (zona de botones de Instagram). Limitar la inclinación y el desorden para que ventana y fotos queden dentro de x 60 a 960.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2.0",
+      "que": "La moneda pequeña posada en el suelo se duplica con su reflejo y se leen dos aros superpuestos que parecen un fallo. Separar la moneda del reflejo (subirla un poco o atenuar el reflejo al 30 %) y darle algo más de tamaño para que la escena 'parece nada' no se vea vacía por error.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "4.2 a 5.5",
+      "que": "Aparece una rayita roja suelta flotando a la derecha de la estantería, sin relación visible con nada. Convertirla en una cota o un indicador de inclinación claro (línea de plomada con ángulo) o quitarla.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "4.5",
+      "que": "Las iniciales de los meses de la última fila (o, n, d) quedan casi invisibles y rozan y 1440. Subir la rejilla unos 40 px o dar más contraste a esas letras.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2.5 a 6",
+      "que": "La mitad inferior del encuadre queda como agua azul vacía. Aceptable, pero falta algo de detalle (burbujas o moléculas sueltas de agua líquida) para que no se sienta hueca frente a la referencia.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

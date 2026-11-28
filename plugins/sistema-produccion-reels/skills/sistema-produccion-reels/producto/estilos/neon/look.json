@@ -1,0 +1,36 @@
+{
+  "id": "neon",
+  "nombre": "Neón",
+  "frase": "Letreros de neón de verdad en una calle mojada de noche: todo lo que se enseña (personas, cosas, cifras, palabras y flechas) es un tubo de vidrio doblado, grueso, con núcleo blanco, halo de color y electrodos negros en las puntas, que se enciende con dos destellos, ilumina la pared casi negra que tiene detrás y se refleja en el suelo.",
+  "para": [
+    "cifras y datos con gancho",
+    "procesos y pasos (la luz corre por la flecha)",
+    "personas que hacen algo (figuras de letrero que cambian de pose)",
+    "objetos de todos los días",
+    "software, pantallas e interfaz",
+    "noche, ocio, hostelería, comercio de barrio, ciudad",
+    "un antes y un después (dos tubos que se alternan), algo que se rompe o se acaba"
+  ],
+  "no_para": [
+    "enseñar el aspecto real de un producto (color, textura, marca)",
+    "mucho texto en pantalla (un letrero dice pocas palabras)",
+    "temas graves o íntimos que piden calma y luz de día",
+    "mecanismos con muchas piezas pequeñas a la vez (el halo las junta)"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "neon",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "referencia",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "letreros de neón de calle de noche con lluvia (tubo de vidrio con columna de gas, electrodos pintados, tableros pintados, encendido con destellos, reflejo en charcos). Leída la descripción de estilo de la fuente lemo-opuscar «neon-tubes» (licencia mixta o no clara): solo inspiración visual; no se ha copiado ni código ni recursos ni sus personajes ni sus letreros. Todo, incluidas las letras de tubo, dibujado desde cero."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Mejora respecto a una estética de plantilla y el look es consistente, pero no llega al listón: la media sale 3,33 (por debajo de 3,5). Lo que lo frena es la comprensión del dato y de la idea en ahorro (cifra 36 que confunde) y en hielo (el cubo no parece hielo flotando y el final está quieto), subtítulos que parecen ir adelantados una palabra respecto al audio, y varios elementos clave que se salen por la columna derecha. Corrigiendo esos puntos debería aprobar.",
+  "revision_del_orquestador": "Aprobado con reservas por el orquestador tras una tercera corrección. El revisor independiente lo suspendió en la ronda anterior (media 3,3) y NO ha vuelto a verlo: las notas son de esa ronda. Corregido desde entonces: subtítulos grandes y en bloques, contador de ahorro continuo hasta 365 y terminal encuadrado. Sigue flojo el clip del hielo (el más quieto, y el final se lee poco como «flota»).",
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

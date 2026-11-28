@@ -1,0 +1,23 @@
+{
+  "titulo": "La moneda del Empire State",
+  "idioma": "es",
+  "estilo": "explicativo-3d",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "¿Y si tiras una moneda desde lo alto del Empire State y le da a alguien en la cabeza?", "clave": "moneda", "hook": true },
+    { "texto": "Mucha gente cree que lo mataría: son 380 metros de caída.", "dicho": "Mucha gente cree que lo mataría: son trescientos ochenta metros de caída.", "clave": "mataría", "hook": true },
+    { "texto": "Sin aire, llegaría abajo a más de 300 kilómetros por hora.", "dicho": "Sin aire, llegaría abajo a más de trescientos kilómetros por hora.", "clave": "300", "hook": true },
+    { "texto": "Pero hay aire.", "clave": "aire" },
+    { "texto": "Una moneda es plana y ligera, y el aire la frena enseguida.", "clave": "frena" },
+    { "texto": "A los 15 metros ya no acelera más: baja dando vueltas, como una hoja, a unos 40 kilómetros por hora.", "dicho": "A los quince metros ya no acelera más: baja dando vueltas, como una hoja, a unos cuarenta kilómetros por hora.", "clave": "hoja" },
+    { "texto": "Si te da, es como un capirotazo en la frente.", "clave": "capirotazo" },
+    { "texto": "Lo peligroso sería un boli: puede caer de punta, como una flecha, a más de 300 kilómetros por hora.", "dicho": "Lo peligroso sería un boli: puede caer de punta, como una flecha, a más de trescientos kilómetros por hora.", "clave": "boli" },
+    { "texto": "Así que la moneda no te mataría; el boli, sí podría.", "clave": "podría" },
+    { "texto": "Envíaselo a ese amigo que todavía se lo cree.", "clave": "cree" }
+  ]
+}

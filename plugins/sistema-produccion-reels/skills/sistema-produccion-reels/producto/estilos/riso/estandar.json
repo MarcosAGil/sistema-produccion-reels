@@ -1,0 +1,109 @@
+{
+  "subtitulos": {
+    "modo": "riso",
+    "y0": 1315,
+    "y1": 1425
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 300,
+    "y1": 1440
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 180,
+    "cosa_principal_pct": 45
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "pasos_por_segundo": 12
+  },
+  "imprenta": {
+    "papel": [
+      241.5,
+      235.5,
+      226.5
+    ],
+    "tintas": {
+      "turquesa": [
+        54,
+        137,
+        171
+      ],
+      "rosa": [
+        220,
+        68,
+        160
+      ],
+      "amarillo": [
+        238,
+        222,
+        30
+      ]
+    },
+    "angulos": {
+      "turquesa": 15,
+      "rosa": 75,
+      "amarillo": 45
+    },
+    "trama_px": {
+      "fina": 7,
+      "mundo": 10.8,
+      "campo": 14,
+      "gorda": 26
+    },
+    "desregistro_px": {
+      "rosa": [
+        4,
+        -3
+      ],
+      "amarillo": [
+        -3,
+        4
+      ]
+    },
+    "faltas_de_tinta_pct": 0.6
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "negro puro (#000) o blanco puro: el oscuro son las tres tintas y el blanco es papel",
+    "un color que no sale de las tres tintas (RGB a mano, degradados lisos, sombras difuminadas, desenfoques)",
+    "una zona del fondo sin campo impreso (se ve negro al mover la cámara)",
+    "puntos de la trama que no se mueven con el dibujo al mover la cámara",
+    "un resplandor en la capa de las cosas (se convierte en un círculo que tapa el fondo)",
+    "un tramo de más de 1 s en el que solo cambia una cifra o un rótulo",
+    "lo claro sobre lo claro sin contorno oscuro",
+    "algo importante entre y 1300 y 1440 (lo tapa el subtítulo)",
+    "un fondo grande liso a pantalla llena (sin degradado)"
+  ],
+  "objetivos": [
+    "la cosa principal ocupa del 55 al 70 % del ancho",
+    "tres términos (fondo, medio, primer término) o una cosa que llena la pantalla",
+    "el tercio de abajo con suelo con textura o primer término, nunca vacío",
+    "degradado de puntos en los fondos grandes",
+    "en cada plano se ven las tres tintas y al menos una sobreimpresión (coral, verde, azul tinta u oscuro)",
+    "flecos de desregistro visibles en los bordes oscuros",
+    "cada plano con una composición distinta de las seis de la guía",
+    "un rótulo impreso solo para lo que el subtítulo no dice"
+  ],
+  "composicion": {
+    "suelo_y": [
+      1150,
+      1290
+    ],
+    "protagonista_ancho_pct": [
+      55,
+      70
+    ],
+    "libre_para_subtitulo": {
+      "x0": 130,
+      "x1": 950,
+      "y0": 1300,
+      "y1": 1440
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "titulo": "Paso uno para que tu tienda online cargue antes: fotos en WebP",
+  "idioma": "es",
+  "estilo": "profesor",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    {
+      "texto": "¿Tu tienda online tarda más de tres segundos en cargar?",
+      "clave": "segundos",
+      "hook": true
+    },
+    {
+      "texto": "En el móvil, se va el 53 % de las visitas.",
+      "dicho": "En el móvil, se va el cincuenta y tres por ciento de las visitas.",
+      "clave": "visitas",
+      "hook": true
+    },
+    {
+      "texto": "Paso uno: pasa tus fotos a WebP.",
+      "dicho": "Paso uno: pasa tus fotos a web pe.",
+      "clave": "WebP"
+    },
+    {
+      "texto": "Pesan entre un 25 y un 34 % menos, con la misma calidad.",
+      "dicho": "Pesan entre un veinticinco y un treinta y cuatro por ciento menos, con la misma calidad.",
+      "clave": "menos"
+    }
+  ]
+}

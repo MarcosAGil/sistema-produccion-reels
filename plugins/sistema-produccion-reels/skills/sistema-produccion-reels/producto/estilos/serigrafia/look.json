@@ -1,0 +1,36 @@
+{
+  "id": "serigrafia",
+  "nombre": "Serigrafía",
+  "frase": "Cartel serigrafiado: de 4 a 6 tintas planas y opacas de borde duro sobre papel crema, volumen en bandas (nunca degradados), registro un poco movido con medias lunas de papel, letra condensada enorme y todo lo que aparece lo imprime una pasada de rasqueta.",
+  "para": [
+    "lugares, rutas y viajes (un barrio, una entrega, un recorrido)",
+    "datos y cifras de un negocio, contados como un cartel",
+    "cómo funciona algo (procesos, pasos, mecanismos)",
+    "personas y hábitos (en silueta)",
+    "productos y objetos de todos los días",
+    "apps y software, resueltos en bloques planos",
+    "anuncios, lanzamientos, fechas y precios"
+  ],
+  "no_para": [
+    "lo que necesita realismo de producto o fotografía",
+    "mucho texto pequeño o capturas de pantalla legibles",
+    "caras con expresión fina (las personas son siluetas)",
+    "temas graves que piden una estética sin color"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "serigrafia",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "referencia",
+    "url": "",
+    "licencia": "Ailendra Labs (todo escrito desde cero)",
+    "codigo_de_terceros": "no",
+    "inspiracion": "silkscreen-poster de la fuente lemo-opuscar (_lab/inventario.json): solo se miró su STYLE.md y su fotograma para la estética (paleta por papeles, bandas, registro, rasqueta). Licencia mixta o no clara: no se copió ni código ni recursos. Letras OFL ya presentes en el laboratorio (Anton, Montserrat, JetBrains Mono)."
+  }
+}

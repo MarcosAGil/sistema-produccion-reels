@@ -1,0 +1,32 @@
+{
+  "id": "voxel",
+  "nombre": "Voxel",
+  "frase": "Maqueta de cubos de color liso con luz de estudio.",
+  "para": [
+    "procesos que se montan paso a paso",
+    "cifras grandes y comparaciones",
+    "personas y objetos de todos los días",
+    "pantallas e interfaces",
+    "explicaciones ligeras con aire de maqueta"
+  ],
+  "no_para": [
+    "historias que inquietan o temas graves",
+    "lo que necesita aspecto de foto o de producto real",
+    "marcas, personajes o mundos de un videojuego concreto"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo",
+    "momento"
+  ],
+  "subtitulos": "voxel",
+  "version": "2.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "fuente externa",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "licencia": "MIT (claude-animation-skills, Artem Novitckii); el resto, Ailendra Labs",
+    "codigo_de_terceros": "sí: la caída de bloques con rebote, el polvo, el humo y la vuelta de cámara están adaptados del template.html de claude-animation-skills (MIT): LICENCIA-claude-animation-skills.txt. Letras Inter Tight y JetBrains Mono (OFL, motor/fonts/).",
+    "inspiracion": "maquetas de vóxeles de ilustración de estudio: cubos de color liso, paleta corta y luz cálida; sin nombres, personajes, texturas ni paisajes de ningún juego"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bauhaus",
+  "nombre": "Bauhaus",
+  "frase": "Póster cinético de escuela de diseño impreso en papel crema: círculos, cuartos de círculo, cuadrados, triángulos y barras en rojo, amarillo, azul y negro sobre una rejilla de módulos a la vista, que se mueven a golpes, en módulos enteros y sin rebote; personas, objetos y cifras se construyen con esas mismas formas.",
+  "para": [
+    "cómo funciona algo (procesos, pasos, mecanismos)",
+    "cifras y proporciones de un negocio (el área es la cantidad)",
+    "personas y hábitos contados con figuras de taller",
+    "objetos de todos los días y productos",
+    "apps, webs y software (pantallas e interfaz hechas de bloques)",
+    "ideas, principios y comparaciones"
+  ],
+  "no_para": [
+    "historias que inquietan o temas graves (la paleta es alegre y mecánica)",
+    "realismo de producto, caras reconocibles o fotografía",
+    "lo que necesita mucho texto en pantalla"
+  ],
+  "motor": "canvas",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "bauhaus",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "adaptado",
+    "url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "licencia": "Ailendra Labs; la pasada de prensa adapta código MIT de mg-styles-15 (Vincentwei1021)",
+    "codigo_de_terceros": "motor/src/prensa.js adapta la pasada «press» (papel, dientes, densidad de tinta, desregistro de planchas, viñeta y grano) de demos/09-bauhaus/film.js de mg-styles-15, licencia MIT: LICENCIA-mg-styles-15.txt",
+    "inspiracion": "mg-styles-15, estilo 09 «Geometric / Bauhaus Motion» (paleta, módulo de 120 px, golpe de 0,5 s, curva sin rebote, marcas de registro); lemo-opuscar, estilo «bauhaus-shapes», solo mirado (la forma es la cantidad, papeles fijos por forma, la letra que sale de su ranura), sin copiar nada"
+  }
+}

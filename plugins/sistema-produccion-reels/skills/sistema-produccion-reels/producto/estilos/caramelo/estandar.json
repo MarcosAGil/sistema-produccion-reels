@@ -1,0 +1,147 @@
+{
+  "subtitulos": {
+    "modo": "caramelo",
+    "archivo": "subtitulos.mjs",
+    "y0": 1205,
+    "y1": 1430,
+    "centro": 1316,
+    "tam": 90,
+    "ancho_max": 800,
+    "franja": null,
+    "legible_por": "tinta ciruela con contorno claro de 16 px; clave en pastilla opaca con borde; opaca desde el primer fotograma",
+    "x0": 140,
+    "x1": 940,
+    "anticipo_s": 0.03,
+    "anticipo_max_s": 0.08,
+    "bloque_palabras": [
+      2,
+      4
+    ],
+    "bloque_letras_max": 24,
+    "cortas": "pegadas a la siguiente y salen con ella"
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 300,
+    "y1": 1200,
+    "instagram": "nada por encima de y 270, por debajo de y 1440 ni en x > 950 desde y 1050"
+  },
+  "minimos": {
+    "texto_px": 44,
+    "cifra_px": 140,
+    "cosa_principal_pct": 45,
+    "margen_borde_px": 60
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "algo_nuevo_por_frase": 1
+  },
+  "camara": {
+    "fov": [
+      22,
+      32
+    ],
+    "fov_normal": 26,
+    "centro_y": 780,
+    "mira": "en el centro de lo que se enseña, no en su base",
+    "distancia": "distanciaCabe(ancho, alto, fov): en vertical manda el ancho (0,26 × distancia con fov 26)",
+    "llena_ancho": 0.8,
+    "apertura_dof": [
+      0.0015,
+      0.005
+    ],
+    "apertura_normal": 0.0025,
+    "golpe_pct": 3.5,
+    "cola_larga": "80 % del recorrido en el primer 20 % del tramo"
+  },
+  "luz": {
+    "caja": 1.5,
+    "contraluz": 1.1,
+    "relleno": 0.3,
+    "hemisferio": 0.4,
+    "brillo_propio_ciclorama": 0.22,
+    "tono": "NeutralToneMapping",
+    "oclusion": 0.85,
+    "bloom": 0.2,
+    "umbral_bloom": 1.02,
+    "vineta": 0.26,
+    "grano": 0.03,
+    "saturacion": 1.08
+  },
+  "paleta": {
+    "fondo": "#F1E4EC",
+    "fondo_alto": "#E4D4EE",
+    "suelo": "#F4E6F0",
+    "chicle": "#FF5AA6",
+    "fresa": "#FF6F91",
+    "melocoton": "#FFB08A",
+    "crema": "#EBDCCD",
+    "lila": "#C6B9F3",
+    "lavanda": "#B7A6EC",
+    "menta": "#9FE3C8",
+    "cielo": "#A9CDFB",
+    "mantequilla": "#FFE08A",
+    "nube": "#FBF6F8",
+    "ciruela": "#4A2E4E",
+    "noche": "#2A1830"
+  },
+  "movimiento": {
+    "muelle": {
+      "fuerza": 0.32,
+      "frec": 3.4,
+      "amort": 5.2
+    },
+    "caida_s": 0.55,
+    "entre_letras_s": 0.12
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram (por encima de y 270, por debajo de y 1440, x > 950 desde y 1050)",
+    "algo importante dentro de la franja de los subtítulos (y 1228-1408)",
+    "algo importante cortado por el borde (una letra hinchada, una mano, una cifra): margen de 60 px",
+    "suelo o fondo quemado a blanco (luz de más: la caja pasa de 2)",
+    "una raya recta en el suelo donde cambia el tono (el borde de la sombra: sube 'sombra' en makeStage)",
+    "rectángulos claros alrededor de algo transparente (un material sin depthWrite que no se esconde en la oclusión)",
+    "el campo de cápsulas que se acaba a la vista (su 'delante' no pasa la cámara)",
+    "una arista viva o un detalle fino (todo es redondo y gordo)",
+    "más de un color vivo por plano compitiendo con el héroe",
+    "fondo negro o gris (el estudio siempre es pastel)",
+    "un plano quieto del todo más de 1,5 s",
+    "una marca o un logo real",
+    "algo que cae o se para por encima de y 300 (lo tapa Instagram)",
+    "un vidrio dentro de otro vidrio (no se ve: lo de dentro, hielo() o liquido())",
+    "una palabra de subtítulo medio transparente (sale opaca, solo bota)",
+    "la imagen no hace lo que dice la voz (se tuerce, se ordena, se llena: se ve en su palabra)",
+    "objetos abstractos (discos, bolas) donde el tema pide una cosa reconocible",
+    "el hielo blanco y mate (se lee como una nube de azúcar): mat.hielo() con su núcleo y sus cantos",
+    "blanco sobre blanco: una carcasa, un mueble o una pantalla clara grande sobre el estudio claro",
+    "un símbolo hinchado deformado o con estela (relieve bajo y enfocado)",
+    "un primer fotograma con media pantalla vacía",
+    "una cifra o una pieza que cae cruzando otras en la pantalla",
+    "una palabra corta sola en el subtítulo («y», «el», «en»)",
+    "un subtítulo que sale antes de que la voz lo diga (más de 0,08 s)",
+    "una cifra larga que se lee a trozos mientras la voz la dice (es un contador: cifraViva + cuenta)",
+    "algo que sale por un lado del cuadro en vertical (en vertical manda el ancho: apila en el alto)"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla cuando se nombra",
+    "un solo vivo (rosa chicle u otro) para lo importante; el resto, pastel",
+    "la palabra o la cifra clave, hinchada en 3D, cae y bota en la palabra en que la dice la voz",
+    "algo blando se aplasta y vuelve en cada frase (muelle)",
+    "desenfoque de fondo visible en los planos cercanos",
+    "la cámara llega con cola larga y nunca se para del todo",
+    "el tercio de abajo (y 1000 a 1220) con algo: la cosa, su peana o primer término desenfocado",
+    "cada corte se nota desde su primer fotograma (otro suelo, otra escala, otro ángulo o otro relleno)",
+    "cada tema con su suelo (liso, baldosas, placa o clones); el campo de clones, como mucho en uno de cada tres vídeos",
+    "un contador sube sin saltos y llega en la última palabra de su número, y lo que cuenta crece con él",
+    "el hielo se lee como hielo (aristas que brillan, grietas, núcleo frío) y, si se congela, se ve pasar de agua a hielo"
+  ],
+  "suelos": {
+    "liso": "makeStage()",
+    "baldosas": "campo({ forma: 'losa', paso: 0.6 a 0.7, onda: { alto: 0 } })",
+    "clones": "campo({ forma: 'capsula' | 'bola' })",
+    "placa": "placaBlanda({ w, l, r })",
+    "regla": "uno por tema; el campo de clones, la sorpresa, no el decorado de siempre"
+  }
+}

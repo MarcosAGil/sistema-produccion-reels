@@ -1,0 +1,78 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 3,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado justo. El look se reconoce, tiene oficio y vale para varios temas: cada clip tiene su decorado (telón, estanque, habitación, pared de ladrillo) y en cada fila pasan cosas. Lo más flojo es que el tema se entienda sin leer. Hielo pierde la idea en la segunda mitad y tiene un elemento raro sobre la cara de la gota. Ahorro desincroniza el contador con la voz y su hucha es ambigua. Terminal parece un ordenador genérico. Ninguno de estos fallos es grave, pero hay que arreglar los tres de gravedad media antes de dar el look por bueno.",
+  "revision_del_orquestador": "Aprobado. Dibujo animado antiguo con personajes propios (objetos con cara).",
+  "defectos_pendientes": [
+    {
+      "clip": "hielo",
+      "segundo": "2,5",
+      "que": "La gota tiene pegada sobre los ojos una forma blanca arrugada, como un papel o un cristal de hielo roto, que le tapa media cara y parece un fallo de render. Si es el inicio de la congelación, que salga como escarcha que avanza desde los bordes del cuerpo y no tape los ojos. Si no lo es, quitarla.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "3 a 6",
+      "que": "La segunda mitad pasa en una caja abstracta con carámbanos: el cubo crece y sube una flecha, pero no se ve agua ni que el hielo flote. Sin subtítulo no se entiende la explicación (se expande, pesa menos por volumen, flota). Hay que cerrar volviendo al agua: el cubo flotando con una parte fuera, o al lado un vaso de agua líquida y el cubo más grande, que se vea que ocupa más.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3,5 a 5",
+      "que": "El contador no va con la voz: con «trescientos» marca 195 y con «trescientos sesenta» marca 347. Llega a 365 justo en «cinco», pero antes parece un número suelto que no cuadra. Hay que sincronizarlo con lo que se dice, o hacerlo correr antes para que esté en 300 al decir «trescientos».",
+      "gravedad": "media"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "2 a 5",
+      "que": "La hucha (un tarro con tapa y ranura) se confunde con una lata o un cubo, y el calendario de la pared está en blanco y cortado por el borde izquierdo. Hay que dibujar el tarro de cristal más claro, con las monedas apiladas bien visibles dentro y la ranura marcada, y poner en el calendario un número de día o tachaduras que vayan pasando. Además, meterlo entero dentro del encuadre.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "1,5",
+      "que": "El subtítulo parte en dos líneas y deja «EL» solo en la segunda («ESCRIBES UNA FRASE EN / EL»). Hay que equilibrar el corte, por ejemplo «ESCRIBES UNA FRASE / EN EL», o bajar un punto el tamaño para que entre en una línea.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 3",
+      "que": "La «terminal» es un monitor genérico. El símbolo > ayuda, pero sin subtítulo podría ser cualquier ordenador. Hay que poner la pantalla oscura con texto claro tipo consola, con varias líneas de prompt, para que se lea terminal a la primera.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "varios (ahorro 4,5; mueble 5; terminal 5)",
+      "que": "La raya vertical blanca de película vieja cae casi siempre en el centro y cruza el rótulo del subtítulo, las caras y la pantalla (en terminal 5 parte «RESTO.» en dos). Hay que desplazarla a posiciones aleatorias lejos del centro, hacerla más tenue o que no pase por encima del rótulo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "5",
+      "que": "El personaje queda pegado al borde izquierdo: el brazo levantado se sale del encuadre y la ventana de detrás queda cortada. Hay que mover el grupo unos 60 a 80 px a la derecha o reducir el brazo levantado.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro / terminal",
+      "segundo": "1 y 5",
+      "que": "Los guantes derechos y los engranajes llegan hasta el borde derecho, en la columna de botones de Instagram. No es contenido clave, pero conviene dejar unos 140 px libres a la derecha y estrechar un poco la pose.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "todo el clip",
+      "que": "El tercio inferior (más o menos de y 1300 a 1920) es casi siempre suelo vacío, y la composición pesa arriba. Respeta la zona que tapa Instagram, pero se podría rellenar con algo de atrezo, sombras o elementos del suelo para que no parezca sin terminar.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 0,
+  "fecha": "2026-11-28",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

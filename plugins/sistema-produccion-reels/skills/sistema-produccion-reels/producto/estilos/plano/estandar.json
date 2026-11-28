@@ -1,0 +1,108 @@
+{
+  "subtitulos": {
+    "modo": "plano",
+    "y0": 320,
+    "y1": 480,
+    "mayuscula_px": 50,
+    "palabra_entera_s": 0.08,
+    "anticipo_s": 0.05,
+    "max_palabras": 5,
+    "letras_objetivo": 18,
+    "huerfano_min_letras": 9
+  },
+  "zona_util": {
+    "x0": 60,
+    "x1": 950,
+    "y0": 510,
+    "y1": 1440,
+    "medida": "en pantalla, con el zoom más cerrado de cada plano (K.aPantalla)",
+    "y_min_hoja_con_zoom_1_15": 620
+  },
+  "minimos": {
+    "texto_px": 26,
+    "nota_px": 30,
+    "cifra_px": 120,
+    "cosa_principal_pct": 45,
+    "subtitulo_mayuscula_px": 50,
+    "rotulo_secundario_mayuscula_px": 26,
+    "cajetin_px": 30
+  },
+  "pesos_px": {
+    "contorno": 4.6,
+    "detalle": 3,
+    "fina": 2,
+    "pelo": 1.3
+  },
+  "paleta": {
+    "papel": "#1B3F86",
+    "papel_oscuro": "#122D66",
+    "papel_claro": "#2D5CAA",
+    "tinta": "#E7F0F9",
+    "apagado": "#9FBCE3",
+    "acento_sello": "#E2483A"
+  },
+  "ritmo": {
+    "quietud_max_s": 1.5,
+    "plano_min_s": 1.2,
+    "dibujo_figura_s": [
+      0.8,
+      1.5
+    ],
+    "antes_de_la_palabra_s": 0.22,
+    "paso": 2,
+    "dibujo_antes_del_corte_s": [
+      0.35,
+      0.65
+    ],
+    "borrar_numero_viejo_tras_s": [
+      0.6,
+      1
+    ]
+  },
+  "defectos": [
+    "texto donde lo tapa Instagram",
+    "subtítulo que no se lee",
+    "algo importante cortado por el borde",
+    "un color que no es azul ni blanco (salvo el sello, una vez)",
+    "una línea de un grosor que no es uno de los cuatro pesos",
+    "sombreado 3D, degradados de volumen o perspectiva cónica",
+    "algo que aparece de golpe en vez de dibujarse",
+    "un plano sin la hoja de cianotipo (K.fondo) o sin acabado",
+    "una nota o una cota que se corta por el borde o tapa la figura",
+    "la mesa o un borde de la hoja a la vista (franjas oscuras)",
+    "el primer fotograma de un plano casi vacío",
+    "un subtítulo que se lee a trozos",
+    "un objeto que no se reconoce sin el subtítulo",
+    "una cifra que cuenta y no casa con la palabra que la dice",
+    "un rótulo secundario de menos de 26 px de mayúscula (cajetín, título de figura, escala)",
+    "una apertura que no se entiende sin la voz (metáfora en vez del objeto con su cota)",
+    "un valor o un texto del revés"
+  ],
+  "objetivos": [
+    "la cosa principal llena media pantalla",
+    "cada figura con al menos una anotación de plano (cota, globo, llamada, eje o corte)",
+    "orden de delineante: ejes, contorno, detalle, rayado, cotas, rótulos",
+    "algo se dibuja o se mueve en cada momento",
+    "papel visible en el 55-65 % del encuadre",
+    "cada figura en su sitio de la hoja (K.sitio), distinto del de otros vídeos",
+    "el pie de la lámina (cajetín y escala) en cada figura",
+    "lo que puede confundirse, con su material y su llamada"
+  ],
+  "camara": {
+    "empuje_por_plano": [
+      0.1,
+      0.2
+    ],
+    "primer_plano_z": [
+      1.8,
+      2.2
+    ],
+    "plano_general_z": [
+      0.85,
+      0.95
+    ],
+    "hoja_cubre_siempre_la_pantalla": true,
+    "sitios": 9,
+    "un_sitio_por_figura": true
+  }
+}

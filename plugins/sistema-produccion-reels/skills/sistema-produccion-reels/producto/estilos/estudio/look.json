@@ -1,0 +1,33 @@
+{
+  "id": "estudio",
+  "nombre": "Estudio",
+  "frase": "Objetos 3D realistas en un estudio oscuro sin esquinas, con luz de catálogo, etiquetas con su línea, cifras y cotas.",
+  "para": [
+    "objetos y productos por dentro o por fuera",
+    "comparar cosas o cantidades",
+    "algo que se monta, se abre o se mueve",
+    "personas y gestos de todos los días (maniquí)",
+    "pantallas, software e interfaces",
+    "cifras, porcentajes y procesos paso a paso"
+  ],
+  "no_para": [
+    "historias que inquietan o dan miedo",
+    "paisajes, ciudades y sitios reales (el estudio no es un sitio)",
+    "lo que pide caras, emociones finas o un personaje con nombre",
+    "dibujos planos o tono infantil"
+  ],
+  "motor": "three",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "estudio",
+  "version": "1.0.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "sacado del estilo despiece (estilos/despiece/): su estudio, su luz y sus etiquetas, generalizados a cualquier tema; la fotografía de producto de catálogo"
+  }
+}

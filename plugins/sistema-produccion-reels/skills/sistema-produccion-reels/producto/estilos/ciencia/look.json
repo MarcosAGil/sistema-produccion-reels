@@ -1,0 +1,33 @@
+{
+  "id": "ciencia",
+  "nombre": "Ciencia",
+  "frase": "Ilustración vectorial plana con degradados vivos y cosas con cara.",
+  "para": [
+    "datos sorprendentes",
+    "mecanismos",
+    "objetos de todos los días",
+    "dinero y cifras",
+    "procesos",
+    "aplicaciones y pantallas",
+    "gente haciendo cosas"
+  ],
+  "no_para": [
+    "historias que inquietan",
+    "temas tristes o de duelo",
+    "tono serio de marca"
+  ],
+  "motor": "svg",
+  "guiones": [
+    "explicativo"
+  ],
+  "subtitulos": "ciencia",
+  "version": "2.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "partes del motor SVG (relleno, luz, texto, cámara) adaptadas de science-shorts-studio, licencia MIT: LICENCIA-science-shorts-studio.txt",
+    "inspiracion": "los explicativos de ciencia en ilustración plana con objetos con cara"
+  }
+}

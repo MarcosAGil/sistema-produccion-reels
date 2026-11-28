@@ -1,0 +1,15 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 4,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 3,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. Las cuatro piezas se reconocen sin duda como la misma estética: línea blanca con brillo sobre cianotipo y el sistema de NOTA, FIG y cajetín. Hielo, mueble y terminal se entienden a la primera y se mueven bien (el cubo cae y flota, la balanza se inclina, la estantería se monta y se tuerce, aparecen engranajes y lista). Lo más flojo es la apertura de ahorro, con piezas cortadas y cotas que se pisan; también que la maqueta sea idéntica en los cuatro clips y que el cajetín acabe en la franja inferior que tapa Instagram. Nada de esto impide leer el subtítulo ni entender el tema, pero conviene arreglarlo antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado tras una corrección posterior a la revisión independiente: subtítulos más grandes y enteros, cajetín legible y apertura de ahorro clara (la moneda como plano técnico con su cota).",
+  "fecha": "2026-11-28",
+  "aviso": "Las notas del revisor son de antes de la última corrección. Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

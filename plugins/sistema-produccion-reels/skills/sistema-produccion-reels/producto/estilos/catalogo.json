@@ -1,0 +1,1397 @@
+[
+  {
+    "id": "acuarela",
+    "nombre": "Acuarela",
+    "frase": "Página de cuaderno de campo que se pinta sola: manchas translúcidas sobre papel de algodón cálido, lápiz fino debajo y notas a pluma al lado.",
+    "para": [
+      "mecanismos y procesos explicados con calma",
+      "objetos de casa y productos",
+      "personas y hábitos",
+      "cifras y comparaciones sencillas",
+      "lugares, rutas y naturaleza",
+      "pantallas e interfaz contadas como un apunte"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "ritmo frenético o de impacto",
+      "producto de lujo con acabado fotográfico",
+      "código o datos muy densos"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "acuarela",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "lemo-opuscar",
+      "url": "",
+      "licencia": "Ailendra Labs (escrito desde cero; la fuente, de licencia mixta o no clara, solo como inspiración visual)",
+      "codigo_de_terceros": "no",
+      "inspiracion": "estilo «watercolor» de lemo-opuscar (_lab/fuentes/lemo-opuscar/repo/styles/watercolor/STYLE.md y su póster): papel de algodón, pinceladas translúcidas con cerdas y pincel seco, manchas que se extienden, notas con guía de pluma, cuaderno de campo naturalista. No se ha copiado código ni recursos."
+    },
+    "carpeta": "acuarela",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "aurora",
+    "nombre": "Aurora",
+    "frase": "Tarjetas y cosas de cristal esmerilado con filo de luz sobre manchas de aurora violeta, azul, cian y magenta que derivan despacio en un fondo índigo casi negro; líneas e iconos de luz clara, cifras grandes y ligeras, todo lento.",
+    "para": [
+      "tecnología, apps, software e inteligencia artificial",
+      "cifras y datos que se cuentan con calma",
+      "cómo funciona algo (procesos y pasos)",
+      "objetos de todos los días por dentro o en uso",
+      "personas y hábitos (bienestar, descanso, rutinas)",
+      "producto y servicios con acabado de marca"
+    ],
+    "no_para": [
+      "historias con mucha acción o golpes (el look es lento a propósito)",
+      "temas graves o de época (es un look de producto actual)",
+      "lo que pide textura física, suciedad o realismo fotográfico"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "momento",
+      "historia"
+    ],
+    "subtitulos": "aurora",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "adaptado",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "licencia": "Ailendra Labs; la aurora, el cristal esmerilado, la lente y los valores de color adaptan el código MIT de mg-styles-15 (demo 12, aurora y cristal)",
+      "codigo_de_terceros": "motor/src/luz.js (la aurora: manchas gaussianas, cobertura y calor donde se solapan, de FS_AURORA), motor/src/cristal.js (el cristal y la lente, de FS_CARD y FS_LENS) y los colores de motor/src/base.js y motor/src/interfaz.js adaptan a canvas 2D fórmulas y valores de demos/12-aurora-glass/ (shaders.js y main.js) de mg-styles-15 (Vincentwei1021), licencia MIT: LICENCIA-mg-styles-15.txt",
+      "inspiracion": "mg-styles-15, estilo 12 («Gradient Blur (Aurora) & Glassmorphism», el cristal líquido de las presentaciones de producto de IA de 2025-2026). Sin textos, nombres, marca ni composición de la fuente; la Sora y la HarmonyOS Sans de la fuente se cambiaron por Montserrat ligera (OFL, ya en estilos/kit/node_modules/@fontsource) e Inter"
+    },
+    "carpeta": "aurora",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.2"
+  },
+  {
+    "id": "bauhaus",
+    "nombre": "Bauhaus",
+    "frase": "Póster cinético de escuela de diseño impreso en papel crema: círculos, cuartos de círculo, cuadrados, triángulos y barras en rojo, amarillo, azul y negro sobre una rejilla de módulos a la vista, que se mueven a golpes, en módulos enteros y sin rebote; personas, objetos y cifras se construyen con esas mismas formas.",
+    "para": [
+      "cómo funciona algo (procesos, pasos, mecanismos)",
+      "cifras y proporciones de un negocio (el área es la cantidad)",
+      "personas y hábitos contados con figuras de taller",
+      "objetos de todos los días y productos",
+      "apps, webs y software (pantallas e interfaz hechas de bloques)",
+      "ideas, principios y comparaciones"
+    ],
+    "no_para": [
+      "historias que inquietan o temas graves (la paleta es alegre y mecánica)",
+      "realismo de producto, caras reconocibles o fotografía",
+      "lo que necesita mucho texto en pantalla"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "bauhaus",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "adaptado",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "licencia": "Ailendra Labs; la pasada de prensa adapta código MIT de mg-styles-15 (Vincentwei1021)",
+      "codigo_de_terceros": "motor/src/prensa.js adapta la pasada «press» (papel, dientes, densidad de tinta, desregistro de planchas, viñeta y grano) de demos/09-bauhaus/film.js de mg-styles-15, licencia MIT: LICENCIA-mg-styles-15.txt",
+      "inspiracion": "mg-styles-15, estilo 09 «Geometric / Bauhaus Motion» (paleta, módulo de 120 px, golpe de 0,5 s, curva sin rebote, marcas de registro); lemo-opuscar, estilo «bauhaus-shapes», solo mirado (la forma es la cantidad, papeles fijos por forma, la letra que sale de su ranura), sin copiar nada"
+    },
+    "carpeta": "bauhaus",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "caramelo",
+    "nombre": "Caramelo",
+    "frase": "Render 3D pastel de estudio: ciclorama rosa lila sin esquinas, luz de caja grande y blanda, todo de gominola, plástico brillante, goma y cromo, palabras y cifras hinchadas como globos, cosas que caen y botan, y poca profundidad de campo.",
+    "para": [
+      "datos y cifras dichos con gracia (la cifra cae y bota)",
+      "objetos de todos los días y productos de consumo",
+      "procesos y pasos (un camino de peanas, flechas de churro)",
+      "personas sencillas que hacen algo (muñecos de goma)",
+      "apps, pantallas y software amable",
+      "algo por dentro (despiece de capas)"
+    ],
+    "no_para": [
+      "historias que inquietan, tristes o de luto",
+      "temas que piden seriedad técnica o médica estricta",
+      "sitios reales, mapas y paisajes (el estudio no es un sitio)",
+      "caras expresivas o un personaje concreto con parecido"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "caramelo",
+    "version": "1.3.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "referencia: estilo «3D render» de mg-styles-15 (prompts/04-3d-render.md y su demo), leído como tipo de imagen",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "licencia": "Ailendra Labs; partes adaptadas con licencia MIT",
+      "codigo_de_terceros": "Adaptado de mg-styles-15 (MIT, LICENCIA-mg-styles-15.txt): la deformación de gominola (aplastar como barril y doblar la punta, en motor/src/formas.js, hacerGelatina) y los números del acabado (viñeta ciruela, grano, golpe de cámara del 3,5 % en 6 fotogramas, empuje final). La demo original es un render de Blender: el motor three.js, el ciclorama, el campo, lo hinchado, las personas y todo lo demás es propio.",
+      "inspiracion": "el render de producto pastel de estudio con materiales de golosina y campos de clones (tipo de imagen, no una obra)"
+    },
+    "carpeta": "caramelo",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.3"
+  },
+  {
+    "id": "cel",
+    "nombre": "Cel",
+    "frase": "Dibujo animado a mano: tinta negra que hierve sobre papel crema, colores planos descuadrados en rojo tomate y amarillo, manchas de acuarela redondas detrás.",
+    "para": [
+      "explicar cómo funciona algo",
+      "personas y hábitos",
+      "cifras y comparaciones",
+      "procesos paso a paso",
+      "objetos de todos los días",
+      "pantallas y aplicaciones",
+      "ideas de negocio con humor"
+    ],
+    "no_para": [
+      "historias que inquietan o tristes de verdad",
+      "producto real con su aspecto exacto",
+      "lujo o acabado fotográfico",
+      "datos con muchas cifras a la vez"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "cel",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "externo",
+      "url": "_lab/fuentes/mg-styles-15 (prompts/05-cel-boil.md y demos/05-cel-boil)",
+      "licencia": "Ailendra Labs (con código adaptado de mg-styles-15, MIT)",
+      "codigo_de_terceros": "motor/src/tinta.js adapta el pincel de demos/05-cel-boil/js/engine.js de mg-styles-15 (MIT): spline, remuestreo, hervor por campo de ruido con semilla, contorno de grosor variable con puntas, trazo cerrado en dos pasadas y hachuras; aviso en LICENCIA-mg-styles-15.txt. El ruido simplex, el papel y todo lo demás está escrito desde cero.",
+      "inspiracion": "animación cel dibujada a mano con line boil (estilo 05 de mg-styles-15): papel crema con grano, tinta negra viva, rojo tomate y amarillo sol, efectos cel (chispas, humo, rayas de velocidad), etiquetas de papel a lápiz rojo"
+    },
+    "carpeta": "cel",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "ciencia",
+    "nombre": "Ciencia",
+    "frase": "Ilustración vectorial plana con degradados vivos y cosas con cara.",
+    "para": [
+      "datos sorprendentes",
+      "mecanismos",
+      "objetos de todos los días",
+      "dinero y cifras",
+      "procesos",
+      "aplicaciones y pantallas",
+      "gente haciendo cosas"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "temas tristes o de duelo",
+      "tono serio de marca"
+    ],
+    "motor": "svg",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "ciencia",
+    "version": "2.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "partes del motor SVG (relleno, luz, texto, cámara) adaptadas de science-shorts-studio, licencia MIT: LICENCIA-science-shorts-studio.txt",
+      "inspiracion": "los explicativos de ciencia en ilustración plana con objetos con cara"
+    },
+    "carpeta": "ciencia",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "comic",
+    "nombre": "Cómic",
+    "frase": "Dibujo 2D de tebeo: contorno grueso de tinta, colores planos y vivos, caras exageradas y el instante clave congelado sobre rayos amarillos.",
+    "para": [
+      "un momento o un instante que se cuenta (lo que pasó, el antes y el después)",
+      "personas en situaciones de todos los días",
+      "objetos y cosas de casa",
+      "pantallas, aplicaciones y avisos",
+      "cifras sencillas y comparaciones",
+      "procesos paso a paso",
+      "deporte y momentos famosos"
+    ],
+    "no_para": [
+      "mapas con calles de verdad",
+      "gráficas con muchos datos exactos",
+      "temas tristes, de duelo o de salud delicada",
+      "lo que pide fotografía o realismo",
+      "marcas que necesitan su logotipo o su color exacto"
+    ],
+    "motor": "svg",
+    "guiones": [
+      "explicativo",
+      "momento"
+    ],
+    "subtitulos": "comic",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio, sacado del estilo jugada",
+      "url": "",
+      "licencia": "Ailendra Labs (lo propio); MIT (lo adaptado)",
+      "codigo_de_terceros": "moment-reel (MIT): la persona, las caras, los rayos, las líneas de velocidad, la flecha, el círculo, la cámara y las piezas de deporte del ejemplo, adaptados. Aviso en LICENCIA-moment-reel.txt",
+      "inspiracion": "el estilo jugada (un momento deportivo en dibujos 2D) y los tebeos de colores planos con trama de puntos"
+    },
+    "carpeta": "comic",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "cosmos",
+    "nombre": "Cosmos",
+    "frase": "Ilustración vectorial plana de divulgación sobre noche azul y violeta: formas redondeadas sin contorno, colores muy saturados, el lado de noche violeta de cada cosa, halos que brillan, estrellas que parpadean, capas con paralaje y píldoras de colores que saltan.",
+    "para": [
+      "ciencia y cómo funciona algo",
+      "datos sorprendentes y cifras",
+      "escalas y comparaciones (tamaños, distancias)",
+      "procesos y pasos",
+      "personas y hábitos contados con calma",
+      "tecnología, apps y pantallas",
+      "objetos de todos los días"
+    ],
+    "no_para": [
+      "lo que pide realismo de producto o fotografía",
+      "tono de marca seria o corporativa a la luz del día",
+      "temas de duelo o muy tristes (es un look luminoso y amable)"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "cosmos",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "adaptado",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "licencia": "Ailendra Labs; partes adaptadas de código MIT (claude-animation-skills, Artem Novitckii)",
+      "codigo_de_terceros": "motor/src/fondos.js (degradado de noche, neblina, estrellas y destellos de cuatro puntas), motor/src/figuras.js (esfera: bandas, manchas, lado de noche, anillo), motor/src/rotulos.js (píldora, etiqueta héroe, medida discontinua, corchete) y los tiempos de base.js (back.out, latido del remate) adaptan a canvas 2D valores y fórmulas de skills/kurzgesagt/template.html de claude-animation-skills, licencia MIT: LICENCIA-claude-animation-skills.txt",
+      "inspiracion": "la ilustración vectorial plana de divulgación sobre fondo de noche (el lenguaje visual genérico, sin personajes, logos ni textos de nadie). La letra de la fuente (Poppins 500/600) se cambia por Poppins 700/400, OFL, ya en la carpeta"
+    },
+    "carpeta": "cosmos",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "cuaderno",
+    "nombre": "Cuaderno",
+    "frase": "Página de cuaderno con bocetos a lápiz que se entintan y se colorean delante, notas y letra a mano.",
+    "para": [
+      "explicar cómo funciona algo",
+      "procesos paso a paso",
+      "cifras y comparaciones sencillas",
+      "personas y hábitos",
+      "herramientas y pantallas",
+      "ideas de negocio"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "producto real con su aspecto exacto",
+      "lujo o acabado fotográfico"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "cuaderno",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "externo",
+      "url": "https://github.com/cth9191/animate",
+      "licencia": "Ailendra Labs (con código adaptado de cth9191/animate, MIT)",
+      "codigo_de_terceros": "adaptado del kit «sketchbook» de cth9191/animate (MIT): temblor de la línea, tinta y grafito, color desplazado, trama, garabato, página, resaltador y protagonista; aviso en LICENCIA-animate.txt",
+      "inspiracion": "estilo «sketchbook» (número 4 de docs/styles.png) de cth9191/animate; idea de apuntes visuales de sketchnote (lemo-opuscar), solo como inspiración"
+    },
+    "carpeta": "cuaderno",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "diorama",
+    "nombre": "Diorama",
+    "frase": "Un trozo de mundo realista en 3D, cortado como una tarta y flotando en el cielo: se ve lo de encima y lo de dentro.",
+    "para": [
+      "lo que pasa debajo o dentro de algo (suelo, paredes, máquinas, mar)",
+      "sitios: una casa, una calle, una habitación, una playa, un monte",
+      "procesos con un recorrido sobre un sitio",
+      "cifras puestas en un sitio concreto",
+      "personas haciendo algo en su sitio",
+      "construir o cambiar algo paso a paso",
+      "programas y procesos abstractos llevados a un sitio (una oficina con la sala de máquinas debajo)",
+      "dinero y cifras con un objeto como dato (monedas, una hucha)"
+    ],
+    "no_para": [
+      "temas abstractos sin ningún sitio ni objeto (ideas, emociones)",
+      "una interfaz de software a pantalla completa, sin sitio",
+      "gráficas con muchos datos",
+      "historias íntimas o tristes de primer plano de cara"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "diorama",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "curvas y pasa() de anim.js adaptadas de animation-skills (MIT, LICENCIA-animation-skills.txt); el motor de partida del estilo construir lleva el aviso MIT de whatif-3d-studio (LICENCIA-whatif-3d-studio.txt); letra JetBrains Mono (OFL, motor/fonts/OFL-jetbrainsmono.txt)",
+      "inspiracion": "extraído del estilo construir (estilos/construir): el jardín cortado como una tarta, generalizado a cualquier bloque de mundo"
+    },
+    "carpeta": "diorama",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.5"
+  },
+  {
+    "id": "estudio",
+    "nombre": "Estudio",
+    "frase": "Objetos 3D realistas en un estudio oscuro sin esquinas, con luz de catálogo, etiquetas con su línea, cifras y cotas.",
+    "para": [
+      "objetos y productos por dentro o por fuera",
+      "comparar cosas o cantidades",
+      "algo que se monta, se abre o se mueve",
+      "personas y gestos de todos los días (maniquí)",
+      "pantallas, software e interfaces",
+      "cifras, porcentajes y procesos paso a paso"
+    ],
+    "no_para": [
+      "historias que inquietan o dan miedo",
+      "paisajes, ciudades y sitios reales (el estudio no es un sitio)",
+      "lo que pide caras, emociones finas o un personaje con nombre",
+      "dibujos planos o tono infantil"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "estudio",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "sacado del estilo despiece (estilos/despiece/): su estudio, su luz y sus etiquetas, generalizados a cualquier tema; la fotografía de producto de catálogo"
+    },
+    "carpeta": "estudio",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "explicativo",
+    "nombre": "Explicativo",
+    "frase": "Un mundo dibujado con luz y volumen: fondos oscuros con profundidad, objetos con luz, sombra, textura y borde de luz, y brillos que se suman.",
+    "para": [
+      "mecanismos y por qués",
+      "datos y cifras",
+      "objetos de todos los días",
+      "personas y lo que hacen",
+      "pantallas y software",
+      "procesos y recorridos",
+      "espacio y ciencia"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "un momento deportivo real",
+      "estética de papel o de boceto"
+    ],
+    "motor": "lienzo",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "arriba",
+    "version": "2.0.0",
+    "estado": "aprobado",
+    "kit": "motor/kit/ (import * as k from \"#kit\")",
+    "plantilla": "estilos/explicativo/plantilla/",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "los ejemplos del producto: ejemplo/estrella-verde y ejemplo/alcohol"
+    },
+    "carpeta": "explicativo",
+    "puerta": "aprobada",
+    "clips": 8,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.5"
+  },
+  {
+    "id": "explicativo-3d",
+    "nombre": "Explicativo 3D",
+    "frase": "3D de dibujos con personas de hoy y objetos a su tamaño real, luz de sol con sombra y datos dentro del mundo.",
+    "para": [
+      "mecanismos y física de todos los días",
+      "cifras y comparaciones de tamaño",
+      "procesos paso a paso",
+      "programas y pantallas",
+      "objetos por dentro",
+      "personas que hacen algo"
+    ],
+    "no_para": [
+      "historias que inquietan o tristes",
+      "temas abstractos sin ninguna cosa que enseñar",
+      "vídeos que piden un aspecto plano o de papel"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "explicativo-3d",
+    "version": "2.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "vídeos de «¿y si...?» en 3D de dibujos"
+    },
+    "carpeta": "explicativo-3d",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "goma",
+    "nombre": "Goma",
+    "frase": "Dibujo animado de los años treinta en blanco, negro y grises de película: personajes de brazos de manguera con guantes blancos y ojos de tarta, objetos que cobran vida y todo rebota al compás.",
+    "para": [
+      "explicar algo con un personaje que lo hace",
+      "objetos de todos los días que cobran vida",
+      "procesos y pasos contados como un número de teatro",
+      "cifras y comparaciones sencillas",
+      "aparatos y pantallas, tratados como cosas de época",
+      "marcas y temas con humor"
+    ],
+    "no_para": [
+      "temas serios de salud, duelo o noticias graves",
+      "gráficas con muchos datos exactos",
+      "cuando el color es la información (un mapa de calor, colores de marca)",
+      "fotografía o producto que tiene que verse tal cual"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "goma",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "referencia",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "la gramática de los dibujos animados de goma de los años treinta (rubber hose): extremidades de manguera, guantes, ojos de tarta, aguadas grises y daño de película. Medida a partir de una ficha de estilo y un fotograma de una fuente con licencia no clara (inventario: rubber-hose); solo inspiración visual, todo el código y los dibujos son propios. Sin personajes, nombres ni diseños de ningún estudio."
+    },
+    "carpeta": "goma",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "isometrico",
+    "nombre": "Isométrico",
+    "frase": "Ilustración técnica en isométrico 2:1 sobre blanco, línea casi negra de dos grosores, bases grises y un solo color de acento que marca el foco; se monta, se traza y encaja.",
+    "para": [
+      "cómo funciona un producto o un servicio",
+      "procesos paso a paso",
+      "software, pantallas y apps",
+      "cifras y comparaciones",
+      "personas usando cosas",
+      "objetos por dentro y por fuera"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "emociones intensas o caras",
+      "paisajes y naturaleza abierta",
+      "temas que piden color y textura"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "momento"
+    ],
+    "subtitulos": "isometrico",
+    "version": "1.2.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa",
+      "url": "https://github.com/cth9191/animate",
+      "licencia": "MIT (animate, cth9191) para el código adaptado; el resto, Ailendra Labs",
+      "codigo_de_terceros": "adaptado de styles/isometric/kit.js de animate (MIT): proyección 2:1, línea constante con el zoom, losa redondeada estirada, rejilla en orden de pintor, caras y texto sobre una cara, muelles, taza, planta, portátil, cable y marca. Aviso en LICENCIA-animate.txt",
+      "inspiracion": "lemo-opuscar instruction-manual (solo la idea: flechas tumbadas en un plano, guías punteadas y personas a escala real; nada copiado)"
+    },
+    "carpeta": "isometrico",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "lineas",
+    "nombre": "Líneas",
+    "frase": "Trazo fino color hueso y puntos blancos sobre negro, con un solo acento: las cosas se dibujan mientras la voz las dice.",
+    "para": [
+      "ideas y mecanismos",
+      "procesos paso a paso",
+      "cifras que crecen o se comparan",
+      "personas que hacen algo",
+      "objetos de todos los días y pantallas",
+      "software e interfaz"
+    ],
+    "no_para": [
+      "enseñar el aspecto real de un producto (color, textura, marca)",
+      "historias que necesitan caras y emoción",
+      "lugares reales concretos"
+    ],
+    "motor": "lienzo",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "lineas",
+    "version": "2.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "dibujo técnico de línea fina sobre negro; ejemplo ley-de-brooks"
+    },
+    "carpeta": "lineas",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.2"
+  },
+  {
+    "id": "lowpoly",
+    "nombre": "Low poly",
+    "frase": "3D retro de consola de los 90: pocos polígonos de caras planas, imagen de 360 × 640 ampliada con píxel gordo, vértices que tiemblan, texturas diminutas, niebla y rótulos de juego.",
+    "para": [
+      "historias cortas con personas o animales",
+      "procesos y pasos",
+      "objetos de todos los días",
+      "cifras con un toque de juego",
+      "software e interfaces",
+      "datos curiosos"
+    ],
+    "no_para": [
+      "producto real que tiene que verse con detalle y fiel",
+      "temas que piden seriedad médica o luto",
+      "mapas exactos"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "lowpoly",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "claude-animation-skills (estilo low-poly) y, como inspiración, visualizemy y awesome-opus (diorama low poly)",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "licencia": "Ailendra Labs; partes adaptadas con licencia MIT",
+      "codigo_de_terceros": "Del estilo low-poly de claude-animation-skills (MIT, LICENCIA-claude-animation-skills.txt): el parche de shader PS1 (vértices pegados a la rejilla y trama de 15 bits, en motor/src/materiales.js), varias texturas de píxel (motor/src/texturas.js) y la letra de píxel A-Z y 0-9 (motor/src/texto.js). Lo demás es propio.",
+      "inspiracion": "low-poly-ps2 de visualizemy y lowpoly-diorama de awesome-opus-5-5-video-styles: solo mirado, nada copiado."
+    },
+    "carpeta": "lowpoly",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "maqueta",
+    "nombre": "Maqueta",
+    "frase": "Mundo blanco de maqueta en 3D, como cartón pluma o yeso, con sombras suaves, un solo color de acento para lo que importa y una capa 2D limpia encima.",
+    "para": [
+      "procesos y pasos",
+      "personas que hacen algo",
+      "objetos y aparatos por dentro o por fuera",
+      "cifras y proporciones construidas con piezas",
+      "programas y pantallas",
+      "sitios: una habitación, un edificio, una ciudad, rutas"
+    ],
+    "no_para": [
+      "historias que inquietan o tristes",
+      "temas que piden texturas reales (comida, piel, materiales)",
+      "vídeos que piden un aspecto dibujado a mano o de papel"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "maqueta",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "sacado del estilo ruta (la ciudad blanca de maqueta) y generalizado; maquetas de arquitectura de cartón pluma con figuritas"
+    },
+    "carpeta": "maqueta",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "monigotes",
+    "nombre": "Monigotes",
+    "frase": "Gente de cabeza grande en un mundo de dibujos de colores vivos, con contorno de tinta, sombra, brillo y una luz que se ve en cada sitio.",
+    "para": [
+      "un tema contado con alguien que hace algo",
+      "trámites y procesos del día a día",
+      "objetos y aparatos por dentro",
+      "dinero y cifras sencillas",
+      "aplicaciones y pantallas",
+      "experimentos y casos con gente"
+    ],
+    "no_para": [
+      "mapas con calles de verdad",
+      "gráficas con muchos datos exactos",
+      "historias que inquietan o duelen",
+      "temas serios de salud o duelo"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "monigotes",
+    "version": "2.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "el motor canvas parte de código de animation-skills con licencia MIT (aviso en LICENCIA-animation-skills.txt)",
+      "inspiracion": "el reel de piratas original de este motor y el ejemplo del efecto IKEA"
+    },
+    "carpeta": "monigotes",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "neon",
+    "nombre": "Neón",
+    "frase": "Letreros de neón de verdad en una calle mojada de noche: todo lo que se enseña (personas, cosas, cifras, palabras y flechas) es un tubo de vidrio doblado, grueso, con núcleo blanco, halo de color y electrodos negros en las puntas, que se enciende con dos destellos, ilumina la pared casi negra que tiene detrás y se refleja en el suelo.",
+    "para": [
+      "cifras y datos con gancho",
+      "procesos y pasos (la luz corre por la flecha)",
+      "personas que hacen algo (figuras de letrero que cambian de pose)",
+      "objetos de todos los días",
+      "software, pantallas e interfaz",
+      "noche, ocio, hostelería, comercio de barrio, ciudad",
+      "un antes y un después (dos tubos que se alternan), algo que se rompe o se acaba"
+    ],
+    "no_para": [
+      "enseñar el aspecto real de un producto (color, textura, marca)",
+      "mucho texto en pantalla (un letrero dice pocas palabras)",
+      "temas graves o íntimos que piden calma y luz de día",
+      "mecanismos con muchas piezas pequeñas a la vez (el halo las junta)"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "neon",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "referencia",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "letreros de neón de calle de noche con lluvia (tubo de vidrio con columna de gas, electrodos pintados, tableros pintados, encendido con destellos, reflejo en charcos). Leída la descripción de estilo de la fuente lemo-opuscar «neon-tubes» (licencia mixta o no clara): solo inspiración visual; no se ha copiado ni código ni recursos ni sus personajes ni sus letreros. Todo, incluidas las letras de tubo, dibujado desde cero."
+    },
+    "carpeta": "neon",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.2"
+  },
+  {
+    "id": "oscuro",
+    "nombre": "Oscuro",
+    "frase": "Boceto a lápiz en grises con un solo rojo: caricatura de ojos grandes, sombra plana y el rojo solo en lo importante.",
+    "para": [
+      "explicar algo con personas y cosas de todos los días",
+      "cifras y comparaciones",
+      "procesos paso a paso",
+      "pantallas y programas",
+      "historias cortas inventadas que inquietan"
+    ],
+    "no_para": [
+      "marcas que necesitan su color",
+      "temas alegres o infantiles con mucho color",
+      "fotografía o realismo"
+    ],
+    "motor": "svg",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "oscuro",
+    "version": "2.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio, sobre código adaptado",
+      "url": "",
+      "licencia": "Ailendra Labs (lo propio); MIT (lo adaptado)",
+      "codigo_de_terceros": "dark-story-reels (MIT): las primitivas de trazo, la cabeza, la mano, la cámara y el goteo, adaptadas. Aviso en LICENCIA-dark-story-reels.txt",
+      "inspiracion": "bocetos a lápiz de las historias de miedo en vertical"
+    },
+    "carpeta": "oscuro",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.5"
+  },
+  {
+    "id": "papel",
+    "nombre": "Papel",
+    "frase": "Recortables de cartón de pie sobre una hoja de papel milimetrado en 3D por la que vuela la cámara, con tinta, cifras grandes y un hilo que une una idea con la siguiente.",
+    "para": [
+      "procesos paso a paso",
+      "personas y lo que hacen",
+      "objetos de casa y cómo funcionan",
+      "pantallas e interfaz",
+      "cifras y gráficas",
+      "antes y después"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "lo que pide realismo o texturas de verdad",
+      "caras reconocibles"
+    ],
+    "motor": "lienzo",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "papel",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "Extraído del estilo grafica de esta carpeta (su animación de datos queda como ejemplo/carritos-abandonados)."
+    },
+    "carpeta": "papel",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "pixel",
+    "nombre": "Pixel",
+    "frase": "Pixel art de baja resolución (180 x 320 a x6) con luz que se suma: mundos oscuros, núcleos blancos, efectos de videojuego e interfaz de consola.",
+    "para": [
+      "cualquier explicación con personas y objetos de todos los días",
+      "procesos y pasos",
+      "cifras, marcadores y progreso",
+      "tecnología y software",
+      "dinero y ahorro",
+      "mecanismos físicos (fuego, agua, electricidad, clima)",
+      "historias cortas con un personaje"
+    ],
+    "no_para": [
+      "temas que piden realismo o lujo de producto",
+      "duelos, sucesos y temas que no admiten tono de juego",
+      "planos que necesitan mucho texto en pantalla"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "pixel",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa adaptada",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "licencia": "Ailendra Labs (lo propio) + MIT (pixelfx: Patch y Hugo Duprez)",
+      "codigo_de_terceros": "motor/src/pixelfx: pixelfx v0.3.1 (núcleo entero y 16 categorías de efectos), MIT, Copyright (c) 2026 Patch y Hugo Duprez; parte adapta Sprite Fusion (Hugo Duprez) y Hollow Crown (rehan-remade), MIT. Aviso en LICENCIA-pixelfx.txt y motor/src/pixelfx/LICENSE y NOTICE.md. Sin la letra propietaria Patch Pixel.",
+      "inspiracion": "pixelfx (reglas de la casa: pasos duros, núcleo blanco, luz que se suma, bordes de 1 px, impacto con fotograma blanco y congelado); animate/pixel (resolución que divide 1080 x 1920, interfaz tipo consola); mg-styles-15 20-pixel y lemo-opuscar pixel-rpg (caja de diálogo, solo como idea)."
+    },
+    "carpeta": "pixel",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "pizarra",
+    "nombre": "Pizarra",
+    "frase": "Tiza blanca y cuatro tizas de color que se escriben solas, trazo a trazo y con polvo, sobre una pizarra verde de clase.",
+    "para": [
+      "explicar cómo funciona algo",
+      "procesos paso a paso",
+      "cifras y cuentas sencillas",
+      "personas y hábitos",
+      "pantallas y programas",
+      "corregir una idea equivocada",
+      "comparar antes y después"
+    ],
+    "no_para": [
+      "producto real con su aspecto exacto",
+      "lujo o acabado fotográfico",
+      "historias que inquietan",
+      "marcas con su identidad visual"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "pizarra",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "lemo-opuscar",
+      "url": "",
+      "licencia": "Ailendra Labs (todo escrito desde cero; la fuente, de licencia mixta o no clara, solo se miró)",
+      "codigo_de_terceros": "no",
+      "inspiracion": "estilo «chalkboard» de lemo-opuscar (_lab/fuentes/lemo-opuscar/repo/styles/chalkboard/STYLE.md y poster.jpg), solo como referencia visual: pizarra verde limpia, tiza que se escribe sola en orden de trazo con presión y polvo al levantar, tres tizas como máximo por plano, borrador que limpia, cámara de frente"
+    },
+    "carpeta": "pizarra",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.5"
+  },
+  {
+    "id": "plano",
+    "nombre": "Plano",
+    "frase": "Dibujo técnico de línea blanca sobre azul de Prusia, con cotas y despieces: cualquier cosa se explica como si fuera su plano.",
+    "para": [
+      "cómo funciona algo por dentro (mecanismos, aparatos, objetos de casa)",
+      "procesos y pasos, de un servicio, una fábrica o un programa",
+      "cifras y comparaciones que se miden",
+      "personas y lo que hacen, como maniquí de proporciones",
+      "pantallas, interfaz y software dibujados en alambre",
+      "productos, edificios y proyectos antes de existir"
+    ],
+    "no_para": [
+      "enseñar el aspecto real de un producto (su color, su textura, su marca)",
+      "historias de emoción que necesitan caras con expresión",
+      "temas que piden muchos colores para distinguir cosas"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "plano",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "lemo-opuscar",
+      "url": "",
+      "licencia": "Ailendra Labs (código propio, escrito desde cero; la fuente tiene licencia mixta o no clara y solo se usó como inspiración visual)",
+      "codigo_de_terceros": "no",
+      "inspiracion": "plano de cianotipo: línea técnica blanca sobre azul de Prusia irregular, cotas, globos, rayado de sección, cajetín y un sello de goma como único color (entrada «blueprint» de _lab/inventario.json)"
+    },
+    "carpeta": "plano",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "plumilla",
+    "nombre": "Plumilla",
+    "frase": "Tinta a plumilla que tiembla, sombreado cruzado y lápiz de color sobre papel crema: cálido y artesano.",
+    "para": [
+      "mecanismos y procesos",
+      "objetos de casa y de todos los días",
+      "personas y lo que hacen",
+      "pantallas y software contados con calma",
+      "cifras y comparaciones",
+      "historias pequeñas de un día cualquiera"
+    ],
+    "no_para": [
+      "historias que inquietan (para eso, oscuro)",
+      "deporte o acción muy rápida",
+      "producto real que tiene que verse fotográfico"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "plumilla",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa adaptada",
+      "url": "https://github.com/cth9191/animate",
+      "licencia": "MIT (código de la fuente); el resto, Ailendra Labs",
+      "codigo_de_terceros": "funciones de dibujo de kit/core.js de animate (wobble, ink, paint, hatch, pencil, stipple, grain), adaptadas en motor/src/tinta.js; licencia MIT en LICENCIA-animate.txt",
+      "inspiracion": "estilo crosshatch de animate (número 2 de su lámina docs/styles.png)"
+    },
+    "carpeta": "plumilla",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "profesor",
+    "nombre": "Profesor",
+    "frase": "Una clase en papel con grano: un profesor de dibujos, tinta, rojo y dibujos planos con sombra de puntos.",
+    "para": [
+      "explicar un paso o un concepto",
+      "datos y comparaciones",
+      "procesos y caminos",
+      "objetos y pantallas por dentro",
+      "personas y situaciones de todos los días",
+      "tecnología y negocio"
+    ],
+    "no_para": [
+      "historias que inquietan o dan miedo",
+      "temas tristes o delicados",
+      "lo que pide fotografía o realismo"
+    ],
+    "motor": "dom",
+    "guiones": [
+      "explicativo"
+    ],
+    "subtitulos": "profesor",
+    "version": "2.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "partes adaptadas de explainer-reel-studio (licencia MIT), con su aviso en LICENCIA-explainer-reel-studio.txt",
+      "inspiracion": "las clases cortas con presentador dibujado y diapositivas de papel"
+    },
+    "carpeta": "profesor",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "recortable",
+    "nombre": "Recortable",
+    "frase": "Escenas de cuento hechas de papel de colores rasgado y recortado, con sombra suave entre capas, grano, cera, estampados y personajes con cara, animadas a 12 imágenes por segundo.",
+    "para": [
+      "explicar un proceso paso a paso",
+      "cosas de personas y de casa",
+      "cifras y comparaciones contadas con calma",
+      "productos y pantallas contados como un cuento",
+      "historias cortas y cronologías"
+    ],
+    "no_para": [
+      "historias que inquietan",
+      "datos muy densos (tablas, muchas cifras a la vez)",
+      "acción rápida o deportiva",
+      "lo que tiene que parecer una foto o un producto real"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "recortable",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa adaptada",
+      "url": "https://github.com/cth9191/animate",
+      "licencia": "MIT (código adaptado de animate: kit cut-paper y core); el resto, Ailendra Labs",
+      "codigo_de_terceros": "sí: funciones de dibujo del kit cut-paper y de kit/core.js de animate (cth9191), licencia MIT, adaptadas en motor/src/base.js, papel.js, texto.js y figuras.js; aviso en LICENCIA-animate.txt",
+      "inspiracion": "estilo 1 (cut-paper) de la lámina docs/styles.png de animate"
+    },
+    "carpeta": "recortable",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "riso",
+    "nombre": "Riso",
+    "frase": "Una lámina impresa en risografía: papel crema, tres tintas planas (turquesa, rosa fluorescente y amarillo) que se montan y dan los demás colores, trama de puntos, registro un poco movido y grano de tinta.",
+    "para": [
+      "datos y cifras de un negocio",
+      "cómo funciona algo (procesos, pasos, mecanismos)",
+      "personas y hábitos",
+      "productos y objetos de todos los días",
+      "apps, webs y software",
+      "ideas que se quieren contar con calidez y humor"
+    ],
+    "no_para": [
+      "historias que inquietan o temas graves (la paleta es alegre)",
+      "realismo de producto o fotografía",
+      "lo que necesita mucho texto pequeño en pantalla"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "riso",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "adaptado",
+      "url": "https://github.com/cth9191/animate",
+      "licencia": "Ailendra Labs; la imprenta (tintas, tramas, planchas, trazo) adapta código MIT de animate (cth9191)",
+      "codigo_de_terceros": "motor/src/imprenta.js y motor/src/base.js adaptan styles/riso/kit.js y kit/core.js de animate (cth9191), licencia MIT: LICENCIA-animate.txt",
+      "inspiracion": "animate (estilo riso, número 3 de su lámina de estilos); onetake (riso a dos tintas) y visualizemy (risograph), solo mirados, sin copiar nada"
+    },
+    "carpeta": "riso",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
+  },
+  {
+    "id": "serigrafia",
+    "nombre": "Serigrafía",
+    "frase": "Cartel serigrafiado: de 4 a 6 tintas planas y opacas de borde duro sobre papel crema, volumen en bandas (nunca degradados), registro un poco movido con medias lunas de papel, letra condensada enorme y todo lo que aparece lo imprime una pasada de rasqueta.",
+    "para": [
+      "lugares, rutas y viajes (un barrio, una entrega, un recorrido)",
+      "datos y cifras de un negocio, contados como un cartel",
+      "cómo funciona algo (procesos, pasos, mecanismos)",
+      "personas y hábitos (en silueta)",
+      "productos y objetos de todos los días",
+      "apps y software, resueltos en bloques planos",
+      "anuncios, lanzamientos, fechas y precios"
+    ],
+    "no_para": [
+      "lo que necesita realismo de producto o fotografía",
+      "mucho texto pequeño o capturas de pantalla legibles",
+      "caras con expresión fina (las personas son siluetas)",
+      "temas graves que piden una estética sin color"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "serigrafia",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "referencia",
+      "url": "",
+      "licencia": "Ailendra Labs (todo escrito desde cero)",
+      "codigo_de_terceros": "no",
+      "inspiracion": "silkscreen-poster de la fuente lemo-opuscar (_lab/inventario.json): solo se miró su STYLE.md y su fotograma para la estética (paleta por papeles, bandas, registro, rasqueta). Licencia mixta o no clara: no se copió ni código ni recursos. Letras OFL ya presentes en el laboratorio (Anton, Montserrat, JetBrains Mono)."
+    },
+    "carpeta": "serigrafia",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.5"
+  },
+  {
+    "id": "sombras",
+    "nombre": "Sombras",
+    "frase": "Teatro de sombras: siluetas casi negras caladas como encaje ante una pantalla de tela con luz ámbar, capas de atrás claras y borrosas, varillas a la vista y un solo tinte bermellón que brilla.",
+    "para": [
+      "mecanismos y procesos contados como una función",
+      "personas y lo que hacen",
+      "objetos de casa y de todos los días",
+      "cifras y comparaciones",
+      "pantallas y software dichos con calma",
+      "historias, fábulas y lo que pasó una vez",
+      "quién mueve los hilos de algo (detrás de la pantalla)"
+    ],
+    "no_para": [
+      "producto real que tiene que verse en su color y su textura",
+      "datos con muchos números a la vez (tablas, gráficas finas)",
+      "temas que piden luz fría o de laboratorio"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia"
+    ],
+    "subtitulos": "sombras",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa (solo inspiración visual)",
+      "url": "_lab/fuentes/lemo-opuscar (styles/shadow-puppet y styles/paper-lantern, solo leídos)",
+      "licencia": "fuente de licencia mixta o no clara: no se ha copiado código ni recursos; todo el código del look es propio (Ailendra Labs). Letras Lora y JetBrains Mono, OFL.",
+      "codigo_de_terceros": "no",
+      "inspiracion": "el teatro de sombras clásico (pantalla retroiluminada, marionetas de piel caladas con remaches y varillas, piel teñida que brilla) y las cajas de luz de papel recortado (escalera de valores por profundidad)"
+    },
+    "carpeta": "sombras",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "synthwave",
+    "nombre": "Synthwave",
+    "frase": "Neón de los 80 sobre cinta VHS: cielo violeta con estrellas, sol rayado de amarillo a magenta, rejilla de neón que corre hacia la cámara, cosas de cristal oscuro con contorno de neón magenta y cian, titulares cromados y el acabado de la cinta (canales separados, líneas de barrido y ruido).",
+    "para": [
+      "tecnología, apps y software",
+      "cifras y datos con gancho",
+      "cómo funciona algo (procesos y pasos)",
+      "productos y objetos de todos los días",
+      "personas y hábitos contados con energía",
+      "historias de antes y ahora, nostalgia, el futuro visto desde el pasado"
+    ],
+    "no_para": [
+      "temas graves o tristes (es un look de fiesta y de época)",
+      "lo que pide realismo de producto o fotografía",
+      "mucho texto pequeño en pantalla (el resplandor y la cinta lo ensucian)"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "synthwave",
+    "version": "1.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "adaptado",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "licencia": "Ailendra Labs; los valores de color, el sol rayado, la rejilla, el título cromado y el pase VHS adaptan el código MIT de mg-styles-15 (demo 10, synthwave)",
+      "codigo_de_terceros": "motor/src/mundo.js (cielo, sol rayado, rejilla), motor/src/rotulos.js (titular cromado, letrero) y motor/src/cinta.js (pase VHS) adaptan a canvas 2D fórmulas y valores de demos/10-synthwave/index.html de mg-styles-15 (Vincentwei1021), licencia MIT: LICENCIA-mg-styles-15.txt",
+      "inspiracion": "mg-styles-15, estilo 10 (synthwave / VHS); visualizemy (vhs-synthwave), solo mirado, sin copiar nada. Sin personajes, logos, marcas ni textos de la fuente; la letra Archivo y la de rótulo de la fuente se cambiaron por Inter Tight e Instrument Serif (OFL, ya en la carpeta)"
+    },
+    "carpeta": "synthwave",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.7"
+  },
+  {
+    "id": "tipografia",
+    "nombre": "Tipografía",
+    "frase": "La letra es la imagen: papel claro, tinta negra y un solo color de señal por vídeo; palabras y cifras enormes y condensadas que entran de golpe, se parten y hacen de estructura sobre una rejilla suiza de seis columnas, con barras, filetes y pictogramas mínimos para lo que no es letra.",
+    "para": [
+      "cifras y datos de un negocio (la cifra llena la pantalla)",
+      "ideas, principios y reglas que se dicen en pocas palabras",
+      "procesos y pasos numerados",
+      "comparaciones y antes y después",
+      "apps, webs y software (la interfaz es letra y barras)",
+      "personas y hábitos contados con pictogramas",
+      "objetos de todos los días y productos, en pictograma"
+    ],
+    "no_para": [
+      "historias que inquietan o que piden atmósfera (el look es frío y exacto)",
+      "realismo de producto, caras reconocibles o fotografía",
+      "lo que solo se entiende viendo un sitio o un paisaje"
+    ],
+    "motor": "canvas",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "tipografia",
+    "version": "1.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "lemo-opuscar",
+      "url": "_lab/fuentes/lemo-opuscar/repo/styles/swiss-motion/STYLE.md",
+      "licencia": "Ailendra Labs (la fuente, de licencia mixta o no clara, solo se ha mirado)",
+      "codigo_de_terceros": "no",
+      "inspiracion": "Estilo tipográfico internacional en movimiento (swiss-motion de lemo-opuscar, solo leído: papel, tinta, un color de señal, rejilla modular, curva exacta sin rebote, entradas por recorte, borrado con cuchilla); tipografía cinética de cartel (letra condensada que entra de golpe, cifra que llena la pantalla); tipografía arquitectónica (la palabra hace de dintel, de carga colgada, de soporte). Todo escrito desde cero, sin código ni recursos de las fuentes."
+    },
+    "carpeta": "tipografia",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "3.8"
+  },
+  {
+    "id": "voxel",
+    "nombre": "Voxel",
+    "frase": "Maqueta de cubos de color liso con luz de estudio.",
+    "para": [
+      "procesos que se montan paso a paso",
+      "cifras grandes y comparaciones",
+      "personas y objetos de todos los días",
+      "pantallas e interfaces",
+      "explicaciones ligeras con aire de maqueta"
+    ],
+    "no_para": [
+      "historias que inquietan o temas graves",
+      "lo que necesita aspecto de foto o de producto real",
+      "marcas, personajes o mundos de un videojuego concreto"
+    ],
+    "motor": "three",
+    "guiones": [
+      "explicativo",
+      "momento"
+    ],
+    "subtitulos": "voxel",
+    "version": "2.0.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "fuente externa",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "licencia": "MIT (claude-animation-skills, Artem Novitckii); el resto, Ailendra Labs",
+      "codigo_de_terceros": "sí: la caída de bloques con rebote, el polvo, el humo y la vuelta de cámara están adaptados del template.html de claude-animation-skills (MIT): LICENCIA-claude-animation-skills.txt. Letras Inter Tight y JetBrains Mono (OFL, motor/fonts/).",
+      "inspiracion": "maquetas de vóxeles de ilustración de estudio: cubos de color liso, paleta corta y luz cálida; sin nombres, personajes, texturas ni paisajes de ningún juego"
+    },
+    "carpeta": "voxel",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.2"
+  }
+]

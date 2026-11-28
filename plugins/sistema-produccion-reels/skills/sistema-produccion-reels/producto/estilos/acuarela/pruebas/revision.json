@@ -1,0 +1,15 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 5,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 3,
+    "movimiento": 4
+  },
+  "veredicto_revisor": "Aprobado por poco. La estética es muy coherente: los cuatro clips usan el mismo papel, la misma paleta apagada, la misma tipografía en cursiva con la palabra clave en rojo subrayada y las mismas etiquetas con línea guía. Encaja con las piezas del kit. Cada tema tiene su escena: hucha con contador, vaso y moléculas, persona con estantería, terminal y engranajes. Y en todas las filas pasan cosas. Lo que lo baja a un acabado justo son la cortinilla rasgada (ahorro y terminal), que parece una grieta y deja restos de la escena anterior; el efecto fantasma de los documentos en el terminal; la mitad inferior vacía en todos; y algunos rótulos cortados o pisados. Hielo y terminal se vuelven abstractos en su segunda mitad. Ningún defecto es grave, pero conviene arreglar los medios antes de dar el look por cerrado.",
+  "revision_del_orquestador": "Aprobado tras una corrección posterior a la revisión independiente: subtítulos con más cuerpo y palabras enteras, manchas que se extienden y cámara que no para (movimiento medio de 7-12 a 13-24).",
+  "fecha": "2026-11-28",
+  "aviso": "Las notas del revisor son de antes de la última corrección. Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}

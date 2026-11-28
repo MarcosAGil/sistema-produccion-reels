@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>lowpoly</title>
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #3a2a1f; }
+  /* la imagen se dibuja a 360 × 640 y se enseña ×3 sin suavizar: cada píxel es un cuadrado de 3 × 3 */
+  #stage canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><canvas id="gl" width="360" height="640"></canvas><canvas id="hud" width="360" height="640"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

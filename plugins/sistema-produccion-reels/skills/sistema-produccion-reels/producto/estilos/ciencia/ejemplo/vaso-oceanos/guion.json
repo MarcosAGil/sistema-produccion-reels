@@ -1,0 +1,27 @@
+{
+  "titulo": "Un vaso de agua tiene más moléculas que vasos caben en los océanos",
+  "idioma": "es",
+  "estilo": "ciencia",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    {
+      "texto": "Un vaso de agua tiene más moléculas que vasos de agua caben en todos los océanos.",
+      "clave": "moléculas",
+      "hook": true
+    },
+    {
+      "texto": "Y no por poco: más de mil veces.",
+      "clave": "mil",
+      "hook": true
+    },
+    {
+      "texto": "¿Cómo de pequeña tiene que ser una molécula?",
+      "clave": "pequeña"
+    }
+  ]
+}

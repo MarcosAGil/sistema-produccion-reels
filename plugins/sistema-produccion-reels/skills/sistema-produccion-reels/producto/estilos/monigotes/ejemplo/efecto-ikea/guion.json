@@ -1,0 +1,22 @@
+{
+  "titulo": "El efecto IKEA",
+  "idioma": "es",
+  "estilo": "monigotes",
+  "voz": {
+    "id": "HfvB83WfJmz9muzlBPPN",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7
+  },
+  "frases": [
+    { "texto": "¿Por qué quieres más el mueble que has montado tú, aunque esté torcido?", "clave": "torcido", "hook": true },
+    { "texto": "Se llama efecto IKEA, y lo han medido.", "dicho": "Se llama efecto ikea, y lo han medido.", "clave": "IKEA", "hook": true },
+    { "texto": "Unos estudiantes montaron una caja de IKEA, y a otros se la dieron montada.", "dicho": "Unos estudiantes montaron una caja de ikea, y a otros se la dieron montada.", "clave": "montada" },
+    { "texto": "Al pujar por ella, los que la habían montado ofrecieron un 60 % más.", "dicho": "Al pujar por ella, los que la habían montado ofrecieron un sesenta por ciento más.", "clave": "60 %" },
+    { "texto": "Con grullas de papel, quien dobló la suya pagaba casi lo mismo que otros por la de un experto.", "clave": "experto" },
+    { "texto": "Y quien no la había doblado ofrecía por esa grulla casi cinco veces menos.", "clave": "cinco" },
+    { "texto": "Pero hay truco: quien paró a dos pasos de acabar la caja pujó menos de la mitad.", "clave": "mitad" },
+    { "texto": "Así que ese mueble no vale más por bueno: vale más porque lo has acabado tú.", "clave": "acabado" },
+    { "texto": "Envíaselo a ese amigo que aún presume de la estantería que montó él.", "clave": "estantería" }
+  ]
+}

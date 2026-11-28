@@ -1,0 +1,995 @@
+{
+  "firma": "cc0bf3451fa3",
+  "duracion": 47.68,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Por qué los camiones de UPS evitan girar a la izquierda?",
+      "clave": "izquierda",
+      "inicio": 0.05,
+      "fin": 3.57
+    },
+    {
+      "n": 2,
+      "texto": "Aunque así su ruta les salga más larga.",
+      "clave": "larga",
+      "inicio": 3.63,
+      "fin": 6.15
+    },
+    {
+      "n": 3,
+      "texto": "Cada conductor reparte entre 125 y 175 paquetes al día.",
+      "clave": "paquetes",
+      "inicio": 6.21,
+      "fin": 11.62
+    },
+    {
+      "n": 4,
+      "texto": "Y esas paradas se pueden ordenar de más formas que nanosegundos lleva existiendo la Tierra.",
+      "clave": "Tierra",
+      "inicio": 11.67,
+      "fin": 16.87
+    },
+    {
+      "n": 5,
+      "texto": "Por eso sus rutas las traza un programa que evita girar a la izquierda.",
+      "clave": "programa",
+      "inicio": 16.93,
+      "fin": 21.2
+    },
+    {
+      "n": 6,
+      "texto": "Girar a la izquierda es esperar parado, con el motor en marcha, a que pase el tráfico.",
+      "clave": "parado",
+      "inicio": 21.25,
+      "fin": 26.06
+    },
+    {
+      "n": 7,
+      "texto": "A la derecha no cruzas el tráfico: sigues.",
+      "clave": "sigues",
+      "inicio": 26.11,
+      "fin": 29.12
+    },
+    {
+      "n": 8,
+      "texto": "Según UPS, ese programa les ahorró en un año 46 millones de kilómetros y unos 11 millones de litros de combustible.",
+      "clave": "litros",
+      "inicio": 29.57,
+      "fin": 37.68
+    },
+    {
+      "n": 9,
+      "texto": "Más de cuatro piscinas olímpicas.",
+      "clave": "piscinas",
+      "inicio": 37.73,
+      "fin": 40.16
+    },
+    {
+      "n": 10,
+      "texto": "Así que el camino más corto no siempre es el más barato.",
+      "clave": "barato",
+      "inicio": 40.21,
+      "fin": 43.8
+    },
+    {
+      "n": 11,
+      "texto": "Envíaselo a ese amigo que siempre coge el atajo.",
+      "clave": "atajo",
+      "inicio": 43.97,
+      "fin": 46.88
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.05,
+      "fin": 0.35,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.35,
+      "fin": 0.63,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 0.63,
+      "fin": 0.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "camiones",
+      "inicio": 0.84,
+      "fin": 1.37,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 1.48,
+      "fin": 1.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "UPS",
+      "inicio": 1.54,
+      "fin": 1.75,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "evitan",
+      "inicio": 1.75,
+      "fin": 2.05,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "girar",
+      "inicio": 2.18,
+      "fin": 2.52,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 2.52,
+      "fin": 2.59,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 2.62,
+      "fin": 2.73,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "izquierda?",
+      "inicio": 2.73,
+      "fin": 3.57,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Aunque",
+      "inicio": 3.63,
+      "fin": 3.99,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "así",
+      "inicio": 4.08,
+      "fin": 4.28,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 4.28,
+      "fin": 4.42,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ruta",
+      "inicio": 4.42,
+      "fin": 4.66,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "les",
+      "inicio": 4.77,
+      "fin": 4.91,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "salga",
+      "inicio": 4.91,
+      "fin": 5.26,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 5.26,
+      "fin": 5.54,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "larga.",
+      "inicio": 5.54,
+      "fin": 6.15,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Cada",
+      "inicio": 6.21,
+      "fin": 6.51,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "conductor",
+      "inicio": 6.51,
+      "fin": 7.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "reparte",
+      "inicio": 7.35,
+      "fin": 7.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.92,
+      "fin": 8.35,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "125",
+      "inicio": 8.36,
+      "fin": 8.777,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 8.777,
+      "fin": 8.821,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "175",
+      "inicio": 8.821,
+      "fin": 9.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "paquetes",
+      "inicio": 10.21,
+      "fin": 10.74,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "al",
+      "inicio": 10.74,
+      "fin": 10.91,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "día.",
+      "inicio": 10.91,
+      "fin": 11.62,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.67,
+      "fin": 11.764,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "esas",
+      "inicio": 11.764,
+      "fin": 12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "paradas",
+      "inicio": 12,
+      "fin": 12.54,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 12.54,
+      "fin": 12.69,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pueden",
+      "inicio": 12.69,
+      "fin": 13.16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ordenar",
+      "inicio": 13.16,
+      "fin": 13.67,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 13.8,
+      "fin": 13.87,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 13.87,
+      "fin": 14.13,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "formas",
+      "inicio": 14.13,
+      "fin": 14.54,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 14.54,
+      "fin": 14.71,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "nanosegundos",
+      "inicio": 14.71,
+      "fin": 15.26,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "lleva",
+      "inicio": 15.26,
+      "fin": 15.67,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "existiendo",
+      "inicio": 15.67,
+      "fin": 16.22,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 16.22,
+      "fin": 16.31,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 16.33,
+      "fin": 16.87,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Por",
+      "inicio": 16.93,
+      "fin": 17.05,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "eso",
+      "inicio": 17.09,
+      "fin": 17.38,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 17.41,
+      "fin": 17.61,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "rutas",
+      "inicio": 17.61,
+      "fin": 17.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 17.94,
+      "fin": 18.14,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "traza",
+      "inicio": 18.14,
+      "fin": 18.47,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 18.47,
+      "fin": 18.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "programa",
+      "inicio": 18.6,
+      "fin": 19.15,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 19.15,
+      "fin": 19.35,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "evita",
+      "inicio": 19.35,
+      "fin": 19.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "girar",
+      "inicio": 19.68,
+      "fin": 20,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 20,
+      "fin": 20.11,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 20.11,
+      "fin": 20.21,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "izquierda.",
+      "inicio": 20.21,
+      "fin": 21.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Girar",
+      "inicio": 21.25,
+      "fin": 21.51,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 21.51,
+      "fin": 21.57,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 21.57,
+      "fin": 21.61,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 21.7,
+      "fin": 22.26,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 22.26,
+      "fin": 22.3,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "esperar",
+      "inicio": 22.39,
+      "fin": 22.83,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "parado,",
+      "inicio": 22.83,
+      "fin": 23.25,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 23.38,
+      "fin": 23.52,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 23.52,
+      "fin": 23.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "motor",
+      "inicio": 23.66,
+      "fin": 23.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 23.96,
+      "fin": 24.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "marcha,",
+      "inicio": 24.08,
+      "fin": 24.57,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 24.58,
+      "fin": 24.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 24.64,
+      "fin": 24.82,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "pase",
+      "inicio": 24.82,
+      "fin": 24.9,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 24.9,
+      "fin": 25.25,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tráfico.",
+      "inicio": 25.25,
+      "fin": 26.06,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "A",
+      "inicio": 26.11,
+      "fin": 26.15,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 26.13,
+      "fin": 26.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "derecha",
+      "inicio": 26.28,
+      "fin": 26.82,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 26.82,
+      "fin": 26.97,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cruzas",
+      "inicio": 26.97,
+      "fin": 27.43,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 27.43,
+      "fin": 27.58,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "tráfico:",
+      "inicio": 27.58,
+      "fin": 28.34,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sigues.",
+      "inicio": 28.34,
+      "fin": 29.12,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Según",
+      "inicio": 29.57,
+      "fin": 29.94,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "UPS,",
+      "inicio": 30.01,
+      "fin": 30.205,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 30.205,
+      "fin": 30.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "programa",
+      "inicio": 30.71,
+      "fin": 31.29,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "les",
+      "inicio": 31.29,
+      "fin": 31.53,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ahorró",
+      "inicio": 31.53,
+      "fin": 32.09,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 32.09,
+      "fin": 32.25,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 32.25,
+      "fin": 32.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "año",
+      "inicio": 32.4,
+      "fin": 32.64,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "46",
+      "inicio": 32.75,
+      "fin": 33.12,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 33.57,
+      "fin": 33.87,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 33.87,
+      "fin": 34.01,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 34.03,
+      "fin": 35.04,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 35.04,
+      "fin": 35.12,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "unos",
+      "inicio": 35.13,
+      "fin": 35.49,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "11",
+      "inicio": 35.49,
+      "fin": 35.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 36.27,
+      "fin": 36.47,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 36.51,
+      "fin": 36.57,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "litros",
+      "inicio": 36.57,
+      "fin": 36.86,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 36.86,
+      "fin": 36.96,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "combustible.",
+      "inicio": 36.96,
+      "fin": 37.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Más",
+      "inicio": 37.73,
+      "fin": 37.97,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 37.97,
+      "fin": 38.1,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 38.18,
+      "fin": 38.57,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "piscinas",
+      "inicio": 38.57,
+      "fin": 39.05,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "olímpicas.",
+      "inicio": 39.16,
+      "fin": 40.16,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Así",
+      "inicio": 40.21,
+      "fin": 40.46,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 40.46,
+      "fin": 40.66,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 40.69,
+      "fin": 40.83,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "camino",
+      "inicio": 40.83,
+      "fin": 41.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 41.35,
+      "fin": 41.53,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "corto",
+      "inicio": 41.64,
+      "fin": 41.94,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 41.94,
+      "fin": 42.1,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "siempre",
+      "inicio": 42.1,
+      "fin": 42.61,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 42.62,
+      "fin": 42.77,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 42.78,
+      "fin": 42.92,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 42.92,
+      "fin": 43.22,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "barato.",
+      "inicio": 43.22,
+      "fin": 43.8,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Envíaselo",
+      "inicio": 43.97,
+      "fin": 44.58,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 44.58,
+      "fin": 44.64,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 44.64,
+      "fin": 44.84,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "amigo",
+      "inicio": 44.84,
+      "fin": 45.18,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 45.18,
+      "fin": 45.29,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "siempre",
+      "inicio": 45.39,
+      "fin": 45.86,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "coge",
+      "inicio": 45.86,
+      "fin": 46.11,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 46.12,
+      "fin": 46.25,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "atajo.",
+      "inicio": 46.25,
+      "fin": 46.88,
+      "frase": 11,
+      "clave": true
+    }
+  ]
+}

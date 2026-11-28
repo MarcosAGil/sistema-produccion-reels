@@ -1,0 +1,66 @@
+{
+  "aprobado": true,
+  "notas": {
+    "acabado": 3,
+    "mismo_look_en_todos": 4,
+    "se_entiende_el_tema": 4,
+    "variedad_entre_clips": 4,
+    "legibilidad": 4,
+    "movimiento": 3
+  },
+  "veredicto_revisor": "Aprobado por poco. El look es reconocible y homogéneo, los cuatro temas tienen escena propia, los subtítulos se leen y no hay nada importante en las zonas que tapa Instagram. Lo que lo frena: la postura tumbada del clip de terminal parece una caída, la segunda mitad del de hielo está casi quieta y con una pizarra que no dice nada, y en general falta un plano cerrado o un empuje de cámara para estar al nivel de acabado de la portada de referencia. Con los cambios de terminal y hielo subiría a un 4 claro.",
+  "revision_del_orquestador": "Aprobado. Muy reconocible y con escenas propias por tema. Pendiente: la pose tumbada del clip de terminal se lee como caída.",
+  "defectos_pendientes": [
+    {
+      "clip": "terminal",
+      "segundo": "3,5 a 5,9",
+      "que": "El personaje sale tumbado en diagonal sobre unos palos cruzados (la silla) con la taza pegada al cuerpo: parece que se ha caído o ha tenido un accidente, no que se relaja mientras el programa trabaja. Además el subtítulo le cae encima del torso. Cambiar por una postura legible de descanso: sentado y echado hacia atrás en una silla completa y reconocible, brazos detrás de la cabeza o taza en mano, con el cuerpo por encima de la línea del subtítulo.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2,5 a 6",
+      "que": "La pizarra muestra un círculo, una raya y un cuadrado que no significan nada; ocupa un tercio del plano sin explicar el tema. Sustituir por un dibujo con sentido (red hexagonal de moléculas del hielo frente a moléculas sueltas del agua, o un cubo de hielo más grande que la misma agua líquida).",
+      "gravedad": "media"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "2,5 a 6",
+      "que": "La segunda mitad está casi quieta: entre fotogramas solo se inclina un poco la balanza y aparece un signo de exclamación. Y el 40 % inferior es suelo de baldosa gris vacío. Acercar la cámara a la balanza (empuje lento o zoom), hacer que el cubo crezca o que la balanza se mueva claramente al decir «pesa», y subir el encuadre para llenar el plano.",
+      "gravedad": "media"
+    },
+    {
+      "clip": "terminal",
+      "segundo": "0 a 2",
+      "que": "El teclado y la mano que pulsa Intro quedan cortados por el borde izquierdo (el brazo entra desde fuera del cuadro) y el monitor casi toca ese borde. Meter teclado y mano completos dentro del cuadro con al menos 60 px de margen.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "hielo",
+      "segundo": "4",
+      "que": "La científica pone cara de ojos cerrados en «<>» con la lengua fuera mientras explica que el agua se hincha: se lee como burla, no como explicación. Usar cara de «sabio» o «sorpresa» en ese tramo.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "ahorro",
+      "segundo": "3,5 a 5",
+      "que": "Detrás del calendario del mes actual asoma otro calendario con la cabecera medio tapada (texto cortado) y la hoja que cae en diagonal se superpone de forma confusa. Que la hoja anterior salga volando del todo antes de mostrar la nueva, sin cabeceras a medias. El subtítulo además tapa el brazo y la base de las monedas; subirlo o bajar un poco las pilas.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "mueble",
+      "segundo": "3 a 5,8",
+      "que": "La lámpara de pie queda cortada por el borde derecho y el subtítulo pisa la balda inferior de la estantería y el cuerpo del personaje. Separar un poco personaje y estantería y dejar la franja del subtítulo sobre suelo limpio.",
+      "gravedad": "leve"
+    },
+    {
+      "clip": "todos",
+      "segundo": "general",
+      "que": "Frente a la referencia (plano cerrado, grano, profundidad, objetos grandes en primer término) los clips son planos generales bastante planos: personaje y objeto pequeños en un decorado amplio. Añadir al menos un plano cerrado o un empuje de cámara por clip para llegar al acabado de la portada.",
+      "gravedad": "leve"
+    }
+  ],
+  "rondas_de_correccion": 1,
+  "fecha": "2026-11-27",
+  "aviso": "Clips de 5 s sin voz. Falta el visto bueno estético de Marcos."
+}
