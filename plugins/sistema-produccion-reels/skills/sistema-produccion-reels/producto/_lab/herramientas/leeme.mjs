@@ -9,11 +9,11 @@ const leer = (f) => { try { return JSON.parse(readFileSync(f, "utf8")); } catch 
 const looks = readdirSync(E).sort().filter((d) => !d.startsWith("_")).map((d) => ({ d, L: leer(join(E, d, "look.json")) })).filter((x) => x.L && x.L.estado === "aprobado");
 const lista = (x) => (Array.isArray(x) ? x.join(", ") : String(x || ""));
 const FAMILIAS = [
-  ["Dibujo plano y vectorial", ["ciencia", "cosmos", "comic", "monigotes", "profesor", "bauhaus", "tipografia"]],
+  ["Dibujo plano y vectorial", ["documental", "ciencia", "cosmos", "comic", "monigotes", "profesor", "bauhaus", "tipografia"]],
   ["Hecho a mano (lápiz, tinta, papel, tiza)", ["cuaderno", "plumilla", "cel", "oscuro", "acuarela", "pizarra", "goma", "recortable", "papel"]],
   ["Imprenta y cartel", ["riso", "serigrafia"]],
   ["Línea y técnico", ["lineas", "isometrico", "plano"]],
-  ["Luz sobre oscuro", ["explicativo", "neon", "synthwave", "aurora", "sombras", "pixel"]],
+  ["Luz sobre oscuro", ["cinematico", "explicativo", "neon", "synthwave", "aurora", "sombras", "pixel"]],
   ["3D", ["explicativo-3d", "maqueta", "estudio", "diorama", "caramelo", "lowpoly", "voxel"]],
 ];
 const por = Object.fromEntries(looks.map((x) => [x.d, x.L]));
@@ -94,6 +94,10 @@ kit/                                   lo común: preparar.sh, voz-ailab.mjs, fo
 <look>/pruebas/                        hoja de contacto, informe de la puerta y revisión
 <look>/LICENCIA-*.txt                  avisos de licencia del código de terceros que lleva; se quedan siempre al lado
 \`\`\`
+
+## Opciones de Pixel
+
+Con \`node motor/nuevo.mjs --estilo pixel --listar-variantes\` se consultan las variantes locales. [Catálogo y guías](CATALOGO.md#variantes-disponibles).
 
 ## Licencias
 

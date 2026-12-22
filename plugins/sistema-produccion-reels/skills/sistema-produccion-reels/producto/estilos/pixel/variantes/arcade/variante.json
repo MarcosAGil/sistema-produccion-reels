@@ -1,0 +1,15 @@
+{
+  "id": "arcade",
+  "estilo": "pixel",
+  "nombre": "Arcade",
+  "version": "0.1.0",
+  "estado": "aprobado",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "parametros": {
+    "meta": 500
+  }
+}

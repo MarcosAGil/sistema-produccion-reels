@@ -7,7 +7,7 @@ con el texto del post. Nada se publica solo.
 Eliges dos cosas y el resto lo hace el método de nueve pasos:
 
 - **Un tipo de guion:** explicativo (el de siempre), historia (inventada, y se dice) o momento (un instante real).
-- **Un look:** 34 looks generales, cada uno una estética entera que vale para cualquier tema. Vectorial (ciencia,
+- **Un look:** 36 looks generales, cada uno una estética entera que vale para cualquier tema. Vectorial (ciencia,
   cosmos, cómic, monigotes, profesor, bauhaus, tipografía), hecho a mano (cuaderno, plumilla, cel, oscuro, acuarela,
   pizarra, goma, recortable, papel), imprenta (riso, serigrafía), línea y técnico (líneas, isométrico, plano), luz
   sobre oscuro (explicativo, neón, synthwave, aurora, sombras, pixel) y 3D (explicativo 3D, maqueta, estudio, diorama,
@@ -52,3 +52,9 @@ También puedes abrir Claude Code directamente en esa carpeta: su `CLAUDE.md` le
 ---
 
 Sistema de Producción Reels es de **Ailendra Labs**, creado por Marcos Gil. © 2026. Todos los derechos reservados (`LICENSE`).
+
+## Elegir una variante
+
+Conserva la selección sin variante como opción predeterminada. Consulta las opciones con `node motor/nuevo.mjs --estilo pixel --listar-variantes`. Para crear una usa `node motor/nuevo.mjs "Un euro al día" --estilo pixel --variante consola-monocroma`. La consola modifica toda la imagen. Arcade, Aventura RPG y Ciudad nocturna aportan plantillas iniciales para adaptar al guion. No convierten automáticamente todos los planos. Los proyectos guardan su selección en la copia de la escena.
+
+Documental gráfico (`documental`) vincula recorridos, fechas y fichas. Paisaje cinematográfico (`cinematico`) compone siluetas y luz a varias distancias. Ambos usan lienzo y conservan el reloj de la voz. Antes de dibujar lee la guía del estilo y, si procede, la de la variante en `estilos/<estilo>/variantes/<id>/GUIA.md`.

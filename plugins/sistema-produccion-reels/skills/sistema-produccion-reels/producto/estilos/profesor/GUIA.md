@@ -384,3 +384,7 @@ subtítulo, que haya contorno y sombra de puntos en todo lo dibujado, y que el r
    (una lupa, un corte, un antes y después) o se elige otro look; si es importante, se anota como hueco en el informe.
 5. Si un arreglo toca `main.js`, `index.html` o una pieza del kit, se arregla en `estilos/profesor/motor/` y se copia al
    proyecto, y se apunta en «Lo que ya ha fallado».
+
+## Dos turnos en una sola pista
+
+Usa un contenedor por figura. Para dos turnos crea las instancias con `crearProfesor(nodoA, voz, 'ana')` y `crearProfesor(nodoB, voz, 'leo')`. La copia local de cada palabra incluye `hablante`, además de texto, inicio y fin. Cada figura conserva el reloj común. En los silencios ambas bocas se cierran. Mantén identificadores distintos, evita intervalos superpuestos y coloca las figuras fuera del texto. Sin tercer argumento se usa la voz completa.

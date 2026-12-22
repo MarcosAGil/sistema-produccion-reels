@@ -1,0 +1,15 @@
+{
+  "id": "aventura-rpg",
+  "estilo": "pixel",
+  "nombre": "Aventura RPG",
+  "version": "0.1.0",
+  "estado": "aprobado",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "parametros": {
+    "pasoCamaraPx": 2
+  }
+}

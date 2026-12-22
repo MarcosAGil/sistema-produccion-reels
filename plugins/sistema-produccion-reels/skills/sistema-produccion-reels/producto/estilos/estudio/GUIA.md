@@ -336,3 +336,11 @@ a y 800.
    `three/addons/...`. No se instala nada más; lo que haga falta, se escribe a mano.
 5. **Lo que este look no hace bien** (paisajes, ciudades, caras con emoción, multitudes): dilo y propón otro look del
    catálogo antes de forzarlo.
+
+## Mesa de montaje
+
+Usa despiece de capas.js con abre local para cada componente. Conserva una única malla por pieza.
+Con cicloMontaje(z, t, [0.2, 1.4, 2.2, 3.4], { encaja: true }) abre, detén e invierte el recorrido.
+Los tiempos están en segundos. Asigna el giro en la pieza y la órbita en la cámara.
+Durante la pausa coloca las etiquetas desde el ancla proyectada. Si dos etiquetas se cruzan, alterna su entrada.
+Compara el centro de cada pieza antes de abrir y al terminar el cierre.

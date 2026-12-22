@@ -1,3 +1,4 @@
+import { grupos } from './grupos.js';
 // letra.js: la letra, que en este look ES la imagen. Todo texto entra sin fundido: sube desde debajo de su línea base
 // dentro de su caja (un recorte) y se va hacia arriba por el mismo recorte. Nada gira, nada vuela, nada rebota.
 //
@@ -142,7 +143,7 @@ export function titular(g, str, x, y, o = {}) {
 const anchoDe = (g, s, o) => { g.save(); g.font = fuente(o.letra, o.tam, o.peso); g.letterSpacing = `${espacio(o.letra, o.tam, o)}px`; const w = g.measureText(s).width; g.restore(); return w; };
 /** Parte un texto en líneas que caben en max px (con la letra de o). */
 export function partir(g, str, max, o = {}) {
-  const pal = String(str).split(/\s+/).filter(Boolean), lineas = [];
+  const pal = grupos(str), lineas = [];
   let cur = '';
   for (const w of pal) { const prueba = cur ? cur + ' ' + w : w; if (cur && anchoDe(g, prueba, { letra: o.letra || 'rotulo', tam: o.tam || 64, peso: o.peso }) > max) { lineas.push(cur); cur = w; } else cur = prueba; }
   if (cur) lineas.push(cur);

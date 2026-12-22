@@ -110,3 +110,9 @@ Los `defectos` no se entregan; los `objetivos` se buscan y se anotan si no se ll
 renderiza los clips de prueba del look (un tema por clip, sin voz, con `motor/sinvoz.mjs`), mide que no haya fotogramas
 vacíos ni clips quietos ni dos clips casi iguales, y hace la hoja de contacto. Pasar la puerta quita lo que está roto;
 que el look sea bonito lo decide quien mira la hoja.
+
+## Elegir una variante
+
+Conserva la selección sin variante como opción predeterminada. Consulta las opciones con `node motor/nuevo.mjs --estilo pixel --listar-variantes`. Para crear una usa `node motor/nuevo.mjs "Un euro al día" --estilo pixel --variante consola-monocroma`. La consola modifica toda la imagen. Arcade, Aventura RPG y Ciudad nocturna aportan plantillas iniciales para adaptar al guion. No convierten automáticamente todos los planos. Los proyectos guardan su selección en la copia de la escena.
+
+Documental gráfico (`documental`) vincula recorridos, fechas y fichas. Paisaje cinematográfico (`cinematico`) compone siluetas y luz a varias distancias. Ambos usan lienzo y conservan el reloj de la voz. Antes de dibujar lee la guía del estilo y, si procede, la de la variante en `estilos/<estilo>/variantes/<id>/GUIA.md`.

@@ -329,3 +329,10 @@ dentro y el balón que viene a la cámara). Si son muchas piezas de un mismo tem
 la grada). Si sirve para cualquier tema, llévalo al kit (`estilos/comic/motor/src/`, al archivo de su tipo de
 ingrediente y al `Object.assign` del final), añade su muestra a `muestras/piezas.js` y apúntalo en la tabla de arriba.
 Un archivo del kit nunca se llama como un tema.
+
+## Página continua
+
+Monta el papel con pagina y encuadra cada acción con panel. El propio panel recorta el dibujo.
+Coloca bocadillo en coordenadas del personaje y apunta la cola a donde.head.
+Para el pase de una pelota entre tres viñetas usa C.cruce([[0,205,900],[1,520,760],[2,842,910]], t, 88).
+Dibuja el objeto en la posición devuelta sobre los marcos para conservar la lectura entre viñetas.

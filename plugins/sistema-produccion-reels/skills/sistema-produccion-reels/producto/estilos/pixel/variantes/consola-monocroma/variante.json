@@ -1,0 +1,22 @@
+{
+  "id": "consola-monocroma",
+  "nombre": "Consola monocroma",
+  "estilo": "pixel",
+  "version": "0.1.0",
+  "estado": "aprobado",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "parametros": {
+    "paleta": [
+      "#142D23",
+      "#456447",
+      "#91AC68",
+      "#E2EDAF"
+    ],
+    "luz": "trama",
+    "pasoCamaraPx": 1
+  }
+}

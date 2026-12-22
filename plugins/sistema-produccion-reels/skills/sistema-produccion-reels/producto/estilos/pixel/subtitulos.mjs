@@ -9,7 +9,7 @@ import { FONTS, textWidth, rasterText } from "./motor/src/pixelfx/core/font.js";
 const E = 6;                                   // px del vídeo por píxel del look
 const CAJA = { x: 8, y: 202, w: 148, h: 36 };  // en píxeles del look
 const PAD = 6, MAXW = CAJA.w - PAD * 2 - 4, LIN = 13;
-const COL = { tinta: "#0b0a10", borde: "#e4dcf0", filo: "#2c2648", fondo: "#141225", letra: "#ffffff", clave: "#ffe066", sombra: "#2c2648", sigue: "#f6d64a" };
+const BASE = { tinta: "#0b0a10", borde: "#e4dcf0", filo: "#2c2648", fondo: "#141225", letra: "#ffffff", clave: "#ffe066", sombra: "#2c2648", sigue: "#f6d64a" };
 
 // la caja lleva su fondo: se lee sobre cualquier cosa
 export const franja = null;
@@ -27,7 +27,12 @@ const cabe = (ps) => {
 
 // bloques: palabras de una misma frase que caben en dos líneas; se cortan en un punto o una coma si el bloque ya
 // tiene cuatro palabras o más
-export function bloques(palabras, duracion) {
+export function bloques(palabras, duracion, tratamiento) {
+  let colores = BASE;
+  if (tratamiento?.id === 'consola-monocroma') {
+    const [oscuro,medio,claro,luz] = tratamiento.parametros.paleta;
+    colores = { tinta:oscuro,borde:claro,filo:medio,fondo:oscuro,letra:luz,clave:claro,sombra:oscuro,sigue:claro };
+  }
   const grupos = [];
   let cur = [];
   palabras.forEach((w, i) => {
@@ -37,10 +42,17 @@ export function bloques(palabras, duracion) {
     if (sig && sig.frase === w.frase && cur.length >= 4 && /[.,;:?!]$/.test(w.texto)) { grupos.push(cur); cur = []; }
   });
   if (cur.length) grupos.push(cur);
+  // Si el último bloque de la frase es una palabra suelta, darle contexto
+  // sin ocultar el bloque anterior ni cambiar el orden de los tiempos.
+  for(let i=1;i<grupos.length;i++) {
+    const prev=grupos[i-1], fin=grupos[i];
+    if(fin.length===1 && prev.length>=3 && prev[0].frase===fin[0].frase && cabe([prev.at(-1),fin[0]]))
+      fin.unshift(prev.pop());
+  }
   return grupos.map((ps, i) => {
     const sig = grupos[i + 1], fin = ps[ps.length - 1].fin;
     const abre = !grupos[i - 1] || grupos[i - 1][0].frase !== ps[0].frase || ps[0].inicio - grupos[i - 1][grupos[i - 1].length - 1].fin > 0.6;
-    return { palabras: ps, inicio: Math.max(0, ps[0].inicio - (abre ? 0.14 : 0.06)), abre,
+    return { colores, palabras: ps, inicio: Math.max(0, ps[0].inicio - (abre ? 0.14 : 0.06)), abre,
       fin: sig ? (sig[0].inicio - fin < 0.7 ? Math.max(0, sig[0].inicio - 0.06) : fin + 0.45) : Math.min(duracion, fin + 0.6) };
   });
 }
@@ -63,6 +75,7 @@ function colocar(b) {
 }
 
 export function dibujar(g, t, b) {
+  const COL=b.colores ?? BASE;
   const R = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(Math.round(x) * E, Math.round(y) * E, Math.round(w) * E, Math.round(h) * E); };
   const { x, y, w, h } = CAJA;
   // la caja se abre en dos fotogramas (de una raya a entera) al empezar a hablar

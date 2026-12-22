@@ -23,3 +23,8 @@ plugins/sistema-produccion-reels/skills/sistema-produccion-reels/producto/estilo
 
 .DS_Store
 icon.png
+
+**/variantes/*/pruebas/*
+!**/variantes/*/pruebas/hoja.jpg
+!**/variantes/*/pruebas/revision.json
+**/pruebas/estructura.json

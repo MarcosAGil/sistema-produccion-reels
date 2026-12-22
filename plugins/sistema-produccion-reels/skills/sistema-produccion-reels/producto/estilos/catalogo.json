@@ -248,6 +248,44 @@
     "nota_media": "4.0"
   },
   {
+    "id": "cinematico",
+    "nombre": "Paisaje cinematográfico",
+    "frase": "Luz atmosférica, siluetas a distintas distancias y un desplazamiento que conecta el paisaje y el detalle.",
+    "motor": "lienzo",
+    "guiones": [
+      "historia",
+      "momento",
+      "explicativo"
+    ],
+    "subtitulos": "arriba",
+    "estado": "aprobado",
+    "version": "0.1.0",
+    "para": [
+      "lugares y viajes",
+      "historias de objetos",
+      "cambios de escala",
+      "fenómenos naturales"
+    ],
+    "no_para": [
+      "tablas densas",
+      "cartografía precisa",
+      "retratos realistas"
+    ],
+    "origen": {
+      "de": "propio",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "pintura de paisaje por planos de profundidad y teatro de siluetas"
+    },
+    "carpeta": "cinematico",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.2"
+  },
+  {
     "id": "comic",
     "nombre": "Cómic",
     "frase": "Dibujo 2D de tebeo: contorno grueso de tinta, colores planos y vivos, caras exageradas y el instante clave congelado sobre rayos amarillos.",
@@ -415,6 +453,45 @@
     "muestras": true,
     "hoja": true,
     "nota_media": "3.5"
+  },
+  {
+    "id": "documental",
+    "nombre": "Documental gráfico",
+    "frase": "Atlas de papel con mapas dibujados, fechas enlazadas, fichas de archivo y ampliaciones de detalle.",
+    "para": [
+      "recorridos",
+      "cronologías",
+      "comparaciones de evidencia",
+      "procesos con etapas"
+    ],
+    "no_para": [
+      "cartografía exacta sin datos",
+      "retratos realistas",
+      "reproducción de documentos privados"
+    ],
+    "motor": "lienzo",
+    "guiones": [
+      "explicativo",
+      "historia",
+      "momento"
+    ],
+    "subtitulos": "arriba",
+    "version": "0.1.0",
+    "estado": "aprobado",
+    "origen": {
+      "de": "propio",
+      "url": "",
+      "licencia": "Ailendra Labs",
+      "codigo_de_terceros": "no",
+      "inspiracion": "atlas impresos, fichas de observación y cuadernos de viaje"
+    },
+    "carpeta": "documental",
+    "puerta": "aprobada",
+    "clips": 4,
+    "revision": "aprobada",
+    "muestras": true,
+    "hoja": true,
+    "nota_media": "4.0"
   },
   {
     "id": "estudio",
@@ -939,6 +1016,28 @@
       "codigo_de_terceros": "motor/src/pixelfx: pixelfx v0.3.1 (núcleo entero y 16 categorías de efectos), MIT, Copyright (c) 2026 Patch y Hugo Duprez; parte adapta Sprite Fusion (Hugo Duprez) y Hollow Crown (rehan-remade), MIT. Aviso en LICENCIA-pixelfx.txt y motor/src/pixelfx/LICENSE y NOTICE.md. Sin la letra propietaria Patch Pixel.",
       "inspiracion": "pixelfx (reglas de la casa: pasos duros, núcleo blanco, luz que se suma, bordes de 1 px, impacto con fotograma blanco y congelado); animate/pixel (resolución que divide 1080 x 1920, interfaz tipo consola); mg-styles-15 20-pixel y lemo-opuscar pixel-rpg (caja de diálogo, solo como idea)."
     },
+    "variantes": [
+      {
+        "id": "arcade",
+        "nombre": "Arcade",
+        "version": "0.1.0"
+      },
+      {
+        "id": "aventura-rpg",
+        "nombre": "Aventura RPG",
+        "version": "0.1.0"
+      },
+      {
+        "id": "ciudad-nocturna",
+        "nombre": "Ciudad nocturna",
+        "version": "0.1.0"
+      },
+      {
+        "id": "consola-monocroma",
+        "nombre": "Consola monocroma",
+        "version": "0.1.0"
+      }
+    ],
     "carpeta": "pixel",
     "puerta": "aprobada",
     "clips": 4,

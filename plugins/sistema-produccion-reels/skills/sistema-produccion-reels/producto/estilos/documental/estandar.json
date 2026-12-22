@@ -1,0 +1,9 @@
+{
+ "subtitulos":{"modo":"arriba","y0":318,"y1":482},
+ "zona_util":{"x0":60,"x1":945,"y0":505,"y1":1430},
+ "minimos":{"texto_px":36,"cifra_px":130,"cosa_principal_pct":45,"trazo_px":3},
+ "ritmo":{"quietud_max_s":1.5,"plano_min_s":1.2},
+ "paleta":{"papel":"#efe8d4","tinta":"#122f35","acento":"#c73421"},
+ "defectos":["trazo que cruza un rótulo","fuente sin identificar","cota sin unidad","subtítulo sobre el gráfico"],
+ "objetivos":["seguir el mismo dato a través del corte","distinguir hecho y ejemplo","acabar con la conclusión legible"]
+}

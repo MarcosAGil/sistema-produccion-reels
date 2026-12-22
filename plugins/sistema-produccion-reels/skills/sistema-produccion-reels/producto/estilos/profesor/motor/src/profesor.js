@@ -111,12 +111,16 @@ function letras(texto) {
   return seq.length ? seq : [[6, 1]];
 }
 
-export function crearProfesor(contenedor, voz) {
-  contenedor.innerHTML = SVG;
-  const $ = (id) => contenedor.querySelector("#pf-" + id);
+// Si se usa más de un personaje, cada uno escucha sus intervalos en el mismo reloj.
+export function crearProfesor(contenedor, voz, hablante = null) {
+  if (hablante!==null && !/^[a-z][a-z0-9-]*$/.test(hablante)) throw Error('Identificador de hablante incorrecto.');
+  const prefijo=hablante===null?'pf-':'pf-'+hablante+'-';
+  contenedor.innerHTML = hablante===null ? SVG : SVG.replaceAll('pf-',prefijo);
+  const $ = (id) => contenedor.querySelector('#' + prefijo + id);
   const n = { todo: $("todo"), cabeza: $("cabeza"), cejas: $("cejas"), pupilas: $("pupilas"), pI: $("parpadoI"), pD: $("parpadoD"),
     fondo: $("bocaFondo"), linea: $("bocaLinea"), clip: $("bocaClip"), dientes: $("dientes"), lengua: $("lengua"), senala: $("senala"), saluda: $("saluda") };
-  const palabras = (voz && voz.palabras) || [];
+  const todas = voz?.palabras || [];
+  const palabras = hablante===null ? todas : todas.filter(w=>w.hablante===hablante);
   const seqs = palabras.map((w) => letras(w.texto));
   // los parpadeos, con semilla
   const r = azar(7), parpadeos = [];
@@ -138,6 +142,7 @@ export function crearProfesor(contenedor, voz) {
     return [s[0], s[1] * cierre, s[2], s[3], s[4]];
   }
   function boca(t) {
+    if (hablante!==null && !palabras.some(w=>t>=w.inicio && t<w.fin)) return FORMA[0];
     // la media de los últimos fotogramas: se abre y se cierra sin saltos
     const pesos = [0.4, 0.3, 0.2, 0.1], acc = [0, 0, 0, 0, 0];
     pesos.forEach((p, i) => { const s = crudo(t - i / 60); for (let j = 0; j < 5; j++) acc[j] += s[j] * p; });

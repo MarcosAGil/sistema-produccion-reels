@@ -260,3 +260,9 @@ Si el creador quiere efectos (pregúntalo una vez y apúntalo en `preferencias.m
 4. Al creador: el vídeo y una o dos líneas. Nada de cómo se hace por dentro.
 
 En `notas.md` del proyecto, en pocas líneas: lo que se hizo, lo que se arregló y por qué.
+
+## Elegir una variante
+
+Conserva la selección sin variante como opción predeterminada. Consulta las opciones con `node motor/nuevo.mjs --estilo pixel --listar-variantes`. Para crear una usa `node motor/nuevo.mjs "Un euro al día" --estilo pixel --variante consola-monocroma`. La consola modifica toda la imagen. Arcade, Aventura RPG y Ciudad nocturna aportan plantillas iniciales para adaptar al guion. No convierten automáticamente todos los planos. Los proyectos guardan su selección en la copia de la escena.
+
+Documental gráfico (`documental`) vincula recorridos, fechas y fichas. Paisaje cinematográfico (`cinematico`) compone siluetas y luz a varias distancias. Ambos usan lienzo y conservan el reloj de la voz. Antes de dibujar lee la guía del estilo y, si procede, la de la variante en `estilos/<estilo>/variantes/<id>/GUIA.md`.

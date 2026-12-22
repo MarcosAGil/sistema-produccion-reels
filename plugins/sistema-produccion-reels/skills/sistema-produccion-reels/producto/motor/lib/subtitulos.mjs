@@ -38,8 +38,8 @@ export const ESTILO = {
 const E = ESTILO;
 
 // Bloques de pocas palabras (6 o 30 letras como mucho), sin mezclar frases.
-export function bloques(palabras, duracion, modo = "arriba") {
-  if (PROPIOS[modo]) return PROPIOS[modo].bloques(palabras, duracion);
+export function bloques(palabras, duracion, modo = "arriba", tratamiento) {
+  if (PROPIOS[modo]) return PROPIOS[modo].bloques(palabras, duracion, tratamiento);
   if (modo === "monigotes") return bloquesMonigotes(palabras);
   if (modo === "3d") return bloques3d(palabras, duracion);
   const bs = [];

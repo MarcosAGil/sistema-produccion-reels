@@ -1,3 +1,4 @@
+import { seleccion } from '../seleccion.js';
 // La pantalla del look pixel: la resolución interna, la paleta de la casa, la cámara por píxeles enteros, el paso a
 // 12 fps, el golpe (fotograma blanco, congelado y sacudida) y las piezas con contorno de 1 px.
 //
@@ -96,8 +97,9 @@ export function golpes(t, lista, o = {}) {
 // ---- cámara: el mundo se desplaza por píxeles enteros (nunca zoom: para acercarse se corta a otro plano)
 /** Pone la cámara: el píxel del mundo (x, y) queda arriba a la izquierda de la pantalla. dx, dy: sacudida. */
 export function camara(p, x = 0, y = 0, dx = 0, dy = 0) {
-  p.frame.ox = Math.round(x) + (dx | 0);
-  p.frame.oy = Math.round(y) + (dy | 0);
+  const paso = seleccion?.parametros.pasoCamaraPx ?? 1;
+  p.frame.ox = Math.round(x / paso) * paso + (dx | 0);
+  p.frame.oy = Math.round(y / paso) * paso + (dy | 0);
   return p.reset();
 }
 /** Lo que se dibuja después va fijo a la pantalla (sin cámara): marcadores, cajas de diálogo, cifras. */

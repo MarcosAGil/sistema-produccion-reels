@@ -1,0 +1,31 @@
+{
+  "id": "cinematico",
+  "nombre": "Paisaje cinematográfico",
+  "frase": "Luz atmosférica, siluetas a distintas distancias y un desplazamiento que conecta el paisaje y el detalle.",
+  "motor": "lienzo",
+  "guiones": [
+    "historia",
+    "momento",
+    "explicativo"
+  ],
+  "subtitulos": "arriba",
+  "estado": "aprobado",
+  "version": "0.1.0",
+  "para": [
+    "lugares y viajes",
+    "historias de objetos",
+    "cambios de escala",
+    "fenómenos naturales"
+  ],
+  "no_para": [
+    "tablas densas",
+    "cartografía precisa",
+    "retratos realistas"
+  ],
+  "origen": {
+    "de": "propio",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "pintura de paisaje por planos de profundidad y teatro de siluetas"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "acuarela": {
+    "sha256": "e7a1ab62f28474b09d4aeeca149ab97ecca3d2ccabaff0b2e73645e8c6b38346",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "aurora": {
+    "sha256": "072acd7fc1c561d6d9c066f796bdd832a5771bc8038fb5115b2343e0fbb6ca40",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "bauhaus": {
+    "sha256": "d11f3765af838295914da1befc8a63a5c301f533c5b51e73fefb794d4369cd8f",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "caramelo": {
+    "sha256": "339fb39eb8e9beefd3aa9523531763cc6273e101280ebcb816d293bbe3812030",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "cel": {
+    "sha256": "40b3874567381a79fe5cf4834f8f6ad19a9daa5e48b3969f31555a5c621f01b6",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "ciencia": {
+    "sha256": "32b4f0fb1c6ee391fac75d81af74d2c3788c31c0b503e1c7d0bf731c19490aeb",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "comic": {
+    "sha256": "3983903cc51fb4553336e2a341a4d0bc7640e9c73cb72447716f3d2e58ac74ba",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "cosmos": {
+    "sha256": "654d146417d53026d0f42f83afcb3d9ce79e9abe026958bb8a11280240ea91ea",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "cuaderno": {
+    "sha256": "fd8c5235e7a1fd48d545cbef37fecc298d15d7c4e4920c8607d9a72fbf4a0a2e",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "diorama": {
+    "sha256": "0ec1c98f30431befeea41e1585b307c5a5ed7cc932b2c16d2d1dbd9ea13e985f",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "estudio": {
+    "sha256": "ceb2609f514aadb67006d9d9a0c90966a01f795a69c2463d974d8e803ae15062",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "explicativo": {
+    "sha256": "72db7b673195e8e46bb01f743f011b11e19890ebd492fb4d642553e4f09b63c2",
+    "aprobado": true,
+    "clips": 8,
+    "procedencia": "2.0.0"
+  },
+  "explicativo-3d": {
+    "sha256": "4a5262fa054668deb1ef16067bff9f47702cc001f17c481b463300f558bba383",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "goma": {
+    "sha256": "e7780e8dc0b6cf11bd8ff00a52c54ad8250d3dc9ef6e3ab65ae3e63c9166c938",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "isometrico": {
+    "sha256": "394f5cf416562cbe9267158a2ff0098aa73d6f5b3768bfae6a929f4920668559",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "lineas": {
+    "sha256": "e1c63bde4f24ca8d4c44d5b9b4261bf4c84eb8bc17e07798d18bec85466340bb",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "lowpoly": {
+    "sha256": "8e49d99d5953fee0683fec8bc91f9f99572de2136e288509489707ddc0acd75d",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "maqueta": {
+    "sha256": "6fe626059f2ff8490a247d83ddf23f8efaee3c358c6d9b0bb561bdc46999998e",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "monigotes": {
+    "sha256": "828145a2d5ee3da6e78ed49475838f809ccc6fb79f89bd970ed772f6b3b5fdc0",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "neon": {
+    "sha256": "e1de9421408e1b546b4f43db3da329fb6ed3d5ee3660ce194f6283820ffa5da2",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "oscuro": {
+    "sha256": "5b4a89581ec5555bdc9ef4371fa8723d429666243a8d5e63e1f90b2e16de40c9",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "papel": {
+    "sha256": "d5b77b536ba6f050ea62b95b47cdc408512c721c066d4a374f177191b4949a26",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "pixel": {
+    "sha256": "a0c3e31792cc5631ea1ed8ef5743072bc4271384a529f7cd41699675264de04d",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "pizarra": {
+    "sha256": "23edf6be34b072153646f40e7556e5f3f64caecd40ecb6232489a0fa8405ee6a",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "plano": {
+    "sha256": "b49422a023611e27926c4a9e3238b108b9b525015d38add88f78c90ba34a0944",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "plumilla": {
+    "sha256": "ea4ef302cb20e2c05775dd519c7ac6ba6528812a6c249912e91b3575181cd381",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "profesor": {
+    "sha256": "feb3d2dcd8bd6d599e3a0786a06f9e75eb9ac6fbefb801b2a0efa7b39d21eb80",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "recortable": {
+    "sha256": "879c24a9ab71a87d00b21fa7b1214e89f217848a13c961b9a53230e0162def82",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "riso": {
+    "sha256": "b8de921145608e67f6439bc86d36251a645357979edf94f5e633995ac401e5e9",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "serigrafia": {
+    "sha256": "ce67d267a262be84a1c7c004fc57e6b203e93195abfccdf30a65cc61b945dc2a",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "sombras": {
+    "sha256": "bb96083491dbfb88299759cdc6aff030ce7f3db987e37956c4298255eed0126e",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "synthwave": {
+    "sha256": "07c1c1ee38d54791da6c7fd115b9d80f90662837f2c14d460248e4d20b3f1639",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "tipografia": {
+    "sha256": "9f8b91927f3a9614b6b1b1a5f00160ea7e99bf842350e0b2bc5f581bb5beadbb",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "voxel": {
+    "sha256": "e98e10a15dd868899e2163df77d2f47a1cf71953952f443a1d59ff501726ff13",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.0.0"
+  },
+  "documental": {
+    "sha256": "bfb24bbea64d3714ff750d42b89d31a32b9c9642a9760da1d5f20dc1dfd4e5c5",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.1.0 local"
+  },
+  "cinematico": {
+    "sha256": "c9a7a1f062fc24f42898970c7e1b4910cada533a66ceb6d475c688a6d852a1ec",
+    "aprobado": true,
+    "clips": 4,
+    "procedencia": "2.1.0 local"
+  }
+}

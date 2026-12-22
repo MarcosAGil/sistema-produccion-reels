@@ -24,6 +24,14 @@ export const ADELANTO = CORTE; // la imagen nueva llega 0,22 s antes que su pala
 
 export async function abrir(dir, { apertura = null } = {}) {
   const guion = leerJson(join(dir, "guion.json"));
+  if (guion.variante) {
+    const ruta = join(dir,'video',...(hayEscena(dir) ? ['escena'] : []),'variante.json');
+    if (!existsSync(ruta)) fallo('Faltan los datos locales de la variante del proyecto.');
+    const ficha = leerJson(ruta);
+    if (ficha.id !== guion.variante || ficha.estilo !== guion.estilo || ficha.version !== guion.versionVariante || ficha.esquema !== 1)
+      fallo('La variante local no coincide con el guion.');
+    guion.tratamiento = ficha;
+  }
   const ft = join(dir, "voz", "tiempos.json");
   if (!existsSync(ft)) fallo(`Este proyecto aún no tiene voz: node motor/voz.mjs ${dir}`);
   const tiempos = leerJson(ft);

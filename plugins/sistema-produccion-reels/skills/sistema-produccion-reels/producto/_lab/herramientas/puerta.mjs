@@ -4,6 +4,8 @@
 // estilos/<look>/pruebas/ (informe.json, hoja.jpg, un .mp4 y el texto de revisar por clip).
 //   node _lab/herramientas/puerta.mjs <look> [--solo-estructura]
 // Aprobar la puerta no es que el look sea bonito: eso lo mira un revisor en la hoja. La puerta quita lo que está roto.
+import { casos, completo, idSeguro } from './casos.mjs';
+import { mkdtempSync, renameSync } from 'node:fs';
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -13,9 +15,15 @@ import { createCanvas, loadImage } from "@napi-rs/canvas";
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const args = process.argv.slice(2), look = args.find((a) => !a.startsWith("--"));
 if (!look) { console.error("uso: node _lab/herramientas/puerta.mjs <look> [--solo-estructura]"); process.exit(1); }
+idSeguro(look);
+const variante = args.includes('--variante') ? idSeguro(args[args.indexOf('--variante')+1]) : undefined;
 const E = look === "explicativo" ? join(RAIZ, "estilos", "explicativo") : join(RAIZ, "estilos", look);
-const P = join(E, "pruebas");
-mkdirSync(P, { recursive: true });
+if (!existsSync(join(E, 'look.json'))) throw Error('Estilo desconocido');
+const salida = variante ? join(E, 'variantes', variante) : E;
+if (variante && !existsSync(join(salida,'variante.json'))) throw Error('Variante desconocida');
+const destino = join(salida,'pruebas');
+mkdirSync(destino, { recursive: true });
+const P = mkdtempSync(join(destino, '.ensayo-'));
 const leer = (f) => JSON.parse(readFileSync(f, "utf8"));
 const estructura = [], pon = (ok, que, detalle = "") => estructura.push({ ok: !!ok, que, detalle });
 
@@ -54,10 +62,10 @@ if (lic && lic !== "no") pon(readdirSync(E).some((f) => /^LICENCIA.*\.txt$/.test
 // --- 2. Los clips de prueba
 const clips = [];
 if (!args.includes("--solo-estructura")) {
-  const dirs = readdirSync(join(RAIZ, "proyectos")).filter((d) => d.startsWith(`prueba-${look}-`) && existsSync(join(RAIZ, "_lab", "banco", d.slice(`prueba-${look}-`.length) + ".json"))).sort();
-  for (const d of dirs) {
-    const tema = d.slice(`prueba-${look}-`.length), dir = join(RAIZ, "proyectos", d), mp4 = join(P, tema + ".mp4");
-    const c = { tema, render: false, avisos: [], defectos: [], medidas: {} };
+  for (const {tema,dir,error,historico} of casos(RAIZ,look,variante)) {
+    const mp4 = join(P, tema + ".mp4");
+    const c = { tema, historico, render: false, avisos: [], defectos: [], medidas: {} };
+    if (error) { c.defectos.push(error); clips.push(c); continue; }
     const r = spawnSync("node", [join(RAIZ, "motor", "render.mjs"), dir, "--borrador", "--salida", mp4], { cwd: RAIZ, encoding: "utf8", timeout: 900000 });
     c.render = r.status === 0 && existsSync(mp4);
     if (!c.render) { c.defectos.push("no renderiza: " + (r.stderr || r.stdout || "").trim().split("\n").slice(-3).join(" | ").slice(0, 400)); clips.push(c); continue; }
@@ -67,13 +75,24 @@ if (!args.includes("--solo-estructura")) {
     if (rv.status !== 0) c.defectos.push("revisar falla");
     for (const a of c.avisos) if (/lo tapa Instagram|fondo casi blanco/.test(a)) c.defectos.push(a.slice(0, 160));
     // fotogramas: 6 repartidos
-    const dur = Number(spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4], { encoding: "utf8" }).stdout) || 0;
-    c.medidas.duracion = +dur.toFixed(2);
+    const info = spawnSync("ffprobe", ["-v","error","-show_entries","stream=codec_type,width,height,duration,nb_frames,r_frame_rate","-of","json",mp4],{encoding:"utf8"});
+    let streams = [];
+    try { if (info.status===0) streams = JSON.parse(info.stdout).streams || []; } catch {}
+    const video=streams.find(s=>s.codec_type==='video'), audio=streams.find(s=>s.codec_type==='audio');
+    const dur=Number(video?.duration), esperado=leer(join(dir,'voz','tiempos.json')).duracion;
+    if (!Number.isFinite(dur) || dur <= 0) { c.defectos.push('duración no válida'); clips.push(c); continue; }
+    if (video.width!==1080 || video.height!==1920 || video.r_frame_rate!=='30/1') c.defectos.push('formato de borrador distinto de 1080x1920 a 30 fps');
+    if (!Number.isFinite(esperado) || Math.abs(dur-esperado)>1/30 || Number(video.nb_frames)!==Math.round(esperado*30))
+      c.defectos.push('fotogramas o duración de imagen distintos del guion');
+    if (!Number.isFinite(Number(audio?.duration)) || Math.abs(Number(audio.duration)-esperado)>1/30)
+      c.defectos.push('duración de sonido distinta del guion');
+    c.medidas.duracion = +dur.toFixed(3);
+    c.medidas.fotogramas = Number(video.nb_frames);
     c.fotos = [];
     for (let i = 0; i < 6; i++) {
       const t = Math.min(dur - 0.05, 0.15 + (i * (dur - 0.4)) / 5), f = join(P, `.${tema}-${i}.jpg`);
-      spawnSync("ffmpeg", ["-y", "-v", "error", "-ss", t.toFixed(2), "-i", mp4, "-frames:v", "1", "-vf", "scale=270:480", f]);
-      if (existsSync(f)) c.fotos.push({ t: +t.toFixed(2), f });
+      const captura = spawnSync("ffmpeg", ["-y", "-v", "error", "-ss", t.toFixed(2), "-i", mp4, "-frames:v", "1", "-vf", "scale=270:480", f]);
+      if (captura.status === 0 && existsSync(f)) c.fotos.push({ t: +t.toFixed(2), f });
     }
     clips.push(c);
   }
@@ -82,7 +101,7 @@ if (!args.includes("--solo-estructura")) {
   const dif = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += Math.abs(a[i] - b[i]); return s / a.length; };
   const desv = (a) => { let m = 0; for (const x of a) m += x; m /= a.length; let s = 0; for (const x of a) s += (x - m) ** 2; return Math.sqrt(s / a.length); };
   for (const c of clips) {
-    if (!c.fotos || c.fotos.length < 3) { if (c.render) c.defectos.push("no se pudieron sacar fotogramas"); continue; }
+    if (!c.fotos || c.fotos.length !== 6) { if (c.render) c.defectos.push("no se pudieron sacar fotogramas"); continue; }
     c.g = []; for (const x of c.fotos) c.g.push(await gris(x.f));
     const ds = c.g.map(desv), mv = c.g.slice(1).map((g, i) => dif(g, c.g[i]));
     c.medidas.detalle_min = +Math.min(...ds).toFixed(1); c.medidas.movimiento_medio = +(mv.reduce((a, b) => a + b, 0) / mv.length).toFixed(1); c.medidas.movimiento_min = +Math.min(...mv).toFixed(1);
@@ -119,16 +138,24 @@ if (!args.includes("--solo-estructura")) {
 const MIN_CLIPS = 4;
 const fallosE = estructura.filter((x) => !x.ok), solo = args.includes("--solo-estructura");
 const fallosC = solo ? [] : clips.filter((c) => c.defectos.length);
-const aprobado = !fallosE.length && (solo || (clips.length >= MIN_CLIPS && !fallosC.length && !(extra.parecidos || []).length));
-const informe = { look, cuando: new Date().toISOString(), aprobado, solo_estructura: solo, estructura, clips, ...(extra || {}), minimo_de_clips: MIN_CLIPS };
+const aprobado = !fallosE.length && (solo || completo(clips, extra.parecidos || []));
+const informe = { look, variante, cuando: new Date().toISOString(), aprobado, solo_estructura: solo, estructura, clips, ...(extra || {}), minimo_de_clips: MIN_CLIPS };
 writeFileSync(join(P, "informe.json"), JSON.stringify(informe, null, 2) + "\n");
 
+// Conservar el último ensayo completo si se interrumpe o falla una ejecución.
+if (solo) {
+  renameSync(join(P,'informe.json'),join(destino,'estructura.json'));
+} else if (aprobado) {
+  for (const f of [...clips.map(c => c.tema+'.mp4'), 'hoja.jpg','informe.json'])
+    renameSync(join(P,f),join(destino,f));
+}
+console.log('Evidencias', solo ? join(destino,'estructura.json') : aprobado ? destino : P);
 console.log(`${look}: ${aprobado ? "APROBADO" : "NO APROBADO"}${solo ? " (solo estructura)" : ""}`);
 for (const x of fallosE) console.log(`  estructura: falta ${x.que}${x.detalle ? " (" + x.detalle + ")" : ""}`);
 if (!solo) {
   if (clips.length < MIN_CLIPS) console.log(`  clips: hay ${clips.length}, hacen falta ${MIN_CLIPS} (node _lab/herramientas/clip.mjs ${look} <tema>)`);
   for (const c of clips) { console.log(`  ${c.tema}: ${c.defectos.length ? "DEFECTOS" : "bien"} · ${JSON.stringify(c.medidas)} · ${c.avisos.length} avisos de revisar`); for (const d of c.defectos) console.log(`      defecto: ${d}`); for (const a of c.avisos) console.log(`      aviso: ${a.slice(0, 170)}`); }
   for (const p of extra.parecidos || []) console.log(`  se parecen demasiado: ${p.a} y ${p.b} (diferencia ${p.diferencia}; mínimo 14): mismo decorado con otro texto`);
-  if (existsSync(join(P, "hoja.jpg"))) console.log(`  hoja de contacto: ${join(P, "hoja.jpg")}`);
+  
 }
 process.exit(aprobado ? 0 : 1);

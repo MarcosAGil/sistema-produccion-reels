@@ -76,3 +76,15 @@
 
   Object.assign(K, { cam, lerpCam, viaje, frame, view, missing, panel, pagina });
 })();
+
+// Un mismo objeto atraviesa varias viñetas. La trayectoria usa coordenadas de página
+// y se dibuja después de los marcos para no desaparecer en la calle entre paneles.
+window.Comic.cruce = function cruce(anclas, t, arco=0) {
+  if(anclas.length<2 || !Number.isFinite(t) || !Number.isFinite(arco) ||
+      anclas.some(([s,x,y],i)=> ![s,x,y].every(Number.isFinite) || (i && s<=anclas[i-1][0])))
+    throw Error('El cruce necesita anclas ordenadas [segundo, x, y]');
+  const i=anclas.findIndex(([s])=>s>t);
+  if(i<1)return anclas[i===0?0:anclas.length-1].slice(1);
+  const [a,x,y]=anclas[i-1],[b,x1,y1]=anclas[i],u=(t-a)/(b-a);
+  return [x+(x1-x)*u, y+(y1-y)*u-4*arco*u*(1-u)];
+};

@@ -1,0 +1,32 @@
+{
+  "id": "documental",
+  "nombre": "Documental gráfico",
+  "frase": "Atlas de papel con mapas dibujados, fechas enlazadas, fichas de archivo y ampliaciones de detalle.",
+  "para": [
+    "recorridos",
+    "cronologías",
+    "comparaciones de evidencia",
+    "procesos con etapas"
+  ],
+  "no_para": [
+    "cartografía exacta sin datos",
+    "retratos realistas",
+    "reproducción de documentos privados"
+  ],
+  "motor": "lienzo",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "subtitulos": "arriba",
+  "version": "0.1.0",
+  "estado": "aprobado",
+  "origen": {
+    "de": "propio",
+    "url": "",
+    "licencia": "Ailendra Labs",
+    "codigo_de_terceros": "no",
+    "inspiracion": "atlas impresos, fichas de observación y cuadernos de viaje"
+  }
+}

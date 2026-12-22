@@ -3,7 +3,7 @@
 Reels verticales dibujados, hechos en tu ordenador con Claude Code. Eliges un **tipo de guion** y un **look**, le das
 una idea y sale el vídeo terminado: research con fuentes, guion, voz, subtítulos, dibujo, sonido y portada.
 
-- **34 looks generales** en seis familias (vectorial, hecho a mano, imprenta, línea y técnico, luz sobre oscuro y 3D).
+- **36 looks generales** en seis familias (vectorial, hecho a mano, imprenta, línea y técnico, luz sobre oscuro y 3D).
 - **Tres tipos de guion:** explicativo, historia y momento.
 - **Look desde una referencia:** un vídeo, unas imágenes o una web.
 - El mismo método de nueve pasos para todo.
@@ -13,8 +13,7 @@ Lo que necesita, con versiones y tamaños: [DEPENDENCIAS.md](plugins/sistema-pro
 
 ## Estado de esta versión
 
-Versión 2.0.0, candidata. Los 34 looks han pasado sus pruebas (cuatro clips de 5 segundos de temas distintos, sin voz,
-revisados por un revisor independiente), pero **ningún look nuevo se ha usado todavía en un vídeo entero con voz**.
+Versión 2.1.0, publicada el 22-12-2026. Se conservan las 34 identidades previas y se añaden Documental gráfico y Paisaje cinematográfico, en vista previa, más cuatro variantes de Pixel (Consola monocroma, Arcade, Aventura RPG y Ciudad nocturna). Se han probado cuatro temas por incorporación y dos narraciones de ejemplo en local. La revisión de los cambios es una autoevaluación.
 
 Es la continuación de Formato Reels 1.2.0 con otro nombre. Sus doce estilos están dentro: siete como looks con su
 mismo nombre y cinco convertidos en looks generales (gráfica en `papel`, ruta en `maqueta`, despiece en `estudio`,

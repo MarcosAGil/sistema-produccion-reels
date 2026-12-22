@@ -91,8 +91,9 @@ const medida = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", crudo, "-a
 const I = [...String(medida.stderr).matchAll(/I:\s+(-?\d+(\.\d+)?) LUFS/g)].pop();
 if (I) lufs = Number(I[1]);
 const ganancia = Math.max(-12, Math.min(18, VOLUMEN - lufs));
+// El vídeo ya tiene el número exacto de fotogramas. -shortest puede perder los últimos cuadros con B-frames y AAC.
 ffmpeg(["-i", imagen, "-i", crudo, "-filter_complex", `[1:a]${ESTEREO},volume=${ganancia.toFixed(2)}dB,alimiter=limit=0.89:level=false[a]`, "-map", "0:v", "-map", "[a]",
-  "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", salida]);
+  "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", salida]);
 rmSync(tmp, { recursive: true, force: true });
 const seg = ((Date.now() - t0) / 1000).toFixed(0);
 console.log(`${salida} (${(hasta - desde).toFixed(2)} s, ${fps} fps, ${total} fotogramas, ${nh} hilos, ${seg} s)`);

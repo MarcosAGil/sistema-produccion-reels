@@ -1,0 +1,15 @@
+{
+  "id": "ciudad-nocturna",
+  "estilo": "pixel",
+  "nombre": "Ciudad nocturna",
+  "version": "0.1.0",
+  "estado": "aprobado",
+  "guiones": [
+    "explicativo",
+    "historia",
+    "momento"
+  ],
+  "parametros": {
+    "velocidad": 11
+  }
+}

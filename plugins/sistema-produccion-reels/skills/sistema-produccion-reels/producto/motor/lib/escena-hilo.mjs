@@ -6,7 +6,8 @@ import http from "node:http";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { extname, join, normalize } from "node:path";
 import { workerData } from "node:worker_threads";
-import { createCanvas, loadImage } from "@napi-rs/canvas";
+import { leerFotograma } from "./imagen-escena.mjs";
+import { createCanvas } from "@napi-rs/canvas";
 
 const { raiz, escena, motor, cache, servir, tam, puerto: port, timbre, paginas = 2 } = workerData;
 const aviso = new Int32Array(timbre);
@@ -122,7 +123,7 @@ port.on("message", async (m) => {
     if (m.tipo === "pixeles") {
       // un fotograma, abierto (en el hilo principal no se puede: abrir un jpg es asíncrono)
       if (!existsSync(ruta(m.k))) await dibuja(await primera(), m.k);
-      const img = await loadImage(readFileSync(ruta(m.k)));
+      const img = await leerFotograma(readFileSync(ruta(m.k)));
       const c = createCanvas(img.width, img.height), g = c.getContext("2d");
       g.drawImage(img, 0, 0);
       const d = g.getImageData(0, 0, img.width, img.height).data;

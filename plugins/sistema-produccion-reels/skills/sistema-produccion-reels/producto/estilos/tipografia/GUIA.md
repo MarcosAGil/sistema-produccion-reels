@@ -383,3 +383,10 @@ se elige otro look antes de forzar este.
 Huecos conocidos: no hay mapas (una ruta se dice con `regla` o con `flecha` en ángulo recto sobre la rejilla), ni
 animales, ni plantas más allá de formas base, ni manos con gesto. `sumergida` y `fluido` hacen un nivel recto: no hay
 olas ni salpicaduras (a propósito: el look no tiene física de fluidos).
+
+## Componer una pregunta y una medida
+
+Usa partir(g, '¿Qué cambió? 1.250,50 €', ancho, { tam: 64 }) antes de animar.
+El cálculo mantiene juntas la cifra y la unidad, incluso si hay millares con espacios.
+Mide la línea más ancha con la tipografía cargada y aplica ajusta si un grupo supera la columna.
+Conserva el signo de apertura. Haz el relevo de pregunta a respuesta con llenado y filete.

@@ -11,7 +11,7 @@ Probado en macOS con Apple Silicon, con Node 26.11.1 y ffmpeg 9.0.2. En Linux y 
 | Qué | Dónde |
 |---|---|
 | El método, las guías (guion, research, dibujo, sonido) y las reglas | `skills/sistema-produccion-reels/producto/` (`AGENTS.md`, `METODO.md`, `guia/`) |
-| Los 34 looks, cada uno con su ficha, su guía, su motor, sus subtítulos, su hoja de muestras y su hoja de clips de prueba; los tipos de guion en `producto/guiones/` | `producto/estilos/` |
+| Los 36 looks, cada uno con su ficha, su guía, su motor, sus subtítulos, su hoja de muestras y su hoja de clips de prueba; los tipos de guion en `producto/guiones/` | `producto/estilos/` |
 | Los vídeos de ejemplo enteros (research con fuentes, guion, voz, plan, planos, sonido, notas y el vídeo) | `producto/ejemplo/` y `producto/estilos/<estilo>/ejemplo/` |
 | El motor (nuevo, voz, ver, revisar, sonido, render, doctor) | `producto/motor/` |
 | Los efectos de sonido aprobados | `producto/sonidos/` |

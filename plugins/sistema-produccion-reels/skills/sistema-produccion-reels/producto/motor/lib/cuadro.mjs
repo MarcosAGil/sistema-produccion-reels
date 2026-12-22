@@ -8,7 +8,7 @@ export const FUNDIDO = 0.3;
 export function preparar(proy) {
   const lienzo = createCanvas(ANCHO, ALTO), g = lienzo.getContext("2d");
   const aparte = createCanvas(ANCHO, ALTO);
-  const modo = modoSubtitulos(proy.guion), subs = bloques(proy.v.palabras, proy.duracion, modo);
+  const modo = modoSubtitulos(proy.guion), subs = bloques(proy.v.palabras, proy.duracion, modo, proy.guion.tratamiento);
   return { lienzo, g, aparte, subs, modo, franja: franja(modo) };
 }
 

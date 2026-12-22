@@ -15,6 +15,9 @@ import { createFrame, clearFrame, painterFor, composite, luma, hex } from "./pix
 import * as K from "./kit/index.js";
 import { SHOTS, DURATION } from "./shots.js";
 
+import { seleccion } from './seleccion.js';
+import { prepararConsola } from './tratamiento.js';
+const convertir = seleccion?.id === 'consola-monocroma' ? prepararConsola(seleccion.parametros) : null;
 const { W, H, ESCALA, TINTA } = K;
 const frame = createFrame(W, H), p = painterFor(frame);
 const chico = document.createElement("canvas"); chico.width = W; chico.height = H;
@@ -70,10 +73,11 @@ window.renderAt = (t) => {
     const B = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (f.oscuro * 16 > B[((y & 3) << 2) | (x & 3)] + 0.5) { const k = (y * W + x) * 4; d[k] = 11; d[k + 1] = 10; d[k + 2] = 16; }
   }
+  if (convertir) convertir(d,W,H);
   cg.putImageData(img, 0, 0);
   g.imageSmoothingEnabled = false;
   g.drawImage(chico, 0, 0, W * ESCALA, H * ESCALA);
-  if (SHOTS[i].crt) { g.fillStyle = "rgba(0,0,0,0.22)"; for (let y = ESCALA - 1; y < H * ESCALA; y += ESCALA) g.fillRect(0, y, W * ESCALA, 1); }
+  if (!convertir && SHOTS[i].crt) { g.fillStyle = "rgba(0,0,0,0.22)"; for (let y = ESCALA - 1; y < H * ESCALA; y += ESCALA) g.fillRect(0, y, W * ESCALA, 1); }
   hud.textContent = `t=${t.toFixed(2)} plano ${i + 1} ${SHOTS[i].nombre || ""}`;
   return i;
 };

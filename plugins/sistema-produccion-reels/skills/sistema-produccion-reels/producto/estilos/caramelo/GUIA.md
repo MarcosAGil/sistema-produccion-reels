@@ -400,3 +400,10 @@ Si la pieza te sale bien y sirve para cualquier tema (no solo el tuyo), puede pa
   ni nada que se guarde de un fotograma al siguiente.
 - **Algo del render** (la luz, el acabado, el tamaño): no se cambia `main.js` en un vídeo; si hace falta para todos, se
   propone en el kit con su muestra y se vuelve a pasar la puerta.
+
+## Goma elástica con pivote central
+
+Para una esfera de radio 0,5 llama a reboteApoyado(esfera, t, 1, { altura: 0.5, piso: 0 }).
+La altura es la distancia sin escala del pivote a la base. Si el pivote está en los pies, usa cero.
+La función usa el tiempo absoluto, compensa la escala horizontal y no desplaza el plano de apoyo.
+Coloca la sombra de contacto con la altura devuelta. Comprueba el instante de contacto y el reposo final.

@@ -8,3 +8,5 @@ export * from "./objetos.js";
 export * from "./interfaz.js";
 export * from "./efectos.js";
 export * as px from "../pixelfx/core/index.js";
+
+export * from "./escenarios.js";

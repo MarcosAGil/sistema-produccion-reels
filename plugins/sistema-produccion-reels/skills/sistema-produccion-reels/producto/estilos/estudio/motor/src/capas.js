@@ -104,3 +104,12 @@ export function radial(z, fuerza = 1) {
   }
   return z;
 }
+
+// Ciclo de desmontaje, pausa y montaje. Las posiciones se reconstruyen en cada llamada.
+export function cicloMontaje(z, t, tiempos, opciones={}) {
+  const [a,b,c,d]=tiempos;
+  if (![a,b,c,d,t].every(Number.isFinite) || !(a<b && b<=c && c<d)) throw Error('Tiempos de montaje incompatibles');
+  const u=t<=a||t>=d?0:t<b?(t-a)/(b-a):t<=c?1:1-(t-c)/(d-c);
+  z.abrir(u,{...opciones,encaja: t>c && u>0 && !!opciones.encaja});
+  return u;
+}

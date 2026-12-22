@@ -146,3 +146,7 @@ vacío del 80 %». Añade las piezas que hayas llevado al kit y un `muestras.mjs
 - Si la referencia es tan reconocible que cualquier vídeo con el look parecería suyo (el estilo registrado de una
   marca, el de una serie concreta), díselo al creador y aléjate a propósito: otra paleta, otro trazo.
 - Lo que hay en `proyectos/referencia-<id>/` tiene píxeles de la obra: se queda en local, no se sube ni se reparte.
+
+## Variantes
+
+Si se conserva el motor y solo cambian la paleta o la apertura, consulta primero el contrato de variantes y el ejemplo de Pixel. Guarda las pruebas por separado. Mantén fuera de la selección estable las opciones sin revisar.

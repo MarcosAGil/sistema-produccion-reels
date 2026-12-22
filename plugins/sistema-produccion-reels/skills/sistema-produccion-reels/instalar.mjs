@@ -35,6 +35,10 @@ const marca = existsSync(join(carpeta, MARCA)) ? JSON.parse(readFileSync(join(ca
 function archivos(dir, base = dir, lista = []) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, e.name);
+    const rel = relative(base,p);
+    if (esSuyo(rel) || e.name.startsWith('.ensayo-') || e.name === 'node_modules') continue;
+    if (rel.split(sep).includes('pruebas') && !e.isDirectory() && !['hoja.jpg','revision.json'].includes(e.name)) continue;
+    if (e.isSymbolicLink()) fallo('Enlace no admitido en el paquete: '+rel);
     if (e.isDirectory()) archivos(p, base, lista);
     else lista.push(relative(base, p));
   }
@@ -52,6 +56,7 @@ function copiar() {
   // Lo que traía la versión anterior y esta ya no trae, fuera (solo lo que puso el plugin, nunca lo del creador).
   let quitados = 0;
   for (const rel of (marca?.archivos || [])) {
+    if (typeof rel !== 'string' || !resolve(carpeta,rel).startsWith(carpeta+sep) || relative(carpeta,resolve(carpeta,rel))!==rel) fallo('Ruta inválida en el inventario anterior.');
     if (!nuevos.includes(rel) && !esSuyo(rel) && existsSync(join(carpeta, rel))) { unlinkSync(join(carpeta, rel)); quitados++; }
   }
   for (const d of ["proyectos", "salida"]) mkdirSync(join(carpeta, d), { recursive: true });

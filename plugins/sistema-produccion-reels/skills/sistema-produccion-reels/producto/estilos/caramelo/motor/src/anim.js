@@ -108,3 +108,12 @@ export function saltos(t, puntos, tiempos, { alto = 0.8, pausa = 0.12, fuerza = 
 // Rodar: el giro (radianes) de una rueda o una moneda de canto de radio r que ha avanzado 'distancia' sin deslizar.
 // moneda de canto que rueda hacia +x: m.rotation.z = -rodar(x - x0, r) (y su eje mirando a z).
 export const rodar = (distancia, r) => distancia / r;
+
+// Para geometrías centradas: mantener el extremo inferior sobre el plano de apoyo.
+// altura es la distancia desde el pivote hasta el apoyo antes de aplicar la escala.
+export function reboteApoyado(obj, t, contacto, { altura=0, piso=0, escala=1, ...opciones }={}) {
+  const { y,s } = caida(t,contacto,opciones);
+  aplastar(obj, Math.max(-0.75,s), escala);
+  obj.position.y=piso+y+altura*obj.scale.y;
+  return {altura:y, compresion:s};
+}

@@ -1,0 +1,16 @@
+{
+  "titulo": "Por qué flota el hielo",
+  "idioma": "es",
+  "tipo_de_tema": "mecanismo físico",
+  "frases": [
+    {
+      "texto": "¿Por qué flota el hielo?",
+      "clave": "flota",
+      "hook": true
+    },
+    {
+      "texto": "Porque al congelarse, el agua se hincha y pesa menos.",
+      "clave": "hincha"
+    }
+  ]
+}

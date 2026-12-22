@@ -1,6 +1,6 @@
 ---
 name: sistema-produccion-reels
-description: Sistema de producción de reels de Ailendra Labs. Hace reels verticales dibujados en el ordenador del creador, de la idea al vídeo terminado (research con fuentes, guion escrito para el ojo, voz, dos hooks para elegir, dibujo, revisión, sonido y render). El creador elige un tipo de guion (explicativo, historia o momento) y un look entre 34 looks generales (vectorial, hecho a mano, imprenta, línea y técnico, luz sobre oscuro y 3D); también saca un look nuevo de un vídeo, unas imágenes o una web de referencia. Úsala cuando pidan un reel, un vídeo explicativo vertical, un guion o ideas para un reel, ver o elegir looks, crear un look nuevo, configurar o actualizar Sistema de Producción Reels, o pasar el doctor de Sistema de Producción Reels.
+description: Sistema de producción de reels de Ailendra Labs. Hace reels verticales dibujados en el ordenador del creador, de la idea al vídeo terminado (research con fuentes, guion escrito para el ojo, voz, dos hooks para elegir, dibujo, revisión, sonido y render). El creador elige un tipo de guion (explicativo, historia o momento) y un look entre 36 looks generales (vectorial, hecho a mano, imprenta, línea y técnico, luz sobre oscuro y 3D); también saca un look nuevo de un vídeo, unas imágenes o una web de referencia. Úsala cuando pidan un reel, un vídeo explicativo vertical, un guion o ideas para un reel, ver o elegir looks, crear un look nuevo, configurar o actualizar Sistema de Producción Reels, o pasar el doctor de Sistema de Producción Reels.
 ---
 
 # Sistema de Producción Reels
@@ -8,7 +8,7 @@ description: Sistema de producción de reels de Ailendra Labs. Hace reels vertic
 Producto de Ailendra Labs (© 2026, creado por Marcos Gil; `producto/LICENCIA.md`).
 
 Todo el producto viaja dentro de esta skill, en `${CLAUDE_SKILL_DIR}/producto/`: el método, las guías del guion y del
-research, los tipos de guion, los 34 looks con su guía, sus piezas y su hoja de clips de prueba, el motor, las letras y
+research, los tipos de guion, los 36 looks con su guía, sus piezas y su hoja de clips de prueba, el motor, las letras y
 los sonidos. No se trabaja
 ahí (esa carpeta se cambia en cada actualización): se trabaja en una copia en la carpeta del creador, que es igual que
 la original y donde quedan sus vídeos, sus preferencias y su clave.
@@ -89,3 +89,9 @@ Las dependencias, con versiones y tamaños: `${CLAUDE_PLUGIN_ROOT}/DEPENDENCIAS.
 - En lo que dice la voz, «IA» se escribe «ía» (campo `dicho` de `guion.json`).
 - Nunca publiques ni envíes nada en nombre del creador.
 - No cambies nada dentro de `${CLAUDE_SKILL_DIR}/producto/`: se pierde en la siguiente actualización.
+
+## Elegir una variante
+
+Conserva la selección sin variante como opción predeterminada. Consulta las opciones con `node motor/nuevo.mjs --estilo pixel --listar-variantes`. Para crear una usa `node motor/nuevo.mjs "Un euro al día" --estilo pixel --variante consola-monocroma`. La consola modifica toda la imagen. Arcade, Aventura RPG y Ciudad nocturna aportan plantillas iniciales para adaptar al guion. No convierten automáticamente todos los planos. Los proyectos guardan su selección en la copia de la escena.
+
+Documental gráfico (`documental`) vincula recorridos, fechas y fichas. Paisaje cinematográfico (`cinematico`) compone siluetas y luz a varias distancias. Ambos usan lienzo y conservan el reloj de la voz. Antes de dibujar lee la guía del estilo y, si procede, la de la variante en `estilos/<estilo>/variantes/<id>/GUIA.md`.

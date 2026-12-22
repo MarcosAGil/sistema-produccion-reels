@@ -8,7 +8,7 @@ look**, y el vídeo se hace con los nueve pasos de `METODO.md`:
 node motor/nuevo.mjs "<la idea>" --estilo <look> [--guion explicativo|historia|momento]
 ```
 
-Hay 34 looks aprobados. Cada uno tiene su `GUIA.md` (léela entera antes de hacer un vídeo con él), su hoja de
+Hay 36 looks aprobados. Cada uno tiene su `GUIA.md` (léela entera antes de hacer un vídeo con él), su hoja de
 piezas (`<look>/muestras.jpg`) y sus clips de prueba de cuatro temas que no se parecen (`<look>/pruebas/hoja.jpg`). La
 ficha completa de todos, con su origen y su licencia, está en `CATALOGO.md`.
 
@@ -18,6 +18,7 @@ Este archivo lo escribe `_lab/herramientas/leeme.mjs` a partir de cada `look.jso
 
 | Look | Qué sale | Va bien para | Guiones | Planos |
 |---|---|---|---|---|
+| `documental` | Atlas de papel con mapas dibujados, fechas enlazadas, fichas de archivo y ampliaciones de detalle. | recorridos, cronologías, comparaciones de evidencia, procesos con etapas | explicativo, historia, momento | lienzo (lienzo) |
 | `ciencia` | Ilustración vectorial plana con degradados vivos y cosas con cara. | datos sorprendentes, mecanismos, objetos de todos los días, dinero y cifras, procesos, aplicaciones y pantallas, gente haciendo cosas | explicativo | escena (svg) |
 | `cosmos` | Ilustración vectorial plana de divulgación sobre noche azul y violeta: formas redondeadas sin contorno, colores muy saturados, el lado de noche violeta de cada cosa, halos que brillan, estrellas que parpadean, capas con paralaje y píldoras de colores que saltan. | ciencia y cómo funciona algo, datos sorprendentes y cifras, escalas y comparaciones (tamaños, distancias), procesos y pasos, personas y hábitos contados con calma, tecnología, apps y pantallas, objetos de todos los días | explicativo, historia, momento | escena (canvas) |
 | `comic` | Dibujo 2D de tebeo: contorno grueso de tinta, colores planos y vivos, caras exageradas y el instante clave congelado sobre rayos amarillos. | un momento o un instante que se cuenta (lo que pasó, el antes y el después), personas en situaciones de todos los días, objetos y cosas de casa, pantallas, aplicaciones y avisos, cifras sencillas y comparaciones, procesos paso a paso, deporte y momentos famosos | explicativo, momento | escena (svg) |
@@ -59,6 +60,7 @@ Este archivo lo escribe `_lab/herramientas/leeme.mjs` a partir de cada `look.jso
 
 | Look | Qué sale | Va bien para | Guiones | Planos |
 |---|---|---|---|---|
+| `cinematico` | Luz atmosférica, siluetas a distintas distancias y un desplazamiento que conecta el paisaje y el detalle. | lugares y viajes, historias de objetos, cambios de escala, fenómenos naturales | historia, momento, explicativo | lienzo (lienzo) |
 | `explicativo` | Un mundo dibujado con luz y volumen: fondos oscuros con profundidad, objetos con luz, sombra, textura y borde de luz, y brillos que se suman. | mecanismos y por qués, datos y cifras, objetos de todos los días, personas y lo que hacen, pantallas y software, procesos y recorridos, espacio y ciencia | explicativo, historia | lienzo (lienzo) |
 | `neon` | Letreros de neón de verdad en una calle mojada de noche: todo lo que se enseña (personas, cosas, cifras, palabras y flechas) es un tubo de vidrio doblado, grueso, con núcleo blanco, halo de color y electrodos negros en las puntas, que se enciende con dos destellos, ilumina la pared casi negra que tiene detrás y se refleja en el suelo. | cifras y datos con gancho, procesos y pasos (la luz corre por la flecha), personas que hacen algo (figuras de letrero que cambian de pose), objetos de todos los días, software, pantallas e interfaz, noche, ocio, hostelería, comercio de barrio, ciudad, un antes y un después (dos tubos que se alternan), algo que se rompe o se acaba | explicativo, historia, momento | escena (canvas) |
 | `synthwave` | Neón de los 80 sobre cinta VHS: cielo violeta con estrellas, sol rayado de amarillo a magenta, rejilla de neón que corre hacia la cámara, cosas de cristal oscuro con contorno de neón magenta y cian, titulares cromados y el acabado de la cinta (canales separados, líneas de barrido y ruido). | tecnología, apps y software, cifras y datos con gancho, cómo funciona algo (procesos y pasos), productos y objetos de todos los días, personas y hábitos contados con energía, historias de antes y ahora, nostalgia, el futuro visto desde el pasado | explicativo, historia, momento | escena (canvas) |
@@ -121,6 +123,10 @@ kit/                                   lo común: preparar.sh, voz-ailab.mjs, fo
 <look>/pruebas/                        hoja de contacto, informe de la puerta y revisión
 <look>/LICENCIA-*.txt                  avisos de licencia del código de terceros que lleva; se quedan siempre al lado
 ```
+
+## Opciones de Pixel
+
+Con `node motor/nuevo.mjs --estilo pixel --listar-variantes` se consultan las variantes locales. [Catálogo y guías](CATALOGO.md#variantes-disponibles).
 
 ## Licencias
 
